@@ -119,7 +119,7 @@ struct LessonPlayerView: View {
                     Text(lesson.subtitle)
                         .font(.caption)
                         .foregroundStyle(.hgDim)
-                        .lineLimit(1)
+                        .fixedSize(horizontal: false, vertical: true)
                 }
 
                 Spacer(minLength: 4)
@@ -448,9 +448,12 @@ struct LessonPlayerView: View {
                     }
                 }
             } label: {
+                // 단추 글은 잘리지 않게 제 높이를 지킨다 — 모자라는 자리는 위 본문(스크롤)이 내준다.
                 Text(nextLabel)
                     .font(.callout.weight(.semibold))
                     .foregroundStyle(.white)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 14)
                     .background(.hgBrand, in: .rect(cornerRadius: 13))
