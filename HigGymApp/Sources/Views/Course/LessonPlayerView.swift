@@ -111,10 +111,11 @@ struct LessonPlayerView: View {
                 .accessibilityInputLabels([Text("닫기"), Text("레슨 닫기")])
 
                 VStack(alignment: .leading, spacing: 1) {
+                    // 제목은 줄을 바꿔서라도 끝까지 보인다 (큰 글자에서 '…'로 자르지 않는다)
                     Text("\(lesson.number). \(lesson.title)")
                         .font(.subheadline.weight(.bold))
                         .foregroundStyle(.hgText)
-                        .lineLimit(2)
+                        .fixedSize(horizontal: false, vertical: true)
                     Text(lesson.subtitle)
                         .font(.caption)
                         .foregroundStyle(.hgDim)
@@ -139,27 +140,16 @@ struct LessonPlayerView: View {
                 .popoverTip(referenceTip, arrowEdge: .top)
             }
 
-            HStack(spacing: 6) {
-                ForEach(Step.allCases) { item in
-                    let done = item.rawValue < step.rawValue
-                    let now = item == step
-                    HStack(spacing: 4) {
-                        Image(systemName: done ? "checkmark" : item.symbol)
-                            .font(.caption.weight(.bold))
-                        if now {
-                            Text(item.title).font(.caption.weight(.bold))
-                        }
-                    }
-                    .foregroundStyle(now ? .white : (done ? .hgGreen : .hgDim))
-                    .padding(.horizontal, now ? 9 : 7)
-                    .padding(.vertical, 5)
-                    .background(
-                        now ? AnyShapeStyle(.hgBrand) : AnyShapeStyle(Color.hgCard),
-                        in: .capsule
-                    )
-                    .animation(stepAnimation, value: step)
+            // 알약 줄에 단계 이름까지 들어가지 않으면(큰 글자) 이름을 알약 밖 아래 줄로 내린다.
+            // 알약 안에서 줄을 바꾸면 이름이 한 글자씩 세로로 쌓인다.
+            ViewThatFits(in: .horizontal) {
+                stepPills(namesCurrent: true)
+                VStack(alignment: .leading, spacing: 6) {
+                    stepPills(namesCurrent: false)
+                    Text(step.title)
+                        .font(.caption.weight(.bold))
+                        .foregroundStyle(.hgAccent)
                 }
-                Spacer(minLength: 0)
             }
             // 아이콘 다섯 개를 하나씩 읽히지 않고 "지금 몇 번째 단계인가" 한 줄로 읽는다.
             .accessibilityElement(children: .ignore)
@@ -168,6 +158,33 @@ struct LessonPlayerView: View {
         }
         .padding(.horizontal, 14)
         .padding(.bottom, 10)
+    }
+
+    private func stepPills(namesCurrent: Bool) -> some View {
+        HStack(spacing: 6) {
+            ForEach(Step.allCases) { item in
+                let done = item.rawValue < step.rawValue
+                let now = item == step
+                HStack(spacing: 4) {
+                    Image(systemName: done ? "checkmark" : item.symbol)
+                        .font(.caption.weight(.bold))
+                    if now && namesCurrent {
+                        Text(item.title)
+                            .font(.caption.weight(.bold))
+                            .fixedSize()
+                    }
+                }
+                .foregroundStyle(now ? .white : (done ? .hgGreen : .hgDim))
+                .padding(.horizontal, now ? 9 : 7)
+                .padding(.vertical, 5)
+                .background(
+                    now ? AnyShapeStyle(.hgBrand) : AnyShapeStyle(Color.hgCard),
+                    in: .capsule
+                )
+                .animation(stepAnimation, value: step)
+            }
+            Spacer(minLength: 0)
+        }
     }
 
     // MARK: ① 써보기

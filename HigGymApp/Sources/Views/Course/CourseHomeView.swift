@@ -144,8 +144,11 @@ struct CourseHomeView: View {
         return done == 0 && next.id == Lesson.all.first?.id ? String(localized: "1편부터 시작하기") : String(localized: "이어서 하기")
     }
 
+    /// 편수는 레슨 목록에서 센다 — 레슨을 더해도 글이 따라온다.
     private var footnote: some View {
-        Text("앞의 여덟 편은 같은 앱 한 벌에서 결정 하나씩을 뒤집습니다. 뒤의 다섯 편은 그 앱으로는 볼 수 없는 것들, 오버플로 순서 · 사진 위 가장자리 효과 · 큰 글씨에서의 잘림 · 배지 · 가짜 탭입니다. 더 넓은 자료(항목 68 · 실수 100 · 원칙 7)는 **자료** 탭에 있습니다.")
+        let total = Lesson.all.count
+        let fromApp = Lesson.sampleAppCount
+        return Text("\(1)–\(fromApp)편은 같은 앱 한 벌에서 결정 하나씩을 뒤집습니다. \(fromApp + 1)–\(total)편은 그 앱으로는 볼 수 없는 것들로, 오버플로 순서 · 사진 위 가장자리 효과 · 큰 글씨에서의 잘림 · 배지 · 가짜 탭 같은 것입니다. 더 넓은 자료(항목 68 · 실수 100 · 원칙 7)는 **자료** 탭에 있습니다.")
             .font(.footnote)
             .foregroundStyle(.hgDim)
             .padding(.top, 4)

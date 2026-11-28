@@ -367,6 +367,11 @@ struct Lesson: Identifiable {
     ]
 
     static func lesson(_ id: String) -> Lesson? { all.first { $0.id == id } }
+
+    /// 앞쪽에서 표본 앱의 결정을 뒤집는 편수. 그 뒤는 모두 표본 앱 밖의 짝 화면이다.
+    static var sampleAppCount: Int {
+        all.prefix { if case .sampleApp = $0.source { true } else { false } }.count
+    }
 }
 
 // MARK: - 학습 노트

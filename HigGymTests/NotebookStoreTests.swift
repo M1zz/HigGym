@@ -75,3 +75,18 @@ struct NotebookStoreTests {
         #expect(!text.contains("## \(first.number). \(first.title)"))
     }
 }
+
+/// 학습 탭 안내 글은 "1–N편은 표본 앱, N+1–끝은 표본 앱 밖" 이라고 범위로 말한다.
+/// 그 말이 맞으려면 표본 앱 편이 앞에 모여 있고 나머지는 모두 짝 화면이어야 한다.
+@MainActor
+struct LessonOrderTests {
+    @Test func 표본_앱_편이_앞에_모이고_나머지는_모두_짝_화면이다() {
+        let count = Lesson.sampleAppCount
+        #expect(count > 0)
+        for lesson in Lesson.all.dropFirst(count) {
+            if case .sampleApp = lesson.source {
+                Issue.record("\(lesson.id) 표본 앱 편이 짝 화면 뒤에 섞여 있다")
+            }
+        }
+    }
+}
