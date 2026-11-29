@@ -70,11 +70,7 @@ struct QuizHomeView: View {
                 Spacer()
             }
 
-            HStack(spacing: 18) {
-                stat(String(localized: "푼 문제"), "\(progress.answeredCount)")
-                stat(String(localized: "복습 대기"), "\(progress.wrongIDs.count)")
-                stat(String(localized: "전체 문항"), "\(bank.questions.count)")
-            }
+            stat(String(localized: "푼 문제"), "\(progress.answeredCount)")
         }
         .hgCard()
     }

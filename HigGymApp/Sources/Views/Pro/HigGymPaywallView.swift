@@ -159,7 +159,6 @@ struct HigGymPaywallView: View {
     /// 무료로 남는 것도 분명히 적는다. 결제하지 않아도 잃는 것은 없다.
     private var promise: some View {
         VStack(alignment: .leading, spacing: 8) {
-            Label("구독은 언제든 해지할 수 있고, 평생 이용권은 한 번 결제로 끝납니다.", systemImage: "infinity")
             Label("항목 68개와 예제, 원칙 7개, 노트는 결제 없이 그대로입니다.", systemImage: "book.closed")
             Label("계정이 없고, 쓴 글은 기기 안에만 남습니다.", systemImage: "lock.shield")
         }
@@ -227,19 +226,9 @@ struct HigGymPaywallView: View {
                     .foregroundStyle(selected ? .hgAccent : .hgDim)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 2) {
-                    HStack(spacing: 6) {
-                        Text(title(plan.kind))
-                            .font(.callout.weight(.semibold))
-                            .foregroundStyle(.hgText)
-                        if plan.kind == .lifetime {
-                            Text("구독 아님")
-                                .font(.caption2.weight(.bold))
-                                .foregroundStyle(.hgGreen)
-                                .padding(.horizontal, 6)
-                                .padding(.vertical, 2)
-                                .background(Color.hgGreen.opacity(0.12), in: .capsule)
-                        }
-                    }
+                    Text(title(plan.kind))
+                        .font(.callout.weight(.semibold))
+                        .foregroundStyle(.hgText)
                     Text(detail(plan.kind))
                         .font(.footnote)
                         .foregroundStyle(.hgMuted)

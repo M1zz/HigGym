@@ -26,7 +26,6 @@ struct NotebookView: View {
                     if written.isEmpty {
                         empty
                     } else {
-                        summary
                         ForEach(written) { lesson in
                             NoteCard(lesson: lesson, note: notebook.note(for: lesson)) {
                                 editing = lesson
@@ -104,28 +103,6 @@ struct NotebookView: View {
         .overlay(RoundedRectangle(cornerRadius: 16).strokeBorder(Color.hgLine, lineWidth: 1))
     }
 
-    private var summary: some View {
-        HStack(spacing: 18) {
-            stat("쓴 레슨", written.count.formatted(.number.locale(HGLanguage.locale)))
-            stat("마친 레슨", notebook.completedCount.formatted(.number.locale(HGLanguage.locale)))
-            stat("전체", Lesson.all.count.formatted(.number.locale(HGLanguage.locale)))
-            Spacer()
-        }
-        .padding(14)
-        .background(Color.hgCard, in: .rect(cornerRadius: 14))
-        .overlay(RoundedRectangle(cornerRadius: 14).strokeBorder(Color.hgLine, lineWidth: 1))
-    }
-
-    private func stat(_ label: LocalizedStringKey, _ value: String) -> some View {
-        VStack(alignment: .leading, spacing: 2) {
-            Text(value)
-                .font(.system(.headline, design: .rounded, weight: .bold))
-                .foregroundStyle(.hgAccent)
-            Text(label)
-                .font(.caption)
-                .foregroundStyle(.hgDim)
-        }
-    }
 }
 
 private struct NoteCard: View {

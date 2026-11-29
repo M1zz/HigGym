@@ -12,7 +12,6 @@ struct LibraryView: View {
 
     @State private var opened: Destination?
     private let store = ContentStore.shared
-    private let mistakes = MistakeStore.shared
 
     var body: some View {
         NavigationStack {
@@ -22,7 +21,7 @@ struct LibraryView: View {
 
                     row(.entries, "항목", "\(store.entries.count)개",
                         "문서와 같은 목업 + 동작하는 예제", "square.grid.2x2.fill", .hgAccent)
-                    row(.mistakes, "실수 100", "\(mistakes.mistakes.count)편",
+                    row(.mistakes, "실수 100", nil,
                         "무엇을 했나 · 그때는 왜 · 고치면 · 회고", "exclamationmark.triangle.fill", .hgAmber)
                     row(.principles, "원칙", "\(store.principles.count)개",
                         "68개 항목을 관통하는 판단 기준", "list.bullet.rectangle.portrait.fill", .hgAccent2)
@@ -67,7 +66,7 @@ struct LibraryView: View {
     }
 
     private func row(
-        _ destination: Destination, _ title: LocalizedStringKey, _ count: LocalizedStringKey,
+        _ destination: Destination, _ title: LocalizedStringKey, _ count: LocalizedStringKey?,
         _ subtitle: LocalizedStringKey, _ symbol: String, _ tint: Color
     ) -> some View {
         Button { opened = destination } label: {
@@ -82,9 +81,12 @@ struct LibraryView: View {
                         Text(title)
                             .font(.callout.weight(.semibold))
                             .foregroundStyle(.hgText)
-                        Text(count)
-                            .font(.system(.caption, design: .hgMono, weight: .bold))
-                            .foregroundStyle(tint)
+                        // 제목이 이미 개수를 말하는 줄(실수 100)은 개수를 또 적지 않는다.
+                        if let count {
+                            Text(count)
+                                .font(.system(.caption, design: .hgMono, weight: .bold))
+                                .foregroundStyle(tint)
+                        }
                     }
                     Text(subtitle)
                         .font(.footnote)

@@ -47,6 +47,9 @@ struct SettingsView: View {
                 LeeoSupportSection<HigGymSpec>()
                 // 앞으로 만들 기능, 원본은 App/HigGymRoadmap.swift
                 NavigationLink(LeeoRoadmapText.entry) { RoadmapScreen() }
+                Link(destination: HigGymSpec.instagramURL) {
+                    Label("인스타그램에서 소식 보기", systemImage: "camera")
+                }
             } header: {
                 Text("지원")
             }
@@ -56,20 +59,6 @@ struct SettingsView: View {
                 LeeoFamilySettingsRow<HigGymSpec>()
             }
 
-            Section {
-                if let mail = Self.mailURL {
-                    Link(destination: mail) {
-                        Label("메일로 문의하기", systemImage: "envelope")
-                    }
-                }
-                Link(destination: HigGymSpec.instagramURL) {
-                    Label("인스타그램에서 소식 보기", systemImage: "camera")
-                }
-            } header: {
-                Text("문의")
-            } footer: {
-                Text("내용 오류나 다뤄 줬으면 하는 화면이 있으면 알려 주세요. 메일에는 기기 모델과 iOS 버전을 함께 적어 주시면 빨리 확인할 수 있습니다.")
-            }
         }
         .navigationTitle("설정")
         .navigationBarTitleDisplayMode(.inline)
@@ -144,15 +133,6 @@ struct SettingsView: View {
         } header: {
             Text("Pro")
         }
-    }
-
-    /// 개발자 메일 - 받는 사람과 제목을 채워 메일 앱을 연다.
-    private static var mailURL: URL? {
-        // appName 은 LeeoKit 이 쓰는 식별자라 한국어 그대로다. 제목에는 기기 언어의 표시 이름을 쓴다.
-        let name = Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? HigGymSpec.appName
-        let subject = String(localized: "[\(name)] 문의", locale: HGLanguage.locale)
-            .addingPercentEncoding(withAllowedCharacters: .urlQueryAllowed) ?? ""
-        return URL(string: "mailto:\(HigGymSpec.developerEmail)?subject=\(subject)")
     }
 }
 

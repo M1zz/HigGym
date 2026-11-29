@@ -309,14 +309,6 @@ struct LessonPlayerView: View {
                         .foregroundStyle(.hgDim)
                     ForEach(lesson.sources, id: \.self) { Pill(text: $0) }
                     Spacer()
-                    Button {
-                        showReference = true
-                    } label: {
-                        Label("본문 보기", systemImage: "book")
-                            .font(.caption.weight(.semibold))
-                            .foregroundStyle(.hgAccent)
-                    }
-                    .buttonStyle(.plain)
                 }
             }
             .padding(16)

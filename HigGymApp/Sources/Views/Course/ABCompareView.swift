@@ -73,21 +73,23 @@ struct ABCompareView<Broken: View, Fixed: View>: View {
             }
             .pickerStyle(.segmented)
 
-            HStack(spacing: 5) {
-                Image(systemName: current.symbol).font(.caption)
-                Text(activeNote)
-                    .font(.caption.weight(.semibold))
-                    .multilineTextAlignment(.center)
+            // 어느 쪽인지는 세그먼트가 이미 말한다. 그 화면만의 설명이 있을 때만 한 줄을 붙인다.
+            if let activeNote {
+                HStack(spacing: 5) {
+                    Image(systemName: current.symbol).font(.caption)
+                    Text(activeNote)
+                        .font(.caption.weight(.semibold))
+                        .multilineTextAlignment(.center)
+                }
+                .foregroundStyle(current.tint)
             }
-            .foregroundStyle(current.tint)
         }
         .padding(.horizontal, 14)
         .padding(.bottom, 8)
     }
 
-    private var activeNote: String {
-        let note = current == .broken ? brokenNote : fixedNote
-        return note ?? (current == .broken ? String(localized: "지금 보는 건 어긴 화면입니다") : String(localized: "지금 보는 건 고친 화면입니다"))
+    private var activeNote: String? {
+        current == .broken ? brokenNote : fixedNote
     }
 
     @ViewBuilder

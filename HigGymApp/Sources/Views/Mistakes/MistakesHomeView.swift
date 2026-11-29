@@ -98,15 +98,8 @@ struct MistakesHomeView: View {
     // MARK: 진행도
 
     private var header: some View {
-        VStack(alignment: .leading, spacing: 12) {
-            Text("본문 68개 항목의 **잘못된 예 154개**를 실수 단위로 추려 100편으로 묶었습니다. 실수마다 그때는 왜 그게 맞아 보였는지, 판단 기준이 무엇인지, 그리고 **직접 어겨볼 화면**이 붙습니다.")
-                .font(.subheadline)
-                .foregroundStyle(.hgMuted)
-
-            progressBar
-        }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.top, 4)
+        progressBar
+            .padding(.top, 4)
     }
 
     private var progressBar: some View {
