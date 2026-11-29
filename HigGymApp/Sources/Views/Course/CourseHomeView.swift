@@ -16,7 +16,6 @@ struct CourseHomeView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    intro
                     resumeCard
 
                     SectionLabel(String(localized: "\(Lesson.all.count)편", locale: HGLanguage.locale), accent: .hgAccent)
@@ -61,13 +60,6 @@ struct CourseHomeView: View {
         }.arabicLayout() }
     }
 
-    private var intro: some View {
-        Text("한 편에 결정 하나입니다. **직접 써보고 → 느낀 것을 적고 → 이유를 확인하고 → 어긴 화면과 비교하고 → 배운 것을 남깁니다.** 쓰는 칸이 있어야 남기 때문에 순서를 건너뛸 수 없게 두었습니다.")
-            .font(.subheadline)
-            .foregroundStyle(.hgMuted)
-            .frame(maxWidth: .infinity, alignment: .leading)
-    }
-
     /// 카드 전체가 버튼이다. 진행 막대를 눌러도 멈춘 자리로 돌아간다.
     private var resumeCard: some View {
         let done = notebook.completedCount
@@ -82,17 +74,9 @@ struct CourseHomeView: View {
             }
         } label: {
             VStack(alignment: .leading, spacing: 12) {
-                HStack {
-                    Text(done == 0 ? "아직 시작 전입니다" : "\(done) / \(total) 편 마침")
-                        .font(.subheadline.weight(.semibold))
-                        .foregroundStyle(done == 0 ? .hgDim : .hgText)
-                    Spacer()
-                    if done > 0 {
-                        Text("\(Int(Double(done) / Double(total) * 100))%")
-                            .font(.system(.subheadline, design: .hgMono, weight: .bold))
-                            .foregroundStyle(.hgAccent)
-                    }
-                }
+                Text(done == 0 ? "아직 시작 전입니다" : "\(done) / \(total) 편 마침")
+                    .font(.subheadline.weight(.semibold))
+                    .foregroundStyle(done == 0 ? .hgDim : .hgText)
 
                 GeometryReader { geo in
                     ZStack(alignment: .leading) {
