@@ -94,10 +94,6 @@ struct QuizPlayView: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 6) {
                 Pill(text: question.kind.label, color: kindColor(question.kind))
-                // 항목 번호는 답을 알려주는 단서라 채점 후에만 보여준다.
-                if session.isAnswered {
-                    Pill(text: question.sourceIndex, color: .hgDim)
-                }
                 Spacer()
             }
             MarkdownText(raw: question.prompt, font: .headline)

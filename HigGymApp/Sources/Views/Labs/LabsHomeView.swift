@@ -27,8 +27,6 @@ struct LabsHomeView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    header
-
                     ForEach(LabID.allCases) { lab in
                         Button {
                             router.presentedLab = lab
@@ -58,14 +56,6 @@ struct LabsHomeView: View {
                 .onAppear { progress.markLabVisited(lab) }
                 .coverConfined()
         }.arabicLayout() }
-    }
-
-    private var header: some View {
-        Text("설정을 바꾸면 문서와 같은 목업이 바로 다시 그려지고, 지금 구성이 어떤 기준을 지키고 어기는지 함께 판정합니다. 실제 SwiftUI 화면으로도 대조할 수 있습니다.")
-            .font(.subheadline)
-            .foregroundStyle(.hgMuted)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.bottom, 6)
     }
 
     private var sourceNote: some View {

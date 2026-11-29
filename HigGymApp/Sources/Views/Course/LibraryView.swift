@@ -17,8 +17,6 @@ struct LibraryView: View {
         NavigationStack {
             ScrollView {
                 VStack(alignment: .leading, spacing: 14) {
-                    intro
-
                     row(.entries, "항목", "\(store.entries.count)개",
                         "문서와 같은 목업 + 동작하는 예제", "square.grid.2x2.fill", .hgAccent)
                     row(.mistakes, "실수 100", nil,
@@ -56,13 +54,6 @@ struct LibraryView: View {
                 }
             }
         }.arabicLayout() }
-    }
-
-    private var intro: some View {
-        Text("레슨을 밟다가 더 알고 싶어지면 여기서 찾습니다. 레슨 안에서도 **근거 본문**은 바로 열립니다.")
-            .font(.subheadline)
-            .foregroundStyle(.hgMuted)
-            .frame(maxWidth: .infinity, alignment: .leading)
     }
 
     private func row(

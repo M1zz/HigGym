@@ -23,7 +23,6 @@ struct PrinciplesView: View {
         NavigationStack(path: $path) {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 14) {
-                    intro
                     ForEach(filtered) { principle in
                         NavigationLink(value: principle) {
                             PrincipleCard(principle: principle)
@@ -53,14 +52,6 @@ struct PrinciplesView: View {
                 }
             }
         }
-    }
-
-    private var intro: some View {
-        Text("68개 항목을 관통하는 7가지입니다. 원칙마다 **판단 기준이 한 문장**으로 정의돼 있고, 실습의 실시간 판정도 퀴즈의 해설도 전부 이 기준을 근거로 삼습니다.")
-            .font(.subheadline)
-            .foregroundStyle(.hgMuted)
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .padding(.bottom, 4)
     }
 }
 
@@ -110,7 +101,6 @@ struct PrincipleDetailView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 16) {
                 VStack(alignment: .leading, spacing: 8) {
-                    Pill(text: principle.index, color: .hgAccent2)
                     Text(principle.title)
                         .font(.title3.weight(.bold))
                         .foregroundStyle(.hgText)

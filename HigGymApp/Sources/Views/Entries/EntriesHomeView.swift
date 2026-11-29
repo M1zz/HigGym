@@ -34,7 +34,6 @@ struct EntriesHomeView: View {
         NavigationStack(path: $router.entryPath) {
             ScrollView {
                 LazyVStack(alignment: .leading, spacing: 22, pinnedViews: [.sectionHeaders]) {
-                    if query.isEmpty { intro }
 
                     ForEach(visibleChapters) { chapter in
                         Section {
@@ -104,13 +103,6 @@ struct EntriesHomeView: View {
                 .padding(.vertical, 2)
             }
         }
-    }
-
-    private var intro: some View {
-        Text("항목마다 문서와 같은 목업이 먼저 나옵니다. 그림의 **아무 부위나 누르면** 그 자리가 무엇을 말하는지 알려주고, **예제 보기**로 같은 화면을 직접 만져볼 수 있습니다.")
-            .font(.subheadline)
-            .foregroundStyle(.hgMuted)
-            .frame(maxWidth: .infinity, alignment: .leading)
     }
 }
 

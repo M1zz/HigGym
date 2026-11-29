@@ -73,9 +73,6 @@ struct MistakeDetailView: View {
     private var head: some View {
         VStack(alignment: .leading, spacing: 10) {
             HStack(spacing: 7) {
-                Text("#\(mistake.number)")
-                    .font(.system(.caption, design: .hgMono, weight: .bold))
-                    .foregroundStyle(.hgDim)
                 if let category {
                     Label(category.title, systemImage: category.symbol)
                         .font(.caption.weight(.bold))
@@ -178,16 +175,9 @@ struct MistakeDetailView: View {
                         .frame(width: 36, height: 36)
                         .background(.hgBrand, in: .rect(cornerRadius: 10))
                     VStack(alignment: .leading, spacing: 1) {
-                        HStack(spacing: 5) {
-                            Text("이 실수 전용 예제")
-                                .font(.callout.weight(.bold))
-                                .foregroundStyle(.hgText)
-                            Text("전용")
-                                .font(.caption.weight(.bold))
-                                .foregroundStyle(.hgGreen)
-                                .padding(.horizontal, 5).padding(.vertical, 2)
-                                .background(Color.hgGreen.opacity(0.15), in: .capsule)
-                        }
+                        Text("이 실수 전용 예제")
+                            .font(.callout.weight(.bold))
+                            .foregroundStyle(.hgText)
                         Text("어긴 화면과 고친 화면을 나란히, 둘 다 실제로 동작합니다")
                             .font(.caption)
                             .foregroundStyle(.hgDim)

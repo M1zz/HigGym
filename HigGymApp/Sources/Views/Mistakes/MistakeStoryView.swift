@@ -53,14 +53,9 @@ struct MistakeStoryView: View {
 
     private var header: some View {
         VStack(alignment: .leading, spacing: 9) {
-            HStack(spacing: 7) {
-                Text("실수 #\(mistake.number)")
-                    .font(.system(.caption, design: .hgMono, weight: .bold))
-                    .foregroundStyle(.hgDim)
-                Label(mistake.severityLabel, systemImage: mistake.level.symbol)
-                    .font(.caption.weight(.semibold))
-                    .foregroundStyle(mistake.level.color)
-            }
+            Label(mistake.severityLabel, systemImage: mistake.level.symbol)
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(mistake.level.color)
             Text(mistake.title)
                 .font(.title2.weight(.bold))
                 .foregroundStyle(.hgText)
