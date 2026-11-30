@@ -18,7 +18,8 @@ struct HigGymApp: App {
         // 통계·진단·플래그는 FeedbackHub(CloudKit)를 쓴다, 그 iCloud 컨테이너 권한은 HigGymApp/HigGym.entitlements 에 있다.
         LeeoKit.bootstrap(HigGymSpec.self, flags: HigGymFlag.self)
         #if DEBUG
-        Self.logContractAudit()
+        // 감사는 25개 언어의 번역표를 다 읽는다(맥 Debug 에서 0.2초) — 첫 화면을 붙잡지 않게 메인 밖에서.
+        Task.detached(priority: .utility) { Self.logContractAudit() }
         #endif
 
         _progress = State(initialValue: ProgressStore())
@@ -43,7 +44,7 @@ struct HigGymApp: App {
     #if DEBUG
     /// 부트스트랩의 감사는 Xcode 콘솔에만 찍힌다. 기기에서 Xcode 없이 띄운 개발 빌드(시연 · 촬영)에서도
     /// 계약 문제가 보이도록 같은 감사 결과를 통합 로그(launch)에 남긴다. 출시를 막는 것은 단위 시험이다.
-    private static func logContractAudit() {
+    nonisolated private static func logContractAudit() {
         let issues = LeeoPreflight.audit(HigGymSpec.self)
         guard !issues.isEmpty else {
             HigGymLog.launch.info("LeeoPreflight: 계약 문제 없음")
