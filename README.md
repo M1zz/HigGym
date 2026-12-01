@@ -1,3 +1,107 @@
+<!-- leeo-readme:v1 -->
+<div align="center">
+
+<img src="https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cf/bb/e6/cfbbe6e8-be2b-5c8c-e0af-69fdaaae5f12/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg" width="120" alt="앱 디자인 실습 아이콘">
+
+# 앱 디자인 실습 · App Design Lab
+
+**직접 만져 보는 화면 설계 워크북**
+
+*Learn interface rules by doing*
+
+<a href="https://apps.apple.com/kr/app/id6808132576"><img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" height="44" alt="App Store에서 받기"></a>
+&nbsp;&nbsp;<a href="https://m1zz.github.io/HigGym/app/"><img src="https://img.shields.io/badge/소개_페이지-보기-1f6feb?style=for-the-badge" height="44" alt="소개 페이지"></a>
+
+iPhone
+
+<img src="docs/screenshots/marketing/ko/01-course.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/02-try.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/03-write.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/04-reason.png" width="150" alt="스크린샷"> <img src="docs/screenshots/marketing/ko/05-compare.png" width="150" alt="스크린샷">
+
+</div>
+
+## 소개
+
+좋은 UI/UX는 작은 결정이 쌓여 만들어집니다. 앱 디자인 실습은 그 결정을 읽기만 하지 않고, 직접 만져 보며 익히는 화면 설계 워크북입니다.  
+한 편에 결정 하나. 어긴 화면을 써 보고, 느낀 것을 적고, 이유를 확인하고, 고친 화면과 비교한 뒤, 배운 것을 남깁니다.
+
+#### 스물세 편의 레슨
+
+- 써 보기: 표본 앱을 실제 크기로 띄우고 과제를 줍니다. 여기서 만지는 것은 일부러 어긴 화면입니다.
+- 적어 보기: 답을 보기 전에 손으로 겪은 것을 먼저 적습니다.
+- 이유 확인: 이 앱이 한 결정, 왜 그렇게 했는지, 뒤집으면 무엇이 무너지는지를 내가 쓴 글과 나란히 봅니다.
+- 비교: 어긴 화면과 고친 화면을 같은 자리에서 바로 바꿔 보며 차이를 확인합니다.
+- 배운 것 적기: 다음에 꺼내 쓸 문장으로 남깁니다. 노트 탭에 쌓이고 텍스트나 마크다운 파일로 내보낼 수 있습니다.
+
+#### 더 알고 싶을 때 여는 자료
+
+- 항목 68개: 툴바, 제목 표시, 검색, 탭바, 시트, 텍스트를 목업 그림으로 훑고, 그림의 부위를 누르면 그 자리의 문법과 근거가 나옵니다. 항목마다 실제로 동작하는 예제 화면이 붙어 있습니다.
+- 실수 100편: 무엇을 했나, 그때는 왜 그게 맞아 보였나, 고치면 어떻게 되나를 회고로 정리했습니다.
+- 원칙 7개: 68개 항목을 관통하는 판단 기준을 어긴 구성과 지킨 구성으로 뒤집어 비교합니다.
+- 실습실 5종: 툴바 배치, 스크롤 가장자리 효과, 텍스트 잘림, 탭바 구성, 시트 높이를 바꿔 가며 실시간으로 판정을 받습니다.
+- 퀴즈: 화면을 보고 판단하는 문항 396개로 확인합니다.
+
+#### 이런 분께
+
+- 앱을 만들면서 버튼 하나의 자리에도 근거를 대고 싶은 개발자
+- 최신 툴바와 탭바, 시트를 손으로 익히고 싶은 디자이너
+- 디자인 리뷰에서 왜를 설명해야 하는 팀
+
+- 무료로 레슨 3편, 실수 10편, 툴바 실습실, 퀴즈 첫 장을 해 볼 수 있고, 항목 68개와 원칙 7개, 노트는 늘 무료입니다.
+- 주간 구독, 월간 구독, 평생 이용권 중 하나로 모든 레슨과 자료가 열립니다. 평생 이용권은 한 번만 결제합니다.
+- 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되며, App Store 계정 설정에서 언제든 해지할 수 있습니다.
+- 이용약관: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- 계정이 없고, 학습 기록과 노트는 기기 안에만 저장됩니다.
+
+## English
+
+<details>
+<summary><b>App Design Lab: UI/UX Practice</b> — Learn interface rules by doing</summary>
+
+Great UI/UX is a stack of small decisions. App Design Lab is a hands-on workbook where you use screens that get those decisions wrong, then see exactly why.  
+Each lesson tackles one decision in five steps: try a broken screen, write what felt off, see why, compare it with the fix, and write down what you learned.
+
+#### 23 HANDS-ON LESSONS
+
+- Try it: a sample app opens at full size with a task. The screen you are using breaks a rule on purpose.
+- Write it down: before you see the answer, note what you noticed.
+- See why: the decision, the reasoning behind it, and what falls apart if you flip it, right next to what you wrote.
+- Compare: switch between the broken screen and the fixed one in the same spot and spot the difference.
+- Write what you learned: keep one sentence you can reuse next time. Your notes collect in the Notes tab, where you can copy them or export them as a Markdown file.
+
+#### A LIBRARY FOR GOING DEEPER
+
+- 68 topics: toolbars, titles, search, tab bars, sheets, and text, each drawn as a mockup. Tap any part of the picture to see the rule behind it, and open a live example screen for every topic.
+- 100 mistakes: what was done, why it seemed right at the time, and what changes once it is fixed, written as short retrospectives.
+- 7 principles: the core judgments behind all 68 topics, shown by flipping the same screen between a broken and a correct layout.
+- 5 labs: adjust toolbar placement, scroll edge effects, text truncation, tab bar setup, and sheet height, and get a verdict in real time.
+- Quiz: 396 questions that ask you to look at a screen and make the call.
+
+#### MADE FOR
+
+- Developers who want a reason behind every button they place
+- Designers who want to get comfortable with the latest toolbars, tab bars, and sheets
+- Teams who need to explain the why in design reviews
+
+- Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free. The 68 topics, 7 principles, and your notes are always free.
+- A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
+- Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
+- Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+- There is no account, and your progress and notes stay on your device. The whole app is available in English, Japanese, and Korean.
+
+</details>
+
+## 만든 방식
+
+- iOS · Swift · SwiftUI
+- 지원: iPhone
+- 소개 페이지: https://m1zz.github.io/HigGym/app/
+- App Store: https://apps.apple.com/kr/app/id6808132576
+
+## 개발 노트
+
+<details>
+<summary>이전 README · 개발 기록</summary>
+
+<!-- leeo-readme:old -->
 # HigGym
 
 Apple HIG · SwiftUI(iOS 26) 컴포넌트를 목차별로 뜯어보는 주석 노트.
@@ -174,3 +278,10 @@ Available in Korean and English. Use the **한국어 · EN** toggle at the top r
 ### 2. Text
 - 2.1 Text Behavior, Line Limit / Truncation / Scale to fit / Line Limit (Range) / Text Selection
 - 2.2 Text Formatting, Format Styles (Units) / Name Formatting
+<!-- /leeo-readme:old -->
+
+</details>
+
+---
+
+<p align="center">만든 사람 <a href="https://github.com/M1zz">Leeo</a> · 다른 앱도 보러 오세요</p>
