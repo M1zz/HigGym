@@ -12,7 +12,7 @@
 
 ### 키워드
 
-툴바,탭바,컴포넌트,가이드라인,프로토타입,와이어프레임,휴먼인터페이스,디자인시스템,앱기획,기획자,모달,내비게이션바,색상대비,UI패턴
+툴바,탭바,컴포넌트,가이드라인,프로토타입,와이어프레임,휴먼인터페이스,디자인시스템,앱기획,기획자,모달,내비게이션바,색상대비,UI패턴,UI디자인,UX디자인,퀴즈,사용성,접근성,목업
 
 ### 프로모션 텍스트
 
@@ -72,7 +72,7 @@ Learn interface rules by doing
 
 ### 키워드
 
-tabbar,wireframe,components,tutorial,prototype,typography,portfolio,product design,accessibility
+tabbar,wireframe,components,tutorial,prototype,typography,portfolio,accessibility,guidelines,ios
 
 ### 프로모션 텍스트
 
@@ -372,7 +372,7 @@ https://m1zz.github.io/HigGym/zh-hant/app/
 
 ### 키워드
 
-тулбар,таббар,навигация,макет,юзабилити,разработчик,дизайнер,wireframe,квиз,гайдлайны,прототип
+тулбар,таббар,навигация,макет,юзабилити,разработчик,дизайнер,wireframe,квиз,гайдлайны,прототип,ios
 
 ### 프로모션 텍스트
 
@@ -732,7 +732,7 @@ https://m1zz.github.io/HigGym/pt-br/app/
 
 ### 키워드
 
-แถบแท็บ,การนำทาง,ม็อกอัป,ใช้งานง่าย,นักพัฒนา,ไวร์เฟรม,แบบทดสอบ,แนวทาง,ต้นแบบ,ชีต,ดีไซน์
+แถบแท็บ,การนำทาง,ม็อกอัป,ใช้งานง่าย,นักพัฒนา,ไวร์เฟรม,แบบทดสอบ,แนวทาง,ต้นแบบ,ชีต,ออกแบบแอป,นักออกแบบ
 
 ### 프로모션 텍스트
 
@@ -1092,7 +1092,7 @@ Belajar UI/UX dengan mencoba
 
 ### 키워드
 
-antarmuka,navigasi,wireframe,mockup,kuis,pengembang,prinsip,lembar,iOS,aksesibilitas
+antarmuka,navigasi,wireframe,mockup,kuis,pengembang,prinsip,lembar,iOS,aksesibilitas,prototipe,tab
 
 ### 프로모션 텍스트
 
@@ -1152,7 +1152,7 @@ Lær UI/UX ved å prøve selv
 
 ### 키워드
 
-grensesnitt,navigasjon,wireframe,mockup,quiz,utvikler,prinsipper,ark,iOS,tilgjengelighet
+grensesnitt,navigasjon,wireframe,mockup,quiz,utvikler,prinsipper,ark,iOS,tilgjengelighet,prototyp
 
 ### 프로모션 텍스트
 
@@ -1212,7 +1212,7 @@ Leer UI/UX door te doen
 
 ### 키워드
 
-interface,navigatie,wireframe,mockup,quiz,ontwikkelaar,principes,sheet,iOS,toegankelijkheid
+interface,navigatie,wireframe,mockup,quiz,ontwikkelaar,principes,sheet,iOS,toegankelijkheid,schets
 
 ### 프로모션 텍스트
 
@@ -1332,7 +1332,7 @@ Lär dig UI/UX genom att göra
 
 ### 키워드
 
-gränssnitt,navigering,wireframe,skiss,quiz,utvecklare,principer,ark,iOS,tillgänglighet,design
+gränssnitt,navigering,wireframe,skiss,quiz,utvecklare,principer,ark,iOS,tillgänglighet,design,app
 
 ### 프로모션 텍스트
 
