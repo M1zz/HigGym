@@ -20,7 +20,7 @@ enum DemoData {
         .init(id: 1, sender: "App Store Connect", subject: String(localized: "심사가 통과되었습니다"), preview: String(localized: "버전 2.4.0 이 App Store 에 게시되었습니다."), time: String(localized: "오전 8:12"), unread: true),
         .init(id: 2, sender: String(localized: "박도윤"), subject: String(localized: "디자인 시안 v3"), preview: String(localized: "툴바 아이템을 네 개에서 두 개로 줄였습니다. 나머지는 오버플로로 접었어요."), time: String(localized: "어제"), unread: false),
         .init(id: 3, sender: String(localized: "이서연"), subject: String(localized: "Re: 접근성 점검 결과"), preview: String(localized: "Dynamic Type 최대 크기에서 하단 바 라벨이 잘립니다."), time: String(localized: "어제"), unread: false),
-        .init(id: 4, sender: String(localized: "정민준"), subject: String(localized: "주간 보고"), preview: String(localized: "이번 주 크래시율 0.12%, 지난주 대비 0.04%p 개선."), time: String(localized: "화요일"), unread: false),
+        .init(id: 4, sender: String(localized: "정민준"), subject: String(localized: "주간 보고"), preview: String(localized: "이번 주 크래시율 0.12%, 지난주 대비 0.04%포인트 개선."), time: String(localized: "화요일"), unread: false),
         .init(id: 5, sender: "TestFlight", subject: String(localized: "새 빌드를 테스트할 수 있습니다"), preview: String(localized: "빌드 118 이 배포되었습니다."), time: String(localized: "화요일"), unread: false),
         .init(id: 6, sender: String(localized: "최지우"), subject: String(localized: "사진 정리 부탁드려요"), preview: String(localized: "지난 워크숍 사진 중에서 열 장만 골라주시면 됩니다."), time: String(localized: "월요일"), unread: false),
         .init(id: 7, sender: String(localized: "한소율"), subject: String(localized: "계약서 검토 완료"), preview: String(localized: "3조 2항만 문구를 다듬었습니다. 확인 후 회신 주세요."), time: String(localized: "월요일"), unread: false),
