@@ -22,6 +22,23 @@ struct NotebookStoreTests {
         #expect(store.notes[first.id] == nil)
     }
 
+    @Test func Siri로_남긴_배운_것은_이미_쓴_글_아래에_붙는다() {
+        let store = NotebookStore(defaults: storage.defaults)
+        store.write(LessonNote(impression: "느낀 점", takeaway: "첫 줄"), for: first)
+
+        #expect(store.addTakeaway("  둘째 줄 \n", for: first))
+        #expect(store.note(for: first).takeaway == "첫 줄\n둘째 줄")
+        #expect(store.note(for: first).impression == "느낀 점")
+
+        // 빈 글은 아무것도 바꾸지 않는다.
+        #expect(!store.addTakeaway("   ", for: first))
+        #expect(store.note(for: first).takeaway == "첫 줄\n둘째 줄")
+
+        // 아무것도 안 쓴 레슨이면 그 줄이 곧 배운 것이다.
+        #expect(store.addTakeaway("새 줄", for: second))
+        #expect(store.note(for: second).takeaway == "새 줄")
+    }
+
     @Test func 쓴_글과_멈춘_자리는_다시_열어도_남는다() {
         let store = NotebookStore(defaults: storage.defaults)
         store.write(LessonNote(impression: "느낀 점", takeaway: "배운 것"), for: second)

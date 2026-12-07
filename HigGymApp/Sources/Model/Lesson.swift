@@ -392,6 +392,10 @@ struct LessonNote: Codable, Hashable, Sendable {
 @MainActor
 @Observable
 final class NotebookStore {
+    /// 앱 화면과 Siri · 단축어가 같은 것을 쓴다 — 따로 만들면 한쪽이 쓴 글을 다른 쪽이 덮어쓴다.
+    /// 처음 부르는 곳은 앱 init(LeeoKit 부트스트랩 다음)이다.
+    static let shared = NotebookStore()
+
     private enum Key {
         static let notes = "higgym.lessonNotes"
         static let resumeLesson = "higgym.resumeLessonID"
@@ -431,6 +435,18 @@ final class NotebookStore {
             notes[lesson.id] = note
         }
         persist()
+    }
+
+    /// 배운 것에 한 줄을 더한다(Siri · 단축어). 이미 쓴 글은 지우지 않고 그 아래에 붙인다.
+    /// 빈 글이면 아무것도 하지 않고 false.
+    @discardableResult
+    func addTakeaway(_ text: String, for lesson: Lesson) -> Bool {
+        let line = text.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !line.isEmpty else { return false }
+        var note = note(for: lesson)
+        note.takeaway = note.takeaway.isEmpty ? line : note.takeaway + "\n" + line
+        write(note, for: lesson)
+        return true
     }
 
     func complete(_ lesson: Lesson) {

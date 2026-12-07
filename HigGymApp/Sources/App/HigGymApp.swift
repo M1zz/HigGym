@@ -23,7 +23,7 @@ struct HigGymApp: App {
         #endif
 
         _progress = State(initialValue: ProgressStore())
-        let notebook = NotebookStore()
+        let notebook = NotebookStore.shared
         // 세이프 모드: 연속으로 죽었다면 가장 의심스러운 두 가지를 건너뛴다.
         // ① 하다 만 레슨을 멈춘 단계(실물 크기 비교 화면 등)에서 다시 여는 일 → 그 레슨의 첫 단계부터 연다. 쓴 글은 그대로다.
         // ② 기능 안내 말풍선(TipKit) 저장소 → 이번 실행에서는 켜지 않는다.
