@@ -1,5 +1,182 @@
 # 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어, ko)
+
+Siri에게 다음 레슨을 물어볼 수 있어요
+단축어로 배운 점을 레슨에 남겨요
+큰 글자에서도 글이 잘리지 않아요
+화면마다 겹치던 안내를 덜어 냈어요
+
+### 앱스토어 (영어, en)
+
+Ask Siri what your next lesson is
+Save what you learned with Shortcuts
+Large text no longer gets cut off
+Removed repeated hints on each screen
+
+### 앱스토어 (영어(영국), en-GB)
+
+Ask Siri what your next lesson is
+Save what you learned with Shortcuts
+Large text no longer gets cut off
+Removed repeated hints on each screen
+
+### 앱스토어 (일본어, ja)
+
+Siriに次のレッスンを聞けます
+ショートカットで学んだことを残せます
+大きな文字でも文が切れません
+画面ごとの重複した案内を減らしました
+
+### 앱스토어 (중국어 간체, zh-Hans)
+
+可以问 Siri 下一节课是什么
+用快捷指令记下学到的内容
+使用大字体时文字不再被截断
+精简了各页面重复的说明
+
+### 앱스토어 (중국어 번체, zh-Hant)
+
+可以問 Siri 下一堂課是什麼
+用捷徑記下學到的內容
+使用大字體時文字不再被截斷
+精簡了各頁面重複的說明
+
+### 앱스토어 (러시아어, ru)
+
+Спросите Siri, какой урок следующий
+Сохраняйте выводы через Быстрые команды
+Крупный текст больше не обрезается
+Убрали повторяющиеся подсказки
+
+### 앱스토어 (스페인어, es)
+
+Pregunta a Siri por tu próxima lección
+Guarda lo aprendido con Atajos
+El texto grande ya no se corta
+Menos avisos repetidos en cada pantalla
+
+### 앱스토어 (독일어, de)
+
+Frag Siri nach deiner nächsten Lektion
+Halte Gelerntes mit Kurzbefehlen fest
+Großer Text wird nicht mehr gekürzt
+Weniger doppelte Hinweise pro Bildschirm
+
+### 앱스토어 (프랑스어, fr)
+
+Demandez à Siri votre prochaine leçon
+Notez vos acquis avec Raccourcis
+Le texte agrandi n’est plus coupé
+Moins de conseils répétés à l’écran
+
+### 앱스토어 (이탈리아어, it)
+
+Chiedi a Siri la prossima lezione
+Salva ciò che impari con Comandi Rapidi
+Il testo grande non viene più tagliato
+Meno suggerimenti ripetuti a schermo
+
+### 앱스토어 (포르투갈어(브라질), pt-BR)
+
+Pergunte à Siri qual é a próxima lição
+Salve o que aprendeu com o app Atalhos
+O texto grande não é mais cortado
+Menos dicas repetidas em cada tela
+
+### 앱스토어 (태국어, th)
+
+ถาม Siri ได้ว่าบทเรียนถัดไปคืออะไร
+บันทึกสิ่งที่ได้เรียนรู้ด้วยคำสั่งลัด
+ข้อความขนาดใหญ่ไม่ถูกตัดแล้ว
+ลดคำแนะนำที่ซ้ำกันในแต่ละหน้าจอ
+
+### 앱스토어 (베트남어, vi)
+
+Hỏi Siri bài học tiếp theo là gì
+Lưu điều đã học bằng Phím tắt
+Chữ cỡ lớn không còn bị cắt
+Bớt các hướng dẫn lặp lại trên màn hình
+
+### 앱스토어 (체코어, cs)
+
+Zeptejte se Siri na další lekci
+Ukládejte poznatky pomocí Zkratek
+Velký text se už neořezává
+Méně opakovaných rad na obrazovkách
+
+### 앱스토어 (덴마크어, da)
+
+Spørg Siri om din næste lektion
+Gem det, du har lært, med Genveje
+Stor tekst afkortes ikke længere
+Færre gentagne tip på hver skærm
+
+### 앱스토어 (그리스어, el)
+
+Ρωτήστε το Siri για το επόμενο μάθημα
+Κρατήστε όσα μάθατε με τις Συντομεύσεις
+Το μεγάλο κείμενο δεν κόβεται πλέον
+Λιγότερες επαναλαμβανόμενες υποδείξεις
+
+### 앱스토어 (핀란드어, fi)
+
+Kysy Siriltä seuraavaa oppituntia
+Tallenna oppimasi Pikakomennoilla
+Suuri teksti ei enää katkea
+Vähemmän toistuvia vinkkejä näytöillä
+
+### 앱스토어 (인도네시아어, id)
+
+Tanya Siri pelajaran berikutnya
+Simpan yang Anda pelajari lewat Pintasan
+Teks besar tidak lagi terpotong
+Lebih sedikit petunjuk berulang di layar
+
+### 앱스토어 (노르웨이어, nb)
+
+Spør Siri om neste leksjon
+Lagre det du har lært med Snarveier
+Stor tekst kuttes ikke lenger
+Færre gjentatte tips på hver skjerm
+
+### 앱스토어 (네덜란드어, nl)
+
+Vraag Siri naar je volgende les
+Bewaar wat je leerde met Opdrachten
+Grote tekst wordt niet meer afgekapt
+Minder herhaalde tips op elk scherm
+
+### 앱스토어 (폴란드어, pl)
+
+Zapytaj Siri o następną lekcję
+Zapisuj wnioski za pomocą Skrótów
+Duży tekst nie jest już ucinany
+Mniej powtarzających się wskazówek
+
+### 앱스토어 (스웨덴어, sv)
+
+Fråga Siri om din nästa lektion
+Spara det du lärt dig med Genvägar
+Stor text kapas inte längre
+Färre upprepade tips på varje skärm
+
+### 앱스토어 (튀르키예어, tr)
+
+Siri’ye sıradaki dersini sor
+Öğrendiklerini Kestirmeler ile kaydet
+Büyük yazı artık kesilmiyor
+Ekranlarda tekrarlanan ipuçları azaldı
+
+### 앱스토어 (아랍어, ar)
+
+اسأل Siri عن درسك التالي
+احفظ ما تعلمته عبر الاختصارات
+النص الكبير لم يعد مقطوعًا
+تلميحات مكررة أقل في كل شاشة
+
 ## 1.0.10
 
 ### 앱스토어 (한국어, ko)
