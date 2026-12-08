@@ -392,7 +392,7 @@ struct LessonNote: Codable, Hashable, Sendable {
 @MainActor
 @Observable
 final class NotebookStore {
-    /// 앱 화면과 Siri · 단축어가 같은 것을 쓴다 — 따로 만들면 한쪽이 쓴 글을 다른 쪽이 덮어쓴다.
+    /// 앱 화면과 Siri · 단축어가 같은 것을 쓴다: 따로 만들면 한쪽이 쓴 글을 다른 쪽이 덮어쓴다.
     /// 처음 부르는 곳은 앱 init(LeeoKit 부트스트랩 다음)이다.
     static let shared = NotebookStore()
 

@@ -93,7 +93,7 @@ struct NotebookStoreTests {
     }
 }
 
-/// 학습 탭 안내 글은 "1–N편은 표본 앱, N+1–끝은 표본 앱 밖" 이라고 범위로 말한다.
+/// 학습 탭 안내 글은 "1~N편은 표본 앱, N+1~끝은 표본 앱 밖" 이라고 범위로 말한다.
 /// 그 말이 맞으려면 표본 앱 편이 앞에 모여 있고 나머지는 모두 짝 화면이어야 한다.
 @MainActor
 struct LessonOrderTests {

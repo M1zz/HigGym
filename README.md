@@ -54,7 +54,7 @@ iPhone
 ## English
 
 <details>
-<summary><b>App Design Lab: UI/UX Practice</b> — Learn interface rules by doing</summary>
+<summary><b>App Design Lab: UI/UX Practice</b>: Learn interface rules by doing</summary>
 
 Great UI/UX is a stack of small decisions. App Design Lab is a hands-on workbook where you use screens that get those decisions wrong, then see exactly why.  
 Each lesson tackles one decision in five steps: try a broken screen, write what felt off, see why, compare it with the fix, and write down what you learned.

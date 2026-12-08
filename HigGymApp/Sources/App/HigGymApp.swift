@@ -18,7 +18,7 @@ struct HigGymApp: App {
         // 통계·진단·플래그는 FeedbackHub(CloudKit)를 쓴다, 그 iCloud 컨테이너 권한은 HigGymApp/HigGym.entitlements 에 있다.
         LeeoKit.bootstrap(HigGymSpec.self, flags: HigGymFlag.self)
         #if DEBUG
-        // 감사는 25개 언어의 번역표를 다 읽는다(맥 Debug 에서 0.2초) — 첫 화면을 붙잡지 않게 메인 밖에서.
+        // 감사는 25개 언어의 번역표를 다 읽는다(맥 Debug 에서 0.2초): 첫 화면을 붙잡지 않게 메인 밖에서.
         Task.detached(priority: .utility) { Self.logContractAudit() }
         #endif
 

@@ -66,7 +66,7 @@ for n, (name, title, sub) in enumerate(SHOTS, 1):
     w = d.textlength(sub, font=sf)
     d.text(((W - w) / 2, y), sub, font=sf, fill=(255, 255, 255, 220))
 
-    # 기기 — 화면 + 검은 베젤 + 그림자
+    # 기기: 화면 + 검은 베젤 + 그림자
     scale = 0.78
     raw = Image.open(f'{SP}/raw/{name}.png').convert('RGB')
     sw = round(W * scale)
@@ -75,7 +75,7 @@ for n, (name, title, sub) in enumerate(SHOTS, 1):
     bezel = px(22)
     bw, bh = sw + bezel * 2, sh + bezel * 2
     bx = (W - bw) // 2
-    by = DEVICE_TOP  # 모든 장에서 같은 높이 — 아래는 캔버스 밖으로 조금 잘린다
+    by = DEVICE_TOP  # 모든 장에서 같은 높이: 아래는 캔버스 밖으로 조금 잘린다
 
     shadow = Image.new('L', (W, H), 0)
     ImageDraw.Draw(shadow).rounded_rectangle((bx, by + px(30), bx + bw, by + bh + px(30)), px(170), fill=110)

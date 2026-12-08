@@ -167569,160 +167569,6 @@
         }
       }
     },
-    "%lld–%lld편은 같은 앱 한 벌에서 결정 하나씩을 뒤집습니다. %lld–%lld편은 그 앱으로는 볼 수 없는 것들로, 오버플로 순서 · 사진 위 가장자리 효과 · 큰 글씨에서의 잘림 · 배지 · 가짜 탭 같은 것입니다. 더 넓은 자료(항목 68 · 실수 100 · 원칙 7)는 **자료** 탭에 있습니다.": {
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lessons %1$lld–%2$lld each flip one decision in the same app. Lessons %3$lld–%4$lld cover what that app can't show, such as overflow order · edge effects over photos · truncation at large text sizes · badges · fake tabs. The wider library (68 topics · 100 mistakes · 7 principles) is in the **Library** tab."
-          }
-        },
-        "en-GB": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lessons %1$lld–%2$lld each flip one decision in the same app. Lessons %3$lld–%4$lld cover what that app can't show, such as overflow order · edge effects over photos · truncation at large text sizes · badges · fake tabs. The wider library (68 topics · 100 mistakes · 7 principles) is in the **Library** tab."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$lld–%2$lld本目は、同じアプリの中で決定を一つずつひっくり返します。%3$lld–%4$lld本目は、そのアプリでは見られないもの、たとえばoverflowの順番・写真の上のエッジエフェクト・大きな文字での切り詰め・バッジ・偽のタブです。より幅広い資料（トピック68・ミス100・原則7）は**資料**タブにあります。"
-          }
-        },
-        "ko": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$lld–%2$lld편은 같은 앱 한 벌에서 결정 하나씩을 뒤집습니다. %3$lld–%4$lld편은 그 앱으로는 볼 수 없는 것들로, 오버플로 순서 · 사진 위 가장자리 효과 · 큰 글씨에서의 잘림 · 배지 · 가짜 탭 같은 것입니다. 더 넓은 자료(항목 68 · 실수 100 · 원칙 7)는 **자료** 탭에 있습니다."
-          }
-        },
-        "zh-Hans": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第 %1$lld–%2$lld 篇是在同一套应用里，每篇颠倒一个决定。第 %3$lld–%4$lld 篇是用那套应用看不到的东西，比如溢出顺序 · 照片上的边缘效果 · 大字号下的截断 · 角标 · 假标签。更广的资料（条目 68 · 失误 100 · 原则 7）在**资料**标签页。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "第 %1$lld–%2$lld 篇是在同一套應用程式裡，每篇顛倒一個決定。第 %3$lld–%4$lld 篇是用那套應用程式看不到的東西，例如溢位順序 · 照片上的邊緣效果 · 大字號下的截斷 · 標記 · 假標籤。更廣的資料（條目 68 · 失誤 100 · 原則 7）在**資料**標籤頁。"
-          }
-        },
-        "ru": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Уроки %1$lld–%2$lld переворачивают по одному решению в одном и том же приложении. Уроки %3$lld–%4$lld касаются того, что это приложение показать не может, например порядок переполнения · эффекты края над фото · обрезка при крупном тексте · бейджи · фальшивые вкладки. Более широкие материалы (68 тем · 100 ошибок · 7 принципов) - на вкладке **«Материалы»**."
-          }
-        },
-        "es": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Las lecciones %1$lld–%2$lld invierten cada una una decisión en la misma app. Las lecciones %3$lld–%4$lld cubren lo que esa app no puede mostrar, como el orden de desbordamiento · efectos de borde sobre fotos · truncamiento con tamaños de texto grandes · insignias · pestañas falsas. La biblioteca más amplia (68 temas · 100 errores · 7 principios) está en la pestaña **Biblioteca**."
-          }
-        },
-        "de": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lektion %1$lld–%2$lld kehren jeweils eine Entscheidung in derselben App um. Lektion %3$lld–%4$lld decken ab, was diese App nicht zeigen kann, etwa Überlaufreihenfolge · Kanteneffekte über Fotos · Abschneiden bei großen Textgrößen · Badges · Schein-Tabs. Die umfangreichere Bibliothek (68 Themen · 100 Fehler · 7 Prinzipien) findest du im Tab **Bibliothek**."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les leçons %1$lld–%2$lld inversent chacune une décision dans la même app. Les leçons %3$lld–%4$lld couvrent ce que cette app ne peut pas montrer, comme l'ordre de débordement · les effets de bord sur les photos · la troncature aux grandes tailles de texte · les badges · les faux onglets. La bibliothèque plus large (68 sujets · 100 erreurs · 7 principes) se trouve dans l'onglet **Bibliothèque**."
-          }
-        },
-        "it": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Le lezioni %1$lld–%2$lld ribaltano ciascuna una decisione nella stessa app. Le lezioni %3$lld–%4$lld coprono ciò che quell'app non può mostrare, come l'ordine di overflow · gli effetti sul bordo sopra le foto · il troncamento con testo grande · i badge · le schede finte. La libreria più ampia (68 argomenti · 100 errori · 7 principi) è nella scheda **Libreria**."
-          }
-        },
-        "pt-BR": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "As lições %1$lld–%2$lld invertem, cada uma, uma decisão no mesmo app. As lições %3$lld–%4$lld cobrem o que aquele app não consegue mostrar, como ordem de overflow · efeitos de borda sobre fotos · truncamento em textos grandes · badges · abas falsas. A biblioteca mais ampla (68 tópicos · 100 erros · 7 princípios) está na aba **Biblioteca**."
-          }
-        },
-        "th": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "บทที่ %1$lld–%2$lld แต่ละบทพลิกการตัดสินใจหนึ่งอย่างในแอปเดียวกัน บทที่ %3$lld–%4$lld ครอบคลุมสิ่งที่แอปนั้นแสดงไม่ได้ เช่น ลำดับการล้น · เอฟเฟกต์ขอบเหนือรูปถ่าย · การตัดที่ขนาดตัวอักษรใหญ่ · ป้ายตัวเลข · แท็บปลอม คลังที่กว้างกว่า (68 หัวข้อ · 100 ข้อผิดพลาด · 7 หลักการ) อยู่ในแท็บ**คลัง**"
-          }
-        },
-        "vi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Các bài %1$lld–%2$lld mỗi bài lật một quyết định trong cùng một app. Các bài %3$lld–%4$lld bao quát những gì app đó không thể hiện, như thứ tự tràn · hiệu ứng cạnh trên ảnh · cắt ở cỡ chữ lớn · huy hiệu · tab giả. Thư viện rộng hơn (68 chủ đề · 100 lỗi · 7 nguyên tắc) nằm ở tab **Thư viện**."
-          }
-        },
-        "cs": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lekce %1$lld–%2$lld vždy převracejí jedno rozhodnutí v téže aplikaci. Lekce %3$lld–%4$lld pokrývají to, co ta aplikace ukázat nemůže, například pořadí přetečení · okrajové efekty nad fotkami · ořezávání při velkém textu · odznaky · falešné karty. Širší knihovna (68 témat · 100 chyb · 7 zásad) je na kartě **Knihovna**."
-          }
-        },
-        "da": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lektion %1$lld–%2$lld vender hver en beslutning i den samme app. Lektion %3$lld–%4$lld dækker det, den app ikke kan vise, fx overløbsrækkefølge · kanteffekter over fotos · afkortning ved store tekststørrelser · badges · falske faner. Det bredere bibliotek (68 emner · 100 fejl · 7 principper) findes på fanen **Bibliotek**."
-          }
-        },
-        "el": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Τα μαθήματα %1$lld–%2$lld αναστρέφουν το καθένα μια απόφαση στην ίδια εφαρμογή. Τα μαθήματα %3$lld–%4$lld καλύπτουν όσα αυτή η εφαρμογή δεν μπορεί να δείξει, όπως σειρά υπερχείλισης · εφέ άκρης πάνω από φωτογραφίες · περικοπή σε μεγάλα μεγέθη κειμένου · σήματα · ψεύτικες καρτέλες. Η ευρύτερη βιβλιοθήκη (68 θέματα · 100 λάθη · 7 αρχές) βρίσκεται στην καρτέλα **Βιβλιοθήκη**."
-          }
-        },
-        "fi": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Oppitunnit %1$lld–%2$lld kääntävät kukin yhden päätöksen samassa sovelluksessa. Oppitunnit %3$lld–%4$lld kattavat sen, mitä tuo sovellus ei voi näyttää, kuten ylivuotojärjestys · reunaefektit valokuvien päällä · katkaisu suurilla tekstikoilla · merkit · väärät välilehdet. Laajempi kirjasto (68 aihetta · 100 virhettä · 7 periaatetta) on **Kirjasto**-välilehdellä."
-          }
-        },
-        "id": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Pelajaran %1$lld–%2$lld masing-masing membalik satu keputusan di aplikasi yang sama. Pelajaran %3$lld–%4$lld mencakup apa yang tidak bisa ditunjukkan aplikasi itu, seperti urutan overflow · efek tepi di atas foto · pemotongan pada ukuran teks besar · lencana · tab palsu. Pustaka yang lebih luas (68 topik · 100 kesalahan · 7 prinsip) ada di tab **Pustaka**."
-          }
-        },
-        "nb": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Leksjon %1$lld–%2$lld snur hver sin beslutning i den samme appen. Leksjon %3$lld–%4$lld dekker det den appen ikke kan vise, for eksempel overflytsrekkefølge · kanteffekter over bilder · avkorting ved stor tekst · merker · falske faner. Det bredere biblioteket (68 emner · 100 feil · 7 prinsipper) finner du i **Bibliotek**-fanen."
-          }
-        },
-        "nl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Les %1$lld–%2$lld draaien elk één beslissing om in dezelfde app. Les %3$lld–%4$lld behandelen wat die app niet kan laten zien, zoals de volgorde bij overflow · randeffecten boven foto's · afkappen bij grote tekstgroottes · badges · nep-tabbladen. De bredere bibliotheek (68 onderwerpen · 100 fouten · 7 principes) staat op het tabblad **Bibliotheek**."
-          }
-        },
-        "pl": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lekcje %1$lld–%2$lld odwracają po jednej decyzji w tej samej aplikacji. Lekcje %3$lld–%4$lld obejmują to, czego ta aplikacja nie może pokazać, np. kolejność przepełnienia · efekty krawędzi nad zdjęciami · obcinanie przy dużych rozmiarach tekstu · plakietki · fałszywe karty. Szersza biblioteka (68 tematów · 100 błędów · 7 zasad) jest na karcie **Biblioteka**."
-          }
-        },
-        "sv": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "Lektion %1$lld–%2$lld vänder var och en på ett beslut i samma app. Lektion %3$lld–%4$lld täcker det som appen inte kan visa, till exempel överflödesordning · kanteffekter över foton · kapning vid stora textstorlekar · märken · falska flikar. Det bredare biblioteket (68 ämnen · 100 misstag · 7 principer) finns på fliken **Bibliotek**."
-          }
-        },
-        "tr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%1$lld–%2$lld. dersler aynı uygulamada birer kararı tersine çevirir. %3$lld–%4$lld. dersler o uygulamanın gösteremediği şeyleri kapsar; taşma sırası · fotoğraflar üzerindeki kenar efektleri · büyük metin boyutlarında kesilme · rozetler · sahte sekmeler gibi. Daha geniş kitaplık (68 konu · 100 hata · 7 ilke) **Kitaplık** sekmesinde."
-          }
-        },
-        "ar": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "الدروس %1$lld–%2$lld يقلب كل منها قرارًا واحدًا في التطبيق نفسه. والدروس %3$lld–%4$lld تتناول ما لا يستطيع ذلك التطبيق إظهاره، مثل ترتيب الفائض · تأثير الحافة فوق الصور · الاقتطاع في الخط الكبير · الشارات · علامات التبويب الزائفة. والمراجع الأوسع (68 بندًا · 100 خطأ · 7 مبادئ) في علامة تبويب **المراجع**."
-          }
-        }
-      }
-    },
     "애니메이션이 부드러운지": {
       "localizations": {
         "en": {
@@ -294060,7 +293906,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Следующий — урок %lld «%@»."
+            "value": "Следующий: урок %lld «%@»."
           }
         },
         "sv": {
@@ -294208,7 +294054,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Следующий — урок %lld «%@». Этот урок доступен в Pro."
+            "value": "Следующий: урок %lld «%@». Этот урок доступен в Pro."
           }
         },
         "sv": {
@@ -294948,7 +294794,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Если не указать — следующий урок (тот, что не закончен)"
+            "value": "Если не указать, берётся следующий урок (тот, что не закончен)"
           }
         },
         "sv": {

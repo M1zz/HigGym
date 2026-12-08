@@ -10,7 +10,7 @@
 //  앱을 열지 않고 답하는 것 두 가지:
 //  "앱 디자인 실습 다음 레슨 뭐야" → 다음 레슨(LessonEntity, 글로 넘어간다)
 //  "앱 디자인 실습에 배운 점 남겨줘" → 레슨의 '배운 것' 에 한 줄을 더한다(다른 앱의 글을 받는다).
-//  Pro 로 잠긴 레슨에는 쓰지 않는다 — 앱에서 열 수 없는 레슨이기 때문이다.
+//  Pro 로 잠긴 레슨에는 쓰지 않는다: 앱에서 열 수 없는 레슨이기 때문이다.
 //
 
 import AppIntents
@@ -133,7 +133,7 @@ struct OpenNoteIntent: OpenIntent {
     }
 }
 
-/// 노트를 글로 넘긴다 — "레슨 제목" 과 쓴 글.
+/// 노트를 글로 넘긴다: "레슨 제목" 과 쓴 글.
 extension NoteEntity: Transferable {
     static var transferRepresentation: some TransferRepresentation {
         ProxyRepresentation { "\($0.lessonTitle)\n\($0.text)" }
@@ -198,7 +198,7 @@ struct LessonQuery: EntityStringQuery {
     }
 }
 
-/// "다음 레슨 뭐야" — 하다 만 레슨, 없으면 아직 안 마친 첫 편.
+/// "다음 레슨 뭐야": 하다 만 레슨, 없으면 아직 안 마친 첫 편.
 struct NextLessonIntent: AppIntent {
     static let title: LocalizedStringResource = "다음 레슨"
     static let description = IntentDescription("다음에 할 레슨을 알려 줍니다. 하다 만 레슨이 있으면 그 레슨입니다.")
