@@ -11,6 +11,10 @@ struct CourseHomeView: View {
     @Environment(Router.self) private var router
     @ObservedObject private var pro = HigGymPro.shared
     @State private var playing: Lesson?
+    /// 첫 편을 마친 직후 한 번 뜨는 결제 화면. 무료로 쓰는 사람에게 평생 한 번뿐이다.
+    @State private var offersAfterFirstLesson = false
+    @State private var showsFirstLessonPaywall = false
+    @AppStorage("firstLessonPaywallShown") private var firstLessonPaywallShown = false
 
     var body: some View {
         NavigationStack {
@@ -48,6 +52,23 @@ struct CourseHomeView: View {
                 router.lessonToOpen = nil
                 playing = Lesson.lesson(id)
             }
+        }
+        // 첫 편을 마친 순간 — 해 본 방식이 손에 남아 있을 때라 이어 갈 마음이 가장 크다.
+        // 레슨 화면이 닫힌 뒤에 띄우고, 닫으면 다시 뜨지 않는다. 이미 여러 편을 마친 사람에게는 뜨지 않는다.
+        .onChange(of: notebook.completedCount) { old, new in
+            if old == 0, new >= 1, !firstLessonPaywallShown, !pro.hasPro { offersAfterFirstLesson = true }
+        }
+        .onChange(of: playing?.id) { _, id in
+            guard id == nil, offersAfterFirstLesson else { return }
+            offersAfterFirstLesson = false
+            firstLessonPaywallShown = true
+            Task {
+                try? await Task.sleep(for: .seconds(0.6))
+                showsFirstLessonPaywall = true
+            }
+        }
+        .fullScreenCover(isPresented: $showsFirstLessonPaywall) {
+            HigGymPaywallView(feature: .firstLesson).arabicLayout()
         }
         .fullScreenCover(item: $playing) { lesson in Group {
             // 잠긴 편이면 그 자리에 결제 화면이 뜨고, 결제하면 같은 자리에서 레슨이 열린다.

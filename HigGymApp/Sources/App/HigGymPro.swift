@@ -47,6 +47,8 @@ final class HigGymPro: ObservableObject {
         case quizMode
         /// 실전 문항 (기준 → 화면 고르기 · 화면 → 이유 고르기).
         case liveQuiz
+        /// 첫 편을 마친 직후 한 번 (→ CourseHomeView). 막힌 것이 아니라 해 본 것을 이어 가자고 권한다.
+        case firstLesson
         /// 특정 기능 없이 설정에서 연 경우.
         case general
 
@@ -58,6 +60,7 @@ final class HigGymPro: ObservableObject {
             case .quizChapter(let n):   "quizChapter.\(n)"
             case .quizMode:             "quizMode"
             case .liveQuiz:             "liveQuiz"
+            case .firstLesson:          "firstLesson"
             case .general:              "general"
             }
         }
@@ -126,7 +129,7 @@ final class HigGymPro: ObservableObject {
             return gate.allows(Key.quizMode)
         case .liveQuiz:
             return gate.allows(Key.liveQuiz)
-        case .general:
+        case .firstLesson, .general:
             return gate.isUnlocked
         }
     }

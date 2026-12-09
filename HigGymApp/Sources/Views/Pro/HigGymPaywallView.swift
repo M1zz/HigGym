@@ -99,6 +99,8 @@ struct HigGymPaywallView: View {
             return String(localized: "이 장의 퀴즈는 Pro에서 열립니다. 모든 장과 훈련 모드로 판단을 손에 익힙니다.")
         case .quizMode, .liveQuiz:
             return String(localized: "이 훈련은 Pro에서 열립니다. 화면을 보고 판단하는 문제를 끝까지 풉니다.")
+        case .firstLesson:
+            return String(localized: "첫 편을 마쳤습니다. 방금 한 그 방식으로 나머지 \(Lesson.all.count - 1)편과 실수, 실습실, 퀴즈까지 이어 갑니다.", locale: HGLanguage.locale)
         case .general:
             return String(localized: "주간, 월간 구독이나 평생 이용권으로 모든 레슨과 자료를 엽니다. 무료로 해 본 그 방식 그대로입니다.")
         }

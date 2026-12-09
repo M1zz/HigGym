@@ -295278,6 +295278,154 @@
           }
         }
       }
+    },
+    "첫 편을 마쳤습니다. 방금 한 그 방식으로 나머지 %lld편과 실수, 실습실, 퀴즈까지 이어 갑니다.": {
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You finished your first lesson. Carry on the same way through the other %lld, plus mistakes, labs, and quizzes."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You finished your first lesson. Carry on the same way through the other %lld, plus mistakes, labs and quizzes."
+          }
+        },
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنهيت درسك الأول. تابع بالطريقة نفسها في الدروس الـ%lld الباقية، ومعها الأخطاء والمختبرات والاختبارات."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dokončili jste první lekci. Stejným způsobem pokračujte zbylými %lld lekcemi, chybami, laboratořemi i kvízy."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du har gennemført din første lektion. Fortsæt på samme måde med de andre %lld, fejl, øvelser og quizzer."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du hast deine erste Lektion geschafft. Mach genauso weiter mit den übrigen %lld, den Fehlern, Laboren und Quizzen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ολοκλήρωσες το πρώτο μάθημα. Συνέχισε με τον ίδιο τρόπο στα υπόλοιπα %lld, στα λάθη, στα εργαστήρια και στα κουίζ."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminaste tu primera lección. Sigue igual con las otras %lld, los errores, los laboratorios y los cuestionarios."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suoritit ensimmäisen oppitunnin. Jatka samalla tavalla loput %lld, virheet, harjoitukset ja visat."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous avez terminé votre première leçon. Continuez de la même façon avec les %lld autres, les erreurs, les ateliers et les quiz."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kamu sudah menyelesaikan pelajaran pertama. Lanjutkan dengan cara yang sama ke %lld pelajaran lainnya, kesalahan, lab, dan kuis."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hai finito la prima lezione. Continua allo stesso modo con le altre %lld, gli errori, i laboratori e i quiz."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最初のレッスンを終えました。同じやり方で、残り%lld本のレッスンと失敗例、実習室、クイズへ進めます。"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du har fullført den første leksjonen. Fortsett på samme måte med de andre %lld, feil, øvinger og quizer."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Je hebt je eerste les afgerond. Ga op dezelfde manier verder met de andere %lld, de fouten, labs en quizzen."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ukończyłeś pierwszą lekcję. W ten sam sposób przejdź pozostałe %lld, błędy, ćwiczenia i quizy."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Você terminou a primeira lição. Siga do mesmo jeito pelas outras %lld, pelos erros, laboratórios e quizzes."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Вы прошли первый урок. Продолжайте так же: остальные %lld уроков, ошибки, практикумы и тесты."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Du har klarat din första lektion. Fortsätt på samma sätt med de andra %lld, misstagen, labbarna och quizen."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "คุณเรียนบทแรกจบแล้ว ไปต่อแบบเดียวกันกับอีก %lld บท พร้อมข้อผิดพลาด ห้องฝึก และแบบทดสอบ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk dersini bitirdin. Aynı yolla kalan %lld derse, hatalara, atölyelere ve testlere devam et."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bạn đã học xong bài đầu tiên. Tiếp tục cùng cách đó với %lld bài còn lại, các lỗi sai, phòng thực hành và câu đố."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你完成了第一课。用同样的方式继续剩下的 %lld 课，还有错误案例、实验室和测验。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "你完成了第一課。用同樣的方式繼續剩下的 %lld 課，還有錯誤案例、實驗室和測驗。"
+          }
+        }
+      }
     }
   },
   "version": "1.0"
