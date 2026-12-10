@@ -72,7 +72,7 @@ Learn interface rules by doing
 
 ### 키워드
 
-tabbar,wireframe,components,tutorial,prototype,typography,portfolio,accessibility,guidelines,ios
+tabbar,usability,wireframe,toolbar,prototype,accessibility,guidelines,interview,patterns,dark,mode
 
 ### 프로모션 텍스트
 
@@ -192,7 +192,7 @@ https://m1zz.github.io/HigGym/en/app/
 
 ### 키워드
 
-ガイドライン,タブバー,ユーザビリティ,ワイヤーフレーム,UI練習,UIデザイン,UXデザイン,デザイン勉強,プロトタイプ,ポートフォリオ,アクセシビリティ,開発者,タイポグラフィ,エンジニア,クイズ
+ガイドライン,タブバー,ユーザビリティ,ワイヤーフレーム,UI設計,デザイン練習,UIデザイン,ダークモード,アプリ開発,インタラクション,デザイナー,UXデザイン,プロトタイプ,ポートフォリオ
 
 ### 프로모션 텍스트
 
@@ -252,7 +252,7 @@ App 设计实践：UI/UX 练习
 
 ### 키워드
 
-标签栏,作品集,可用性,线框图,原型,弹层,设计面试,设计规范,设计练习,UX设计,UI设计,产品设计,设计学习,无障碍,规范,深色模式,移动端,测验,案例,交互,面试,前端,产品经理,开发者,技巧
+标签栏,可用性,线框图,原型,弹层,前端,设计面试,作品集,深色模式,UI规范,交互规范,人机界面,用户体验,产品设计,导航栏,iOS设计,设计规范,无障碍,交互,产品经理,面试,开发者,规范,测验
 
 ### 프로모션 텍스트
 
