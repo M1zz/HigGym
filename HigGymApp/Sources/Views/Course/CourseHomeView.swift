@@ -53,7 +53,7 @@ struct CourseHomeView: View {
                 playing = Lesson.lesson(id)
             }
         }
-        // 첫 편을 마친 순간 — 해 본 방식이 손에 남아 있을 때라 이어 갈 마음이 가장 크다.
+        // 첫 편을 마친 순간: 해 본 방식이 손에 남아 있을 때라 이어 갈 마음이 가장 크다.
         // 레슨 화면이 닫힌 뒤에 띄우고, 닫으면 다시 뜨지 않는다. 이미 여러 편을 마친 사람에게는 뜨지 않는다.
         .onChange(of: notebook.completedCount) { old, new in
             if old == 0, new >= 1, !firstLessonPaywallShown, !pro.hasPro { offersAfterFirstLesson = true }
