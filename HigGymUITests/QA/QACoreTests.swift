@@ -200,9 +200,11 @@ final class QACoreTests: XCTestCase {
         XCTAssertFalse(chapter.label.contains("Pro"), "무료라던 퀴즈 첫 장이 잠겨 있다")
         XCTAssertTrue(QA.button(app, startsWith: "2, Text").label.contains("Pro"), "퀴즈 둘째 장에 잠금 표시가 없다")
         chapter.tap()
-        let option = QA.button(app, startsWith: "적절하다")
-        XCTAssertTrue(option.waitForExistence(timeout: 6), "퀴즈 문항이 뜨지 않는다")
-        option.tap()
+        // 첫 문항은 켤 때마다 다르다. 보기의 글이 아니라 자리로 찾는다(문항 번호 아래 첫 넓은 단추).
+        XCTAssertTrue(QA.text(app, containing: "1 / 12").waitForExistence(timeout: 6), "퀴즈 문항이 뜨지 않는다")
+        let option = app.buttons.allElementsBoundByIndex.first { $0.isHittable && $0.frame.width > 250 && $0.frame.minY > 180 }
+        XCTAssertNotNil(option, "퀴즈 문항에 고를 보기가 없다")
+        option?.tap()
         XCTAssertTrue(app.buttons["다음 문제"].waitForExistence(timeout: 4), "답을 골라도 해설과 다음 문제가 나오지 않는다")
         XCTAssertTrue(app.staticTexts["정답"].exists || app.staticTexts["오답"].exists, "답을 골라도 맞았는지 알려 주지 않는다")
         app.buttons["다음 문제"].tap()
