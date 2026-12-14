@@ -60,6 +60,22 @@ struct ServiceTests {
             #expect(leaked == 0, "\(language) \(resource).json 에 번역 안 된 한글 \(leaked)자")
         }
     }
+
+    /// 앞으로 만들 기능은 앱의 모든 언어로 읽혀야 한다. 키가 표에서 빠지면 한국어 원문이 그대로 나온다.
+    @Test func 앞으로_만들_기능은_모든_언어에서_한국어가_새지_않는다() throws {
+        let app = Bundle(for: NotebookStore.self)
+        let languages = app.localizations.filter { $0 != "ko" && $0 != "Base" }
+        #expect(languages.count >= 24, "앱 언어가 \(languages.count)개뿐이다: \(languages)")
+        for language in languages {
+            let path = try #require(app.path(forResource: language, ofType: "lproj"))
+            let localized = try #require(Bundle(path: path))
+            for item in HigGymSpec.roadmap(in: localized) {
+                for text in [item.title, item.detail ?? ""] {
+                    #expect(!ContentLocalization.containsHangul(text), "\(language) 로드맵 \(item.id) 에 한글: \(text)")
+                }
+            }
+        }
+    }
 }
 
 private final class RecordingAnalytics: LeeoAnalytics, @unchecked Sendable {

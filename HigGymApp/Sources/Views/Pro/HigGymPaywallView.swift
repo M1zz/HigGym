@@ -21,6 +21,7 @@ struct HigGymPaywallView: View {
     @Environment(\.purchase) private var purchaseAction
     @Environment(\.dismiss) private var dismiss
     @Environment(\.openURL) private var openURL
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     /// 처음 고른 상태는 월간이다. 주간은 맛보기, 평생은 결심이 선 사람의 몫이다.
     @State private var selectedID = HigGymPro.monthlyID
@@ -31,10 +32,20 @@ struct HigGymPaywallView: View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(alignment: .leading, spacing: 22) {
-                    hero
-                    planPicker
-                    benefits
-                    promise
+                    if typeSize.isAccessibilitySize {
+                        // 아주 큰 글자에서는 머리글만으로 첫 화면이 찬다. 고를 값을 먼저 보이고,
+                        // 결제 단추 아래에 붙던 안내와 링크는 내용 끝으로 옮겨 밀리는 자리를 넓힌다.
+                        planPicker
+                        hero
+                        benefits
+                        promise
+                        terms
+                    } else {
+                        hero
+                        planPicker
+                        benefits
+                        promise
+                    }
                 }
                 .padding(.horizontal, 22)
                 .padding(.top, 56)
@@ -222,25 +233,31 @@ struct HigGymPaywallView: View {
         return Button {
             selectedID = plan.id
         } label: {
-            HStack(spacing: 12) {
-                Image(systemName: selected ? "checkmark.circle.fill" : "circle")
-                    .font(.title3)
-                    .foregroundStyle(selected ? .hgAccent : .hgDim)
-                    .accessibilityHidden(true)
-                VStack(alignment: .leading, spacing: 2) {
-                    Text(title(plan.kind))
-                        .font(.callout.weight(.semibold))
-                        .foregroundStyle(.hgText)
-                    Text(detail(plan.kind))
-                        .font(.footnote)
-                        .foregroundStyle(.hgMuted)
+            planRowLayout {
+                HStack(alignment: .firstTextBaseline, spacing: 12) {
+                    Image(systemName: selected ? "checkmark.circle.fill" : "circle")
+                        .font(.title3)
+                        .foregroundStyle(selected ? .hgAccent : .hgDim)
+                        .accessibilityHidden(true)
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text(title(plan.kind))
+                            .font(.callout.weight(.semibold))
+                            .foregroundStyle(.hgText)
+                            .fixedSize(horizontal: false, vertical: true)
+                        Text(detail(plan.kind))
+                            .font(.footnote)
+                            .foregroundStyle(.hgMuted)
+                            .fixedSize(horizontal: false, vertical: true)
+                    }
                 }
-                Spacer(minLength: 8)
+                if !typeSize.isAccessibilitySize { Spacer(minLength: 8) }
                 Text(priceLabel(plan))
                     .font(.callout.weight(.bold))
                     .foregroundStyle(.hgText)
                     .monospacedDigit()
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(.horizontal, 14)
             .padding(.vertical, 12)
             .background(Color.hgCard, in: .rect(cornerRadius: 14))
@@ -253,6 +270,13 @@ struct HigGymPaywallView: View {
         .buttonStyle(.plain)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(selected ? [.isButton, .isSelected] : .isButton)
+    }
+
+    /// 값이 옆에 붙으면 아주 큰 글자에서 이름과 값이 서로 밀어 둘 다 잘린다. 그때는 아래로 쌓는다.
+    private var planRowLayout: AnyLayout {
+        typeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8))
+            : AnyLayout(HStackLayout(spacing: 12))
     }
 
     private func title(_ kind: Plan.Kind) -> String {
@@ -291,13 +315,6 @@ struct HigGymPaywallView: View {
                     .padding(.vertical, 15)
             } else if let plan = selectedPlan {
                 buyButton(plan)
-                Text(plan.kind == .lifetime
-                     ? String(localized: "결제는 App Store 계정으로 한 번만 청구됩니다.")
-                     : String(localized: "구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되고, App Store 계정으로 청구됩니다. 설정 › Apple 계정 › 구독에서 언제든 해지할 수 있습니다."))
-                    .font(.caption2)
-                    .foregroundStyle(.hgDim)
-                    .multilineTextAlignment(.center)
-                    .fixedSize(horizontal: false, vertical: true)
             } else if store.isLoadingProducts {
                 ProgressView()
                     .frame(maxWidth: .infinity)
@@ -322,7 +339,34 @@ struct HigGymPaywallView: View {
                     .multilineTextAlignment(.center)
             }
 
-            HStack(spacing: 18) {
+            if !typeSize.isAccessibilitySize { terms }
+        }
+        .padding(.horizontal, 22)
+        .padding(.top, 14)
+        .padding(.bottom, 12)
+        .background(Color.hgBackground)
+        .overlay(alignment: .top) { Divider().overlay(Color.hgLine) }
+    }
+
+    /// 자동 갱신 안내와 복원 · 약관 · 개인정보 링크. 보통은 결제 단추 바로 아래,
+    /// 아주 큰 글자에서는 내용 끝에 둔다 (붙박이 칸이 화면을 다 차지하지 않게).
+    @ViewBuilder
+    private var terms: some View {
+        VStack(spacing: 10) {
+            if !pro.hasPro, let plan = selectedPlan {
+                Text(plan.kind == .lifetime
+                     ? String(localized: "결제는 App Store 계정으로 한 번만 청구됩니다.")
+                     : String(localized: "구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되고, App Store 계정으로 청구됩니다. 설정 › Apple 계정 › 구독에서 언제든 해지할 수 있습니다."))
+                    .font(.caption2)
+                    .foregroundStyle(.hgDim)
+                    .multilineTextAlignment(.center)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+
+            let links = typeSize.isAccessibilitySize
+                ? AnyLayout(VStackLayout(spacing: 12))
+                : AnyLayout(HStackLayout(spacing: 18))
+            links {
                 Button {
                     Task { await store.restore() }
                 } label: {
@@ -340,11 +384,7 @@ struct HigGymPaywallView: View {
             .font(.footnote)
             .tint(.hgMuted)
         }
-        .padding(.horizontal, 22)
-        .padding(.top, 14)
-        .padding(.bottom, 12)
-        .background(Color.hgBackground)
-        .overlay(alignment: .top) { Divider().overlay(Color.hgLine) }
+        .frame(maxWidth: .infinity)
     }
 
     private func buyButton(_ plan: Plan) -> some View {
