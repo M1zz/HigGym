@@ -1,8 +1,8 @@
 {
   "date": "2026-12-14",
-  "commit": "5b4262e",
+  "commit": "c032a10",
   "verdict": "needs-human",
-  "passed": 30,
+  "passed": 32,
   "failed": 1,
   "bugs": [
     {
@@ -14,7 +14,21 @@
     },
     {
       "id": "B2",
-      "title": "영어 실수 목록에서 꼬리표 글자가 두세 자씩 끊겨 세로로 쌓인다",
+      "title": "큰 글자에서 요금 안내의 요금 칸이 한 칸도 다 보이지 않는다",
+      "severity": "medium",
+      "locale": "ko, en-US",
+      "test": ""
+    },
+    {
+      "id": "B3",
+      "title": "큰 글자에서 항목 이름이 잘린다 (릴리즈노트는 잘리지 않는다고 함)",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": ""
+    },
+    {
+      "id": "B4",
+      "title": "영어 실수 목록에서 꼬리표 글자가 끊겨 세로로 쌓인다",
       "severity": "low",
       "locale": "en-US, ko",
       "test": ""
@@ -22,24 +36,24 @@
   ],
   "notChecked": [
     "막힘(돌아서 감): HigGymUITests/QA/ 가 프로젝트의 화면 테스트 타겟에 들어가지 않는다. 레포 밖 임시 실행기(/tmp/higgym-qa/runner)로 돌렸고, 레포의 스킴으로는 QA 시험이 돌지 않는다",
-    "실습실: 자리 넣기는 한 자리 한 가지, 고르개는 Inline · Drawer, 루트 화면 스위치까지. 나머지 조합과 코드 복사",
-    "버튼: 샘플 앱의 검색 · 폴더 제목 메뉴 · 노트 속 더 보기(…), 레슨 표본 앱 안, 피드백 보내기(누르기 전까지만), 파일에서 가져오기로 실제 파일 고르기",
-    "영어 순회 직후 폰 연결이 끊겨(unavailable) 실패를 한 번 더 돌려 보지 못했다. 같은 실패가 지난 두 실행에서도 같았다",
-    "폰의 앱에 QA 글 · 레슨 마침 · 퀴즈 기록 · 실수 5번 '겪어본 실수' 표시 · 직접 백업 몇 줄이 남아 있다. iCloud 자동 백업은 새로 깐 뒤 켜진 채로 몇 분 돌았고 시험이 껐다",
-    "지난 QA 실행에서 결제창이 한 번 떴다가 취소됨: 이 폰 계정에 구독이 생기지 않았는지 사람이 확인",
+    "큰 글자 요금 안내의 좁은 틈 안에서 손으로 밀면 요금 세 칸이 다 보이는지",
+    "큰 글자는 한 단계(AX-L)만, 레슨 1 · 자료 다섯 칸 첫 화면 · 요금 안내 · 설정 첫 화면만",
     "퀴즈 문항 396개라는 수 (무료 상태에서는 첫 장만 열림)",
     "잠긴 것의 속: 레슨 4~23, 실수 11~100, 실습실 네 종, 퀴즈 나머지 장과 훈련 모드",
-    "항목 68개 가운데 다섯, 원칙 하나(8.1.1), 실수 상세 하나(1번)만 열어 봄",
+    "실습실의 나머지 조합과 코드 복사, 샘플 앱의 검색 · 폴더 제목 메뉴 · 노트 속 더 보기, 레슨 표본 앱 안의 단추",
+    "항목 68개 가운데 다섯, 원칙 하나(8.1.1), 실수 상세 둘(1번 · 5번)만 열어 봄",
     "Siri 에게 다음 레슨 묻기, 단축어로 배운 점 남기기 (안내 화면까지만 봄)",
-    "큰 글자에서 잘리지 않는지 (폰 설정을 바꿔야 함)",
-    "실제 결제, 구매 복원, 응원하기 결제, 바깥 링크, 피드백 전송, 내보낸 파일의 내용, iCloud 에서 되살리기",
+    "iCloud 백업 올리기와 되살리기 (시뮬레이터는 iCloud 로그인이 없음)",
+    "요금이 스토어 빌드에서 원화로 나오는지 (시뮬레이터에서는 한국어 화면도 달러)",
+    "실제 결제, 구매 복원, 응원하기 결제, 바깥 링크, 피드백 전송, 내보낸 파일의 내용",
+    "지난 실행의 의심 가운데 이번에 다시 살피지 않은 것: 샘플 앱 새 노트의 '4개월 전', 노트 지우는 길 없음, 한국어 백업 알림의 OK, 실습실 비우기 자리",
     "다국어: en-GB, ja, zh-Hans, zh-Hant, ru, es, de, fr, it, pt-BR, th, vi, cs, da, el, fi, id, nb, nl, pl, sv, tr, ar (이번 실행 범위 밖)",
     "macOS 판"
   ],
   "suspects": [
     {
       "id": "S1",
-      "title": "기기 안에만 저장하고 어디에도 보내지 않는다는 약속(스토어 · 요금 안내 · 첫 안내)과 달리 iCloud 자동 백업이 처음부터 켜져 있다",
+      "title": "기기 안에만 저장한다는 약속(스토어 · 요금 안내)과 달리 iCloud 자동 백업이 처음부터 켜져 있다",
       "severity": "medium",
       "locale": "ko, en-US",
       "test": "HigGymUITests/QADeepTests/testBackupSwitchPersistsAndBackupNowAddsEntry"
@@ -53,69 +67,41 @@
     },
     {
       "id": "S3",
-      "title": "앞으로 만들 기능이 이미 있는 백업과 내보내기를 앞으로 만든다고 한다",
+      "title": "앞으로 만들 기능이 이미 있는 백업과 내보내기 · 하던 일 이어서 하기를 앞으로 만든다고 한다",
       "severity": "low",
       "locale": "ko, en-US",
       "test": "HigGymUITests/QALocaleTests/testTourKorean"
     },
     {
       "id": "S4",
-      "title": "샘플 앱에서 방금 쓴 새 노트의 수정 시각이 4개월 전으로 나온다",
+      "title": "레슨 첫 화면에서 말풍선이 다음 단추의 첫 누름을 먹고, 큰 글자에서는 과제 글을 덮는다",
       "severity": "low",
-      "locale": "ko",
-      "test": "HigGymUITests/QAMoreTests/testSampleAppNewNoteAppearsAndSwipeDeletes"
+      "locale": "ko, en-US",
+      "test": "HigGymUITests/QALargeTextTests/testLargeTextKorean"
     },
     {
       "id": "S5",
-      "title": "노트 탭에서 노트를 지우는 길이 없다",
-      "severity": "low",
-      "locale": "ko",
-      "test": "HigGymUITests/QADeepTests/testRedoLessonKeepsEditedNoteAfterRelaunch"
-    },
-    {
-      "id": "S6",
-      "title": "레슨 첫 화면에서 말풍선이 다음 단추의 첫 누름을 먹는다",
-      "severity": "low",
-      "locale": "ko, en-US",
-      "test": "HigGymUITests/QACoreTests/testLessonFiveStepsWritesNoteThatSurvivesRelaunch"
-    },
-    {
-      "id": "S7",
-      "title": "항목 목록의 이름 · 머리줄과 실습실 고르개 글이 기본 글자 크기에서 잘린다",
-      "severity": "low",
-      "locale": "ko, en-US",
-      "test": "HigGymUITests/QALocaleTests/testTourEnglishUS"
-    },
-    {
-      "id": "S8",
-      "title": "한국어 화면에서 항목 이름 · 퀴즈 장 이름 · 실습실 고르개가 영어 그대로다",
+      "title": "한국어 화면에서 항목 이름 · 퀴즈 장 이름 · 원칙 제목 일부가 영어 그대로다",
       "severity": "low",
       "locale": "ko",
       "test": "HigGymUITests/QALocaleTests/testTourKorean"
     },
     {
-      "id": "S9",
-      "title": "한국어 화면의 '백업했어요' 알림 단추가 OK 다",
+      "id": "S6",
+      "title": "영어 자료 첫 화면에서 원칙 칸만 단수 'Principle 7 items' 다",
       "severity": "low",
-      "locale": "ko",
-      "test": "HigGymUITests/QADeepTests/testBackupSwitchPersistsAndBackupNowAddsEntry"
+      "locale": "en-US",
+      "test": "HigGymUITests/QALocaleTests/testTourEnglishUS"
     },
     {
-      "id": "S10",
+      "id": "S7",
       "title": "피드백 양식에 이 앱에 없는 위젯 · 키보드 · 알림 문제가 고르기로 나온다",
       "severity": "low",
       "locale": "ko, en-US",
       "test": "HigGymUITests/QADeepTests/testBackupExportAndFeedbackFormOpen"
-    },
-    {
-      "id": "S11",
-      "title": "툴바 실습실의 비우기 단추가 옆으로 끝까지 밀어야 나온다",
-      "severity": "low",
-      "locale": "ko",
-      "test": "HigGymUITests/QAMoreTests/testLabSlotAddChangesVerdictAndCodeOpens"
     }
   ],
-  "device": "POS-KJ29XWKT6H (iPhone 16 Plus, 실기기)",
+  "device": "iPhone 18 Pro Max 시뮬레이터 (iOS 27.2)",
   "locales": [
     "ko",
     "en-US"

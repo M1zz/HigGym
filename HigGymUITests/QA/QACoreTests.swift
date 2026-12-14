@@ -202,6 +202,8 @@ final class QACoreTests: XCTestCase {
         chapter.tap()
         // 첫 문항은 켤 때마다 다르다. 보기의 글이 아니라 자리로 찾는다(문항 번호 아래 첫 넓은 단추).
         XCTAssertTrue(QA.text(app, containing: "1 / 12").waitForExistence(timeout: 6), "퀴즈 문항이 뜨지 않는다")
+        sleep(1)
+        QA.record(app, "core-quiz-question", in: self)
         let option = app.buttons.allElementsBoundByIndex.first { $0.isHittable && $0.frame.width > 250 && $0.frame.minY > 180 }
         XCTAssertNotNil(option, "퀴즈 문항에 고를 보기가 없다")
         option?.tap()

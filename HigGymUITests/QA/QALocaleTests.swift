@@ -55,7 +55,8 @@ final class QALocaleTests: XCTestCase {
             for step in 0..<5 {
                 sleep(1)
                 scan(app, "02-lesson-step\(step + 1)", language: language)
-                if step < 4 { next.tap(); usleep(600_000) }
+                // 레슨은 지난번에 멈춘 단계에서 다시 열린다. 먼저 끝나 버렸으면(다음 단추 없음) 더 누르지 않는다.
+                if step < 4, next.exists { next.tap(); usleep(600_000) }
             }
         } else { XCTFail("\(language): 레슨 1 이 열리지 않는다") }
         app.terminate()
