@@ -204,7 +204,8 @@ final class QACoreTests: XCTestCase {
         XCTAssertTrue(QA.text(app, containing: "1 / 12").waitForExistence(timeout: 6), "퀴즈 문항이 뜨지 않는다")
         sleep(1)
         QA.record(app, "core-quiz-question", in: self)
-        let option = app.buttons.allElementsBoundByIndex.first { $0.isHittable && $0.frame.width > 250 && $0.frame.minY > 180 }
+        // 그림 넷 가운데 고르는 문항은 보기가 좁은 카드다(넓은 단추만 찾으면 그 문항이 첫 문항일 때 놓친다).
+        let option = app.buttons.allElementsBoundByIndex.first { $0.isHittable && $0.frame.width > 150 && $0.frame.height > 40 && $0.frame.minY > 180 }
         XCTAssertNotNil(option, "퀴즈 문항에 고를 보기가 없다")
         option?.tap()
         XCTAssertTrue(app.buttons["다음 문제"].waitForExistence(timeout: 4), "답을 골라도 해설과 다음 문제가 나오지 않는다")
