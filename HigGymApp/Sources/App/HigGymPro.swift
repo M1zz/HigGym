@@ -26,6 +26,9 @@ final class HigGymPro: ObservableObject {
     /// Pro 선물 (소모성). 받는 사람은 `lifetimeID` 를 산 것과 같아진다.
     /// ⚠️ `productIDs` 에 넣지 않는다. 넣으면 선물을 산 사람 자신이 Pro 가 된다.
     nonisolated static let giftID = "com.leeo.higgym.gift.pro"
+    /// Pro 1개월 선물 (소모성). 받는 사람은 월 구독(`monthlyID`)의 1개월 무료를 App Store 오퍼 코드로 받는다.
+    /// 값은 월 구독보다 20% 싸다(2026-12-15 결정). ⚠️ 이것도 `productIDs` 에 넣지 않는다.
+    nonisolated static let monthlyGiftID = "com.leeo.higgym.gift.pro.monthly"
     /// 개발자 응원 팁 (소모성), 작은 것부터. 아무것도 열지 않는다.
     /// ⚠️ `productIDs` 에 넣지 않는다. 넣으면 팁을 낸 사람이 Pro 가 된다.
     nonisolated static let tipIDs = [
@@ -98,6 +101,8 @@ final class HigGymPro: ObservableObject {
     /// Pro 선물하기 엔진. 상품은 앱이 뜬 뒤에 오고 이 객체는 그 변화를 알리지 않으므로,
     /// 화면은 이 엔진을 따로 관찰한다(`SettingsView` 의 `GiftRows`).
     var gift: LeeoGiftStore? { store.gift }
+    /// 선물 엔진 전부(평생 + 1개월), Spec 에 적은 순서.
+    var gifts: [LeeoGiftStore] { store.gifts }
     /// 팁(응원) 엔진. 선물처럼 화면이 따로 관찰한다.
     var tipJar: LeeoTipJar? { store.tipJar }
     /// 처음부터 함께한 사람이라 결제 없이 Pro 인가.

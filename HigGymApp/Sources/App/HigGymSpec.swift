@@ -66,6 +66,15 @@ enum HigGymSpec: LeeoAppSpec {
                 grantsProductID: HigGymPro.lifetimeID,
                 containerIdentifier: "iCloud.com.Ysoup.FeedbackHub"
             ),
+            // Pro 1개월 선물. 받는 사람에게 월 구독의 1개월 무료가 오퍼 코드로 열린다.
+            // 묶음 열쇠는 저절로 "<번들>#<월 구독 ID>" 다.
+            moreGifts: [LeeoGiftConfig(
+                productID: HigGymPro.monthlyGiftID,
+                grantsProductID: HigGymPro.monthlyID,
+                containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                sellsGifts: true,
+                term: .month
+            )],
             // 개발자 응원 팁 세 가지. 소모성이고 아무것도 열지 않는다.
             tipJar: LeeoTipJarConfig(productIDs: HigGymPro.tipIDs)
         )
