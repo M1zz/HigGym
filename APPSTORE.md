@@ -106,7 +106,7 @@ Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free
 A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in English, Japanese, and Korean.
+There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in 25 languages.
 
 ### 지원 URL
 
@@ -166,7 +166,7 @@ Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free
 A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 Subscriptions renew automatically at the same price unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in British English, Japanese, and Korean.
+There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in 25 languages, including British English.
 
 ### 지원 URL
 
@@ -226,7 +226,7 @@ https://m1zz.github.io/HigGym/en/app/
 週間プラン、月額プラン、買い切りのいずれかで、すべてのレッスンと資料が開きます。買い切りは一度だけのお支払いです。
 プランは期間終了の24時間前までに解約しない限り、同じ価格で自動更新されます。App Storeのアカウント設定でいつでも管理・解約できます。
 利用規約：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-アカウントは不要で、学習の記録とノートはこの端末とご自身のiCloudにだけ保存され、開発者も見ることはできません。アプリ全体を日本語、英語、韓国語で利用できます。
+アカウントは不要で、学習の記録とノートはこの端末とご自身のiCloudにだけ保存され、開発者も見ることはできません。アプリ全体を日本語を含む25の言語で利用できます。
 
 ### 지원 URL
 
@@ -286,7 +286,7 @@ App 设计实践：UI/UX 练习
 每周订阅、每月订阅或终身使用权可解锁所有课程和资料。终身使用权只需付费一次。
 除非在当前订阅期结束前至少 24 小时取消，否则订阅会以相同价格自动续订。你可以随时在 App Store 账户设置中管理或取消。
 使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-没有账户，学习进度和笔记只保存在你的设备和你自己的 iCloud 中，连开发者也看不到。整个应用提供简体中文、英语、日语和韩语。
+没有账户，学习进度和笔记只保存在你的设备和你自己的 iCloud 中，连开发者也看不到。整个应用支持简体中文在内的 25 种语言。
 
 ### 지원 URL
 
@@ -346,7 +346,7 @@ App 設計實踐：UI/UX 練習
 每週訂閱、每月訂閱或終身使用權可解鎖所有課程和資料。終身使用權只需付費一次。
 除非在當前訂閱期結束前至少 24 小時取消，否則訂閱會以相同價格自動續訂。你可以隨時在 App Store 帳號設定中管理或取消。
 使用條款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-沒有帳號，學習進度和筆記只儲存在你的裝置和你自己的 iCloud 中，連開發者也看不到。整個應用程式提供簡體中文、英語、日語和韓語。
+沒有帳號，學習進度和筆記只儲存在你的裝置和你自己的 iCloud 中，連開發者也看不到。整個應用程式支援繁體中文在內的 25 種語言。
 
 ### 지원 URL
 

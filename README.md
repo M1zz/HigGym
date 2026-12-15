@@ -85,7 +85,7 @@ Each lesson tackles one decision in five steps: try a broken screen, write what 
 - A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 - Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
 - Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-- There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in English, Japanese, and Korean.
+- There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in 25 languages.
 
 </details>
 
