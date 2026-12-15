@@ -46,7 +46,7 @@
 주간 구독, 월간 구독, 평생 이용권 중 하나로 모든 레슨과 자료가 열립니다. 평생 이용권은 한 번만 결제합니다.
 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되며, App Store 계정 설정에서 언제든 해지할 수 있습니다.
 이용약관: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-계정이 없고, 학습 기록과 노트는 기기 안에만 저장됩니다.
+계정이 없고, 학습 기록과 노트는 이 기기와 내 iCloud에만 저장되어 개발자도 볼 수 없습니다.
 
 ### 지원 URL
 
@@ -106,7 +106,7 @@ Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free
 A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-There is no account, and your progress and notes stay on your device. The whole app is available in English, Japanese, and Korean.
+There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in English, Japanese, and Korean.
 
 ### 지원 URL
 
@@ -166,7 +166,7 @@ Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free
 A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 Subscriptions renew automatically at the same price unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-There is no account, and your progress and notes stay on your device. The whole app is available in British English, Japanese, and Korean.
+There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in British English, Japanese, and Korean.
 
 ### 지원 URL
 
@@ -226,7 +226,7 @@ https://m1zz.github.io/HigGym/en/app/
 週間プラン、月額プラン、買い切りのいずれかで、すべてのレッスンと資料が開きます。買い切りは一度だけのお支払いです。
 プランは期間終了の24時間前までに解約しない限り、同じ価格で自動更新されます。App Storeのアカウント設定でいつでも管理・解約できます。
 利用規約：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-アカウントは不要で、学習の記録とノートは端末の中にだけ保存されます。アプリ全体を日本語、英語、韓国語で利用できます。
+アカウントは不要で、学習の記録とノートはこの端末とご自身のiCloudにだけ保存され、開発者も見ることはできません。アプリ全体を日本語、英語、韓国語で利用できます。
 
 ### 지원 URL
 
@@ -286,7 +286,7 @@ App 设计实践：UI/UX 练习
 每周订阅、每月订阅或终身使用权可解锁所有课程和资料。终身使用权只需付费一次。
 除非在当前订阅期结束前至少 24 小时取消，否则订阅会以相同价格自动续订。你可以随时在 App Store 账户设置中管理或取消。
 使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-没有账户，学习进度和笔记只保存在你的设备上。整个应用提供简体中文、英语、日语和韩语。
+没有账户，学习进度和笔记只保存在你的设备和你自己的 iCloud 中，连开发者也看不到。整个应用提供简体中文、英语、日语和韩语。
 
 ### 지원 URL
 
@@ -346,7 +346,7 @@ App 設計實踐：UI/UX 練習
 每週訂閱、每月訂閱或終身使用權可解鎖所有課程和資料。終身使用權只需付費一次。
 除非在當前訂閱期結束前至少 24 小時取消，否則訂閱會以相同價格自動續訂。你可以隨時在 App Store 帳號設定中管理或取消。
 使用條款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-沒有帳號，學習進度和筆記只儲存在你的裝置上。整個應用程式提供簡體中文、英語、日語和韓語。
+沒有帳號，學習進度和筆記只儲存在你的裝置和你自己的 iCloud 中，連開發者也看不到。整個應用程式提供簡體中文、英語、日語和韓語。
 
 ### 지원 URL
 
@@ -406,7 +406,7 @@ https://m1zz.github.io/HigGym/zh-hant/app/
 Недельная подписка, месячная подписка или разовая покупка навсегда открывает все уроки и материалы.
 Подписки продлеваются автоматически по той же цене, если не отменить их минимум за 24 часа до конца периода. Управлять подпиской и отменять её можно в любой момент в настройках учётной записи App Store.
 Условия использования: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Учётной записи нет, прогресс и заметки остаются на вашем устройстве. Всё приложение доступно на русском, английском, японском, корейском и других языках.
+Учётной записи нет. Прогресс и заметки хранятся на вашем устройстве и копируются в ваш личный iCloud, где их не видит никто другой, даже разработчик. Всё приложение доступно на русском, английском, японском, корейском и других языках.
 
 ### 지원 URL
 
@@ -466,7 +466,7 @@ Prueba gratis 3 lecciones, 10 errores, el laboratorio de barra de herramientas y
 Una suscripción semanal, una mensual o una compra única de por vida desbloquea todas las lecciones y recursos.
 Las suscripciones se renuevan automáticamente al mismo precio salvo que se cancelen al menos 24 horas antes del final del periodo. Gestiona o cancela cuando quieras en los ajustes de tu cuenta de App Store.
 Términos de uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-No hay cuenta, y tu progreso y tus notas se quedan en tu dispositivo. Toda la app está disponible en español, inglés, japonés, coreano y otros idiomas.
+No hay cuenta, y tu progreso y tus notas se guardan en tu dispositivo y en tu propio iCloud, donde nadie más, ni siquiera el desarrollador, puede verlos. Toda la app está disponible en español, inglés, japonés, coreano y otros idiomas.
 
 ### 지원 URL
 
@@ -526,7 +526,7 @@ Probiere 3 Lektionen, 10 Fehler, das Symbolleisten-Labor und das erste Quizkapit
 Ein Wochen-Abo, ein Monats-Abo oder ein einmaliger Einmalkauf schaltet alle Lektionen und Inhalte frei.
 Abos verlängern sich automatisch zum selben Preis, sofern sie nicht mindestens 24 Stunden vor Ende des Zeitraums gekündigt werden. Verwalte oder kündige jederzeit in den Einstellungen deines App-Store-Accounts.
 Nutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Es gibt kein Konto, und dein Fortschritt und deine Notizen bleiben auf deinem Gerät. Die ganze App gibt es auf Deutsch, Englisch, Japanisch, Koreanisch und in weiteren Sprachen.
+Es gibt kein Konto, und dein Fortschritt und deine Notizen liegen auf deinem Gerät und in deiner eigenen iCloud, wo niemand sonst sie sehen kann, nicht einmal der Entwickler. Die ganze App gibt es auf Deutsch, Englisch, Japanisch, Koreanisch und in weiteren Sprachen.
 
 ### 지원 URL
 
@@ -586,7 +586,7 @@ Essayez gratuitement 3 leçons, 10 erreurs, le laboratoire de la barre d'outils 
 Un abonnement hebdomadaire, un abonnement mensuel ou un achat unique à vie débloque toutes les leçons et ressources.
 Les abonnements se renouvellent automatiquement au même prix, sauf résiliation au moins 24 heures avant la fin de la période. Gérez ou résiliez à tout moment dans les réglages de votre compte App Store.
 Conditions d'utilisation : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Il n'y a pas de compte, et votre progression et vos notes restent sur votre appareil. Toute l'app est disponible en français, en anglais, en japonais, en coréen et dans d'autres langues.
+Il n'y a pas de compte, et votre progression et vos notes restent sur votre appareil et dans votre propre iCloud, où personne d'autre, pas même le développeur, ne peut les voir. Toute l'app est disponible en français, en anglais, en japonais, en coréen et dans d'autres langues.
 
 ### 지원 URL
 
@@ -646,7 +646,7 @@ Prova gratis 3 lezioni, 10 errori, il laboratorio della barra degli strumenti e 
 Un abbonamento settimanale, un abbonamento mensile o un acquisto unico a vita sblocca ogni lezione e risorsa.
 Gli abbonamenti si rinnovano automaticamente allo stesso prezzo, a meno che non vengano annullati almeno 24 ore prima della fine del periodo. Gestisci o annulla in qualsiasi momento nelle impostazioni del tuo account App Store.
 Condizioni d'uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Non c'è alcun account, e i tuoi progressi e le tue note restano sul tuo dispositivo. L'intera app è disponibile in italiano, inglese, giapponese, coreano e altre lingue.
+Non c'è alcun account, e i tuoi progressi e le tue note restano sul tuo dispositivo e nel tuo iCloud, dove nessun altro, nemmeno lo sviluppatore, può vederli. L'intera app è disponibile in italiano, inglese, giapponese, coreano e altre lingue.
 
 ### 지원 URL
 
@@ -706,7 +706,7 @@ Experimente de graça 3 lições, 10 erros, o laboratório da barra de ferrament
 Uma assinatura semanal, uma assinatura mensal ou uma compra única vitalícia desbloqueia todas as lições e recursos.
 As assinaturas são renovadas automaticamente pelo mesmo preço, a menos que sejam canceladas pelo menos 24 horas antes do fim do período. Gerencie ou cancele a qualquer momento nos ajustes da sua conta da App Store.
 Termos de Uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Não há conta, e seu progresso e suas notas ficam no seu dispositivo. O app inteiro está disponível em português, inglês, japonês, coreano e outros idiomas.
+Não há conta, e seu progresso e suas notas ficam no seu dispositivo e no seu próprio iCloud, onde ninguém mais, nem o desenvolvedor, pode vê-los. O app inteiro está disponível em português, inglês, japonês, coreano e outros idiomas.
 
 ### 지원 URL
 
@@ -766,7 +766,7 @@ UI/UX ที่ดีคือการสะสมการตัดสิน�
 การสมัครสมาชิกรายสัปดาห์ รายเดือน หรือการซื้อแบบตลอดชีพครั้งเดียว ปลดล็อกทุกบทเรียนและทรัพยากร
 การสมัครสมาชิกต่ออายุอัตโนมัติในราคาเดิม เว้นแต่ยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่าบัญชี App Store ของคุณ
 ข้อกำหนดการใช้งาน: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-ไม่มีบัญชี และความคืบหน้ากับโน้ตของคุณอยู่บนอุปกรณ์ของคุณ ทั้งแอปมีให้เลือกในภาษาไทย อังกฤษ ญี่ปุ่น เกาหลี และภาษาอื่น ๆ
+ไม่มีบัญชี และความคืบหน้ากับโน้ตของคุณอยู่บนอุปกรณ์และใน iCloud ของคุณเองเท่านั้น แม้แต่นักพัฒนาก็มองไม่เห็น ทั้งแอปมีให้เลือกในภาษาไทย อังกฤษ ญี่ปุ่น เกาหลี และภาษาอื่น ๆ
 
 ### 지원 URL
 
@@ -826,7 +826,7 @@ Dùng thử miễn phí 3 bài học, 10 lỗi, lab thanh công cụ và chươn
 Một gói đăng ký theo tuần, theo tháng, hoặc mua trọn đời một lần mở khóa mọi bài học và tài nguyên.
 Gói đăng ký tự động gia hạn với cùng mức giá trừ khi bị hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Quản lý hoặc hủy bất cứ lúc nào trong cài đặt tài khoản App Store của bạn.
 Điều khoản sử dụng: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Không có tài khoản, và tiến độ cùng ghi chú của bạn nằm trên thiết bị của bạn. Toàn bộ app có tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Hàn và nhiều ngôn ngữ khác.
+Không có tài khoản, và tiến độ cùng ghi chú của bạn chỉ nằm trên thiết bị và trong iCloud của riêng bạn, ngay cả nhà phát triển cũng không xem được. Toàn bộ app có tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Hàn và nhiều ngôn ngữ khác.
 
 ### 지원 URL
 
@@ -886,7 +886,7 @@ Vyzkoušejte zdarma 3 lekce, 10 chyb, lab panelu nástrojů a první kapitolu kv
 Týdenní předplatné, měsíční předplatné nebo jednorázový doživotní nákup odemkne každou lekci a zdroj.
 Předplatné se automaticky obnovuje za stejnou cenu, pokud není zrušeno alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžete kdykoli v nastavení účtu App Store.
 Podmínky použití: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Není tu žádný účet a váš postup a poznámky zůstávají ve vašem zařízení. Celá aplikace je dostupná v češtině, angličtině, japonštině, korejštině a mnoha dalších jazycích.
+Není tu žádný účet. Váš postup a poznámky jsou uloženy ve vašem zařízení a zálohují se do vašeho vlastního iCloudu, kde je nikdo jiný, ani vývojář, nevidí. Celá aplikace je dostupná v češtině, angličtině, japonštině, korejštině a mnoha dalších jazycích.
 
 ### 지원 URL
 
@@ -946,7 +946,7 @@ Prøv 3 lektioner, 10 fejl, værktøjslinjelaben og det første quizkapitel grat
 Et ugentligt abonnement, et månedligt abonnement eller et enkelt livstidskøb låser alle lektioner og ressourcer op.
 Abonnementer fornyes automatisk til samme pris, medmindre de opsiges mindst 24 timer før perioden udløber. Du kan til enhver tid administrere eller opsige dem i dine App Store-kontoindstillinger.
 Brugsvilkår: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Der er ingen konto, og dine fremskridt og noter bliver på din enhed. Hele appen findes på dansk, engelsk, japansk, koreansk og mange andre sprog.
+Der er ingen konto, og dine fremskridt og noter bliver på din enhed og i din egen iCloud, hvor ingen andre, ikke engang udvikleren, kan se dem. Hele appen findes på dansk, engelsk, japansk, koreansk og mange andre sprog.
 
 ### 지원 URL
 
@@ -1006,7 +1006,7 @@ https://m1zz.github.io/HigGym/da/app/
 Μια εβδομαδιαία συνδρομή, μια μηνιαία συνδρομή ή μια εφάπαξ αγορά εφ' όρου ζωής ξεκλειδώνει όλα τα μαθήματα και τους πόρους.
 Οι συνδρομές ανανεώνονται αυτόματα στην ίδια τιμή, εκτός αν ακυρωθούν τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Μπορείς να τις διαχειριστείς ή να τις ακυρώσεις οποτεδήποτε στις ρυθμίσεις του λογαριασμού σου στο App Store.
 Όροι χρήσης: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Δεν υπάρχει λογαριασμός, και η πρόοδος και οι σημειώσεις σου μένουν στη συσκευή σου. Ολόκληρη η εφαρμογή διατίθεται στα ελληνικά, αγγλικά, ιαπωνικά, κορεατικά και σε πολλές άλλες γλώσσες.
+Δεν υπάρχει λογαριασμός. Η πρόοδος και οι σημειώσεις σου αποθηκεύονται στη συσκευή σου και αντιγράφονται στο δικό σου iCloud, όπου δεν τις βλέπει κανείς άλλος, ούτε ο προγραμματιστής. Ολόκληρη η εφαρμογή διατίθεται στα ελληνικά, αγγλικά, ιαπωνικά, κορεατικά και σε πολλές άλλες γλώσσες.
 
 ### 지원 URL
 
@@ -1066,7 +1066,7 @@ Kokeile ilmaiseksi 3 oppituntia, 10 virhettä, työkalupalkin laboratoriota ja t
 Viikkotilaus, kuukausitilaus tai kertaluonteinen elinikäinen osto avaa kaikki oppitunnit ja resurssit.
 Tilaukset uusiutuvat automaattisesti samalla hinnalla, ellei niitä peruuteta vähintään 24 tuntia ennen jakson päättymistä. Voit hallita tai peruuttaa ne milloin tahansa App Store -tilisi asetuksissa.
 Käyttöehdot: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Tiliä ei ole, ja edistymisesi ja muistiinpanosi pysyvät laitteellasi. Koko sovellus on saatavilla suomeksi, englanniksi, japaniksi, koreaksi ja monilla muilla kielillä.
+Tiliä ei ole, ja edistymisesi ja muistiinpanosi pysyvät laitteellasi ja omassa iCloudissasi, jossa kukaan muu, ei edes kehittäjä, näe niitä. Koko sovellus on saatavilla suomeksi, englanniksi, japaniksi, koreaksi ja monilla muilla kielillä.
 
 ### 지원 URL
 
@@ -1126,7 +1126,7 @@ Coba gratis 3 pelajaran, 10 kesalahan, laboratorium bilah alat, dan bab kuis per
 Langganan mingguan, langganan bulanan, atau pembelian seumur hidup sekali bayar membuka semua pelajaran dan sumber daya.
 Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir. Kamu dapat mengelola atau membatalkannya kapan saja di pengaturan akun App Store-mu.
 Ketentuan Penggunaan: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Tidak ada akun, dan kemajuan serta catatanmu tetap berada di perangkatmu. Seluruh aplikasi tersedia dalam bahasa Indonesia, Inggris, Jepang, Korea, dan banyak bahasa lain.
+Tidak ada akun, dan kemajuan serta catatanmu hanya disimpan di perangkatmu dan di iCloud milikmu sendiri, bahkan pengembang pun tidak bisa melihatnya. Seluruh aplikasi tersedia dalam bahasa Indonesia, Inggris, Jepang, Korea, dan banyak bahasa lain.
 
 ### 지원 URL
 
@@ -1186,7 +1186,7 @@ Prøv 3 leksjoner, 10 feil, verktøylinje-laboratoriet og første quizkapittel g
 Et ukentlig abonnement, et månedlig abonnement eller et engangs livstidskjøp låser opp alle leksjoner og ressurser.
 Abonnementer fornyes automatisk til samme pris med mindre de sies opp minst 24 timer før perioden utløper. Du kan administrere eller si dem opp når som helst i App Store-kontoinnstillingene dine.
 Vilkår for bruk: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Ingen konto, og fremgangen og notatene dine blir på enheten din. Hele appen er tilgjengelig på norsk, engelsk, japansk, koreansk og mange andre språk.
+Ingen konto, og fremgangen og notatene dine blir på enheten din og i din egen iCloud, der ingen andre, ikke engang utvikleren, kan se dem. Hele appen er tilgjengelig på norsk, engelsk, japansk, koreansk og mange andre språk.
 
 ### 지원 URL
 
@@ -1246,7 +1246,7 @@ Probeer 3 lessen, 10 fouten, het werkbalklab en het eerste quizhoofdstuk gratis.
 Een wekelijks abonnement, een maandelijks abonnement of een eenmalige aankoop voor altijd ontgrendelt elke les en elke bron.
 Abonnementen worden automatisch verlengd tegen dezelfde prijs, tenzij ze minstens 24 uur voor het einde van de periode worden opgezegd. Je kunt ze op elk moment beheren of opzeggen in je App Store-accountinstellingen.
 Gebruiksvoorwaarden: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Geen account, en je voortgang en notities blijven op je apparaat. De hele app is beschikbaar in het Nederlands, Engels, Japans, Koreaans en vele andere talen.
+Geen account, en je voortgang en notities blijven op je apparaat en in je eigen iCloud, waar niemand anders, zelfs de ontwikkelaar niet, ze kan zien. De hele app is beschikbaar in het Nederlands, Engels, Japans, Koreaans en vele andere talen.
 
 ### 지원 URL
 
@@ -1306,7 +1306,7 @@ Wypróbuj bezpłatnie 3 lekcje, 10 błędów, laboratorium paska narzędzi i pie
 Subskrypcja tygodniowa, subskrypcja miesięczna lub jednorazowy zakup na zawsze odblokowuje każdą lekcję i każdy zasób.
 Subskrypcje odnawiają się automatycznie w tej samej cenie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem okresu. Możesz nimi zarządzać lub je anulować w dowolnej chwili w ustawieniach konta App Store.
 Warunki użytkowania: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Bez konta, a twoje postępy i notatki zostają na urządzeniu. Cała aplikacja jest dostępna po polsku, angielsku, japońsku, koreańsku i w wielu innych językach.
+Bez konta. Twoje postępy i notatki są zapisywane na urządzeniu i kopiowane do twojego własnego iCloud, gdzie nikt inny, nawet deweloper, ich nie widzi. Cała aplikacja jest dostępna po polsku, angielsku, japońsku, koreańsku i w wielu innych językach.
 
 ### 지원 URL
 
@@ -1366,7 +1366,7 @@ Prova 3 lektioner, 10 misstag, verktygsfältslabbet och första quizkapitlet gra
 En veckoprenumeration, en månadsprenumeration eller ett engångsköp för livstid låser upp varje lektion och resurs.
 Prenumerationer förnyas automatiskt till samma pris om de inte avslutas minst 24 timmar innan perioden går ut. Du kan hantera eller avsluta dem när som helst i inställningarna för ditt App Store-konto.
 Användarvillkor: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Inget konto, och dina framsteg och anteckningar stannar på din enhet. Hela appen finns på svenska, engelska, japanska, koreanska och många andra språk.
+Inget konto, och dina framsteg och anteckningar stannar på din enhet och i din egen iCloud, där ingen annan, inte ens utvecklaren, kan se dem. Hela appen finns på svenska, engelska, japanska, koreanska och många andra språk.
 
 ### 지원 URL
 
@@ -1426,7 +1426,7 @@ Tasarım incelemelerinde nedenini açıklaması gereken ekipler
 Haftalık abonelik, aylık abonelik ya da tek seferlik ömür boyu satın alma her dersi ve kaynağı açar.
 Abonelikler, dönem bitmeden en az 24 saat önce iptal edilmezse aynı fiyattan otomatik olarak yenilenir. App Store hesap ayarlarından istediğin zaman yönetebilir ya da iptal edebilirsin.
 Kullanım Koşulları: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-Hesap yok; ilerlemen ve notların cihazında kalır. Uygulamanın tamamı Türkçe, İngilizce, Japonca, Korece ve daha pek çok dilde sunuluyor.
+Hesap yok; ilerlemen ve notların cihazında saklanır ve kendi iCloud'una yedeklenir, orada senden başka kimse, geliştirici bile onları göremez. Uygulamanın tamamı Türkçe, İngilizce, Japonca, Korece ve daha pek çok dilde sunuluyor.
 
 ### 지원 URL
 
@@ -1486,7 +1486,7 @@ https://m1zz.github.io/HigGym/tr/app/
 يفتح الاشتراك الأسبوعي أو الشهري أو الشراء مدى الحياة جميع الدروس والمراجع. الشراء مدى الحياة يُدفع مرة واحدة فقط.
 يتجدد الاشتراك تلقائيًا بالسعر نفسه ما لم يُلغَ قبل نهاية الفترة الحالية بـ 24 ساعة على الأقل، ويمكنك إدارته أو إلغاؤه في أي وقت من إعدادات حسابك في App Store.
 شروط الاستخدام: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-لا يوجد حساب، ويبقى تقدمك وملاحظاتك على جهازك فقط.
+لا يوجد حساب، ويُحفظ تقدمك وملاحظاتك على جهازك وفي حساب iCloud الخاص بك فقط، فلا يراها أحد غيرك ولا حتى المطوّر.
 
 ### 지원 URL
 

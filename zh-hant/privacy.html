@@ -64,16 +64,16 @@
 <main>
   <nav class="langs" aria-label="語言"><a href="../privacy.html" hreflang="ko" lang="ko">한국어</a> · <a href="../en/privacy.html" hreflang="en" lang="en">English</a> · <a href="../ja/privacy.html" hreflang="ja" lang="ja">日本語</a> · <a href="../zh-hans/privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> · <a href="./privacy.html" aria-current="page">繁體中文</a> · <a href="../ru/privacy.html" hreflang="ru" lang="ru">Русский</a> · <a href="../es/privacy.html" hreflang="es" lang="es">Español</a> · <a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a> · <a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a> · <a href="../it/privacy.html" hreflang="it" lang="it">Italiano</a> · <a href="../pt-br/privacy.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> · <a href="../th/privacy.html" hreflang="th" lang="th">ไทย</a> · <a href="../vi/privacy.html" hreflang="vi" lang="vi">Tiếng Việt</a> · <a href="../cs/privacy.html" hreflang="cs" lang="cs">Čeština</a> · <a href="../da/privacy.html" hreflang="da" lang="da">Dansk</a> · <a href="../el/privacy.html" hreflang="el" lang="el">Ελληνικά</a> · <a href="../fi/privacy.html" hreflang="fi" lang="fi">Suomi</a> · <a href="../id/privacy.html" hreflang="id" lang="id">Bahasa Indonesia</a> · <a href="../nb/privacy.html" hreflang="nb" lang="nb">Norsk bokmål</a> · <a href="../nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pl/privacy.html" hreflang="pl" lang="pl">Polski</a> · <a href="../sv/privacy.html" hreflang="sv" lang="sv">Svenska</a> · <a href="../tr/privacy.html" hreflang="tr" lang="tr">Türkçe</a> · <a href="../ar/privacy.html" hreflang="ar" lang="ar">العربية</a></nav>
   <header><div class="mark" aria-hidden="true"></div><h1>隱私政策</h1></header>
-  <p class="meta">App 設計實踐 (iOS) · 2026 年 10 月 20 日起生效</p>
+  <p class="meta">App 設計實踐 (iOS) · 2026 年 12 月 15 日起生效</p>
   <nav class="lang"><a href="./app/">應用程式介紹</a> · <a href="./support.html">支援</a></nav>
 
   <section class="card">
     <h2>概要</h2>
-    <p><strong>App 設計實踐不收集任何個人資料。</strong>沒有帳號，不使用廣告、第三方統計或跟蹤工具。你的進度和筆記只儲存在你的裝置上。為了了解有多少人在使用應用程式並修復崩潰，應用程式只會傳送匿名的使用統計和崩潰報告。</p>
+    <p><strong>App 設計實踐不收集任何個人資料。</strong>沒有帳號，不使用廣告、第三方統計或跟蹤工具。你的進度和筆記只儲存在你的裝置和你自己的 iCloud 中，開發者無法查看。為了了解有多少人在使用應用程式並修復崩潰，應用程式只會傳送匿名的使用統計和崩潰報告。</p>
   </section>
 
   <h2>1. 我們收集的資料</h2>
-  <p>不收集個人資料。應用程式不含任何第三方 SDK，不使用廣告識別符號（IDFA），也不訪問位置、通訊錄、照片或相機。離開你裝置的資料，僅限下文「匿名使用統計」中列出的內容，以及你自己選擇傳送的反饋（第 3 節）。</p>
+  <p>不收集個人資料。應用程式不含任何第三方 SDK，不使用廣告識別符號（IDFA），也不訪問位置、通訊錄、照片或相機。開發者能收到的資料，僅限下文「匿名使用統計」中列出的內容，以及你自己選擇傳送的反饋（第 3 節）。進度和筆記的備份只會傳送到你自己的 iCloud（第 2 節）。</p>
   <h3>匿名使用統計</h3>
   <p>為了了解有多少人在使用應用程式並修復崩潰，應用程式會把以下匿名統計傳送到 Apple 的 iCloud（CloudKit），只有開發者可以讀取：</p>
   <ul>
@@ -84,13 +84,13 @@
   </ul>
   <p>不包含姓名、聯絡方式、位置，也不包含你建立的任何內容，例如學習筆記或測驗結果。統計僅在你登入 iCloud 時傳送。它們由開發者編寫的共用庫 LeeoKit 傳送，絕不會提供給第三方。</p>
 
-  <h2>2. 僅儲存在你裝置上的資料</h2>
-  <p>為了讓你能從上次中斷的地方繼續，以下內容<strong>只儲存在你的裝置上</strong>，絕不會傳給任何人，包括開發者：</p>
+  <h2>2. 儲存在你裝置和 iCloud 中的資料</h2>
+  <p>為了讓你能從上次中斷的地方繼續，以下內容會<strong>儲存在你的裝置上</strong>，並每天自動備份一次到<strong>你自己的 iCloud</strong>（你 Apple 帳號中的私人儲存空間）。包括開發者在內，其他任何人都無法查看：</p>
   <ul>
     <li>課程進度，以及你在課程中寫下的學習筆記</li>
     <li>測驗結果、你訪問過的練習室，以及你勾選過的失誤</li>
   </ul>
-  <p>刪除應用時，這些資料會一併刪除。如果開啟了裝置備份（如 iCloud 備份），這些資料可能會按照 Apple 的備份政策被包含在備份中。</p>
+  <p>iCloud 自動備份預設為開啟，你可以隨時在應用程式的設定 › 備份與回復中關閉。如果沒有登入 iCloud，這些資料只儲存在你的裝置上。刪除應用程式時，裝置上的資料會一併刪除；但如果有 iCloud 備份，重新安裝後可以回復。</p>
 
   <h2>3. 當你自己匯出內容時</h2>
   <ul>

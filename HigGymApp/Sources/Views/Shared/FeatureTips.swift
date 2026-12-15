@@ -20,7 +20,7 @@ struct LessonReferenceTip: Tip {
 struct ExportNotesTip: Tip {
     var title: Text { Text("노트를 앱 밖으로") }
     var message: Text? {
-        Text("쓴 글을 텍스트로 복사하거나 마크다운 파일로 내보낼 수 있습니다. 노트는 이 기기에만 저장되니 가끔 내보내 두세요.")
+        Text("쓴 글을 텍스트로 복사하거나 마크다운 파일로 내보낼 수 있습니다. 노트는 이 기기에 저장되고 내 iCloud에도 백업됩니다.")
     }
     var image: Image? { Image(systemName: "square.and.arrow.up") }
 }

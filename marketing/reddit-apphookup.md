@@ -37,7 +37,7 @@ So each lesson is one decision. A small sample app opens at real size with a tas
 5 labs where you move things around (toolbar placement, sheet height, tab bar setup...) and get a verdict right away.
 396 quiz questions where you look at a screen and make the call.
 
-No account. Progress and notes stay on your device.
+No account. Progress and notes stay on your device and in your own iCloud backup.
 
 **Free vs Pro**
 

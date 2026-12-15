@@ -32,7 +32,7 @@ struct HigGymOnboardingView: View {
         Page(
             id: 2, symbol: "text.book.closed.fill",
             title: String(localized: "쓴 글은 노트에 쌓입니다"),
-            body: String(localized: "노트 탭에서 다시 읽고, 텍스트나 마크다운 파일로 내보낼 수 있습니다. 진도와 노트는 이 기기에만 저장되고 어디로도 보내지 않습니다.")
+            body: String(localized: "노트 탭에서 다시 읽고, 텍스트나 마크다운 파일로 내보낼 수 있습니다. 진도와 노트는 이 기기에 저장되고 내 iCloud에 백업되며, 개발자도 볼 수 없습니다.")
         ),
     ]
 

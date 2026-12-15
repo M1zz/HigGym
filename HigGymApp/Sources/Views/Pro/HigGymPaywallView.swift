@@ -173,7 +173,7 @@ struct HigGymPaywallView: View {
     private var promise: some View {
         VStack(alignment: .leading, spacing: 8) {
             Label("항목 68개와 예제, 원칙 7개, 노트는 결제 없이 그대로입니다.", systemImage: "book.closed")
-            Label("계정이 없고, 쓴 글은 기기 안에만 남습니다.", systemImage: "lock.shield")
+            Label("계정이 없고, 쓴 글은 이 기기와 내 iCloud에만 남습니다.", systemImage: "lock.shield")
         }
         .font(.footnote)
         .foregroundStyle(.hgMuted)

@@ -49,7 +49,7 @@ iPhone
 - 주간 구독, 월간 구독, 평생 이용권 중 하나로 모든 레슨과 자료가 열립니다. 평생 이용권은 한 번만 결제합니다.
 - 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되며, App Store 계정 설정에서 언제든 해지할 수 있습니다.
 - 이용약관: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-- 계정이 없고, 학습 기록과 노트는 기기 안에만 저장됩니다.
+- 계정이 없고, 학습 기록과 노트는 이 기기와 내 iCloud에만 저장되어 개발자도 볼 수 없습니다.
 
 ## English
 
@@ -85,7 +85,7 @@ Each lesson tackles one decision in five steps: try a broken screen, write what 
 - A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 - Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
 - Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
-- There is no account, and your progress and notes stay on your device. The whole app is available in English, Japanese, and Korean.
+- There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in English, Japanese, and Korean.
 
 </details>
 
@@ -116,7 +116,7 @@ Apple HIG · SwiftUI(iOS 26) 컴포넌트를 목차별로 뜯어보는 주석 �
 ## 🛟 앱 지원 · 개인정보
 
 - **[지원 페이지 / Support](https://m1zz.github.io/HigGym/support.html)**, 문의 방법 · 자주 묻는 질문
-- **[개인정보처리방침 / Privacy Policy](https://m1zz.github.io/HigGym/privacy.html)**, 수집하는 정보 없음, 학습 기록은 기기 안에만 저장
+- **[개인정보처리방침 / Privacy Policy](https://m1zz.github.io/HigGym/privacy.html)**, 수집하는 정보 없음, 학습 기록은 기기와 내 iCloud에만 저장
 
 ## 📱 실습 앱 (iOS 26)
 

@@ -78565,156 +78565,156 @@
         }
       }
     },
-    "노트 탭에서 다시 읽고, 텍스트나 마크다운 파일로 내보낼 수 있습니다. 진도와 노트는 이 기기에만 저장되고 어디로도 보내지 않습니다.": {
+    "노트 탭에서 다시 읽고, 텍스트나 마크다운 파일로 내보낼 수 있습니다. 진도와 노트는 이 기기에 저장되고 내 iCloud에 백업되며, 개발자도 볼 수 없습니다.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reread them in the Notes tab, or export them as text or Markdown files. Your progress and notes are stored only on this device and never sent anywhere."
+            "value": "Reread them in the Notes tab, or export them as text or Markdown files. Your progress and notes are saved on this device and backed up to your own iCloud. Not even the developer can see them."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reread them in the Notes tab, or export them as text or Markdown files. Your progress and notes are stored only on this device and never sent anywhere."
+            "value": "Reread them in the Notes tab, or export them as text or Markdown files. Your progress and notes are saved on this device and backed up to your own iCloud. Not even the developer can see them."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ノートタブで読み返したり、テキストやMarkdownファイルとして書き出したりできます。進み具合とノートはこのデバイスにだけ保存され、どこにも送信されません。"
+            "value": "ノートタブで読み返したり、テキストやMarkdownファイルとして書き出したりできます。進み具合とノートはこのデバイスに保存され、ご自身のiCloudにバックアップされます。開発者も見ることはできません。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "노트 탭에서 다시 읽고, 텍스트나 마크다운 파일로 내보낼 수 있습니다. 진도와 노트는 이 기기에만 저장되고 어디로도 보내지 않습니다."
+            "value": "노트 탭에서 다시 읽고, 텍스트나 마크다운 파일로 내보낼 수 있습니다. 진도와 노트는 이 기기에 저장되고 내 iCloud에 백업되며, 개발자도 볼 수 없습니다."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "可以在笔记标签页重新阅读，并导出为文本或 Markdown 文件。进度和笔记只保存在这台设备上，不会发送到任何地方。"
+            "value": "可以在笔记标签页重新阅读，并导出为文本或 Markdown 文件。进度和笔记保存在这台设备上，并备份到你自己的 iCloud，连开发者也看不到。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "可以在筆記標籤頁重新閱讀，並匯出為文字或 Markdown 檔案。進度和筆記只儲存在這臺裝置上，不會傳送到任何地方。"
+            "value": "可以在筆記標籤頁重新閱讀，並匯出為文字或 Markdown 檔案。進度和筆記儲存在這臺裝置上，並備份到你自己的 iCloud，連開發者也看不到。"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Перечитайте их на вкладке «Заметки» или экспортируйте как текст или файл Markdown. Прогресс и заметки хранятся только на этом устройстве и никуда не отправляются."
+            "value": "Перечитайте их на вкладке «Заметки» или экспортируйте как текст или файл Markdown. Прогресс и заметки хранятся на этом устройстве и копируются в ваш личный iCloud. Даже разработчик их не видит."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vuelve a leerlas en la pestaña Notas, o expórtalas como archivos de texto o Markdown. Tu progreso y tus notas se guardan solo en este dispositivo y nunca se envían a ningún sitio."
+            "value": "Vuelve a leerlas en la pestaña Notas, o expórtalas como archivos de texto o Markdown. Tu progreso y tus notas se guardan en este dispositivo y se copian en tu propio iCloud. Ni siquiera el desarrollador puede verlos."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lies sie im Tab „Notizen“ noch einmal oder exportiere sie als Text- oder Markdown-Dateien. Dein Fortschritt und deine Notizen werden nur auf diesem Gerät gespeichert und nie irgendwohin gesendet."
+            "value": "Lies sie im Tab „Notizen“ noch einmal oder exportiere sie als Text- oder Markdown-Dateien. Dein Fortschritt und deine Notizen werden auf diesem Gerät gespeichert und in deiner eigenen iCloud gesichert. Nicht einmal der Entwickler kann sie sehen."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Relisez-les dans l'onglet Notes, ou exportez-les en fichiers texte ou Markdown. Votre progression et vos notes sont stockées uniquement sur cet appareil et ne sont jamais envoyées nulle part."
+            "value": "Relisez-les dans l'onglet Notes, ou exportez-les en fichiers texte ou Markdown. Votre progression et vos notes sont enregistrées sur cet appareil et sauvegardées dans votre propre iCloud. Même le développeur ne peut pas les voir."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rileggile nella scheda Note, oppure esportale come file di testo o Markdown. I tuoi progressi e le tue note sono memorizzati solo su questo dispositivo e non vengono mai inviati da nessuna parte."
+            "value": "Rileggile nella scheda Note, oppure esportale come file di testo o Markdown. I tuoi progressi e le tue note sono salvati su questo dispositivo e copiati nel tuo iCloud. Nemmeno lo sviluppatore può vederli."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Releia na aba Notas, ou exporte como arquivos de texto ou Markdown. Seu progresso e suas notas ficam guardados só neste dispositivo e nunca são enviados a lugar nenhum."
+            "value": "Releia na aba Notas, ou exporte como arquivos de texto ou Markdown. Seu progresso e suas notas ficam guardados neste dispositivo e com cópia no seu próprio iCloud. Nem o desenvolvedor pode vê-los."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "อ่านซ้ำได้ในแท็บโน้ต หรือส่งออกเป็นไฟล์ข้อความหรือ Markdown ความคืบหน้าและโน้ตของคุณเก็บไว้บนอุปกรณ์เครื่องนี้เท่านั้น และไม่ถูกส่งไปที่ใด"
+            "value": "อ่านซ้ำได้ในแท็บโน้ต หรือส่งออกเป็นไฟล์ข้อความหรือ Markdown ความคืบหน้าและโน้ตของคุณเก็บไว้บนอุปกรณ์เครื่องนี้ และสำรองไว้ใน iCloud ของคุณเอง แม้แต่นักพัฒนาก็มองไม่เห็น"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Đọc lại chúng trong tab Ghi chú, hoặc xuất thành tệp văn bản hay Markdown. Tiến trình và ghi chú của bạn chỉ lưu trên thiết bị này và không bao giờ được gửi đi đâu."
+            "value": "Đọc lại chúng trong tab Ghi chú, hoặc xuất thành tệp văn bản hay Markdown. Tiến trình và ghi chú của bạn được lưu trên thiết bị này và sao lưu vào iCloud của riêng bạn. Ngay cả nhà phát triển cũng không xem được."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Přečtěte si je znovu na kartě Poznámky nebo je exportujte jako textové soubory či soubory Markdown. Váš postup a poznámky jsou uloženy jen na tomto zařízení a nikam se neodesílají."
+            "value": "Přečtěte si je znovu na kartě Poznámky nebo je exportujte jako textové soubory či soubory Markdown. Váš postup a poznámky jsou uloženy na tomto zařízení a zálohují se do vašeho vlastního iCloudu. Nevidí je ani vývojář."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Læs dem igen på fanen Noter, eller eksportér dem som tekst- eller Markdown-filer. Dine fremskridt og noter gemmes kun på denne enhed og sendes aldrig nogen steder hen."
+            "value": "Læs dem igen på fanen Noter, eller eksportér dem som tekst- eller Markdown-filer. Dine fremskridt og noter gemmes på denne enhed og sikkerhedskopieres til din egen iCloud. Ikke engang udvikleren kan se dem."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Διάβασέ τες ξανά στην καρτέλα Σημειώσεις ή εξήγαγέ τες ως αρχεία κειμένου ή Markdown. Η πρόοδος και οι σημειώσεις σου αποθηκεύονται μόνο σε αυτή τη συσκευή και δεν στέλνονται πουθενά."
+            "value": "Διάβασέ τες ξανά στην καρτέλα Σημειώσεις ή εξήγαγέ τες ως αρχεία κειμένου ή Markdown. Η πρόοδος και οι σημειώσεις σου αποθηκεύονται σε αυτή τη συσκευή και αντιγράφονται στο δικό σου iCloud. Ούτε ο προγραμματιστής δεν μπορεί να τις δει."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lue ne uudelleen Muistiinpanot-välilehdeltä tai vie ne tekstinä tai Markdown-tiedostoina. Edistymisesi ja muistiinpanosi tallennetaan vain tälle laitteelle, eikä niitä lähetetä minnekään."
+            "value": "Lue ne uudelleen Muistiinpanot-välilehdeltä tai vie ne tekstinä tai Markdown-tiedostoina. Edistymisesi ja muistiinpanosi tallennetaan tälle laitteelle ja varmuuskopioidaan omaan iCloudiisi. Edes kehittäjä ei näe niitä."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Baca ulang di tab Catatan, atau ekspor sebagai file teks atau Markdown. Kemajuan dan catatanmu hanya disimpan di perangkat ini dan tidak pernah dikirim ke mana pun."
+            "value": "Baca ulang di tab Catatan, atau ekspor sebagai file teks atau Markdown. Kemajuan dan catatanmu disimpan di perangkat ini dan dicadangkan ke iCloud milikmu sendiri. Bahkan pengembang pun tidak bisa melihatnya."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les dem på nytt i Notater-fanen, eller eksporter dem som tekst- eller Markdown-filer. Fremgangen og notatene dine lagres bare på denne enheten og sendes aldri noe sted."
+            "value": "Les dem på nytt i Notater-fanen, eller eksporter dem som tekst- eller Markdown-filer. Fremgangen og notatene dine lagres på denne enheten og sikkerhetskopieres til din egen iCloud. Ikke engang utvikleren kan se dem."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lees ze opnieuw op het tabblad Notities, of exporteer ze als tekst- of Markdown-bestanden. Je voortgang en notities worden alleen op dit apparaat bewaard en nooit ergens naartoe gestuurd."
+            "value": "Lees ze opnieuw op het tabblad Notities, of exporteer ze als tekst- of Markdown-bestanden. Je voortgang en notities worden op dit apparaat bewaard en geback-upt in je eigen iCloud. Zelfs de ontwikkelaar kan ze niet zien."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Przeczytaj je ponownie na karcie Notatki albo wyeksportuj jako tekst lub pliki Markdown. Twoje postępy i notatki są przechowywane tylko na tym urządzeniu i nigdzie nie są wysyłane."
+            "value": "Przeczytaj je ponownie na karcie Notatki albo wyeksportuj jako tekst lub pliki Markdown. Twoje postępy i notatki są zapisywane na tym urządzeniu i kopiowane do twojego własnego iCloud. Nawet deweloper ich nie widzi."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Läs om dem på fliken Anteckningar, eller exportera dem som text- eller Markdown-filer. Dina framsteg och anteckningar lagras bara på den här enheten och skickas aldrig någonstans."
+            "value": "Läs om dem på fliken Anteckningar, eller exportera dem som text- eller Markdown-filer. Dina framsteg och anteckningar sparas på den här enheten och säkerhetskopieras till din egen iCloud. Inte ens utvecklaren kan se dem."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Notlar sekmesinde yeniden oku ya da metin ya da Markdown dosyası olarak dışa aktar. İlerlemen ve notların yalnızca bu cihazda saklanır ve hiçbir yere gönderilmez."
+            "value": "Notlar sekmesinde yeniden oku ya da metin ya da Markdown dosyası olarak dışa aktar. İlerlemen ve notların bu cihazda saklanır ve kendi iCloud'una yedeklenir. Geliştirici bile onları göremez."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "أعد قراءتها في علامة تبويب الملاحظات، أو صدّرها كملف نصي أو Markdown. تقدّمك وملاحظاتك تُحفظ على هذا الجهاز فقط ولا تُرسل إلى أي مكان."
+            "value": "أعد قراءتها في علامة تبويب الملاحظات، أو صدّرها كملف نصي أو Markdown. تقدّمك وملاحظاتك تُحفظ على هذا الجهاز وتُنسخ احتياطيًا إلى حساب iCloud الخاص بك، ولا يستطيع حتى المطوّر رؤيتها."
           }
         }
       }
@@ -162487,156 +162487,156 @@
         }
       }
     },
-    "쓴 글을 텍스트로 복사하거나 마크다운 파일로 내보낼 수 있습니다. 노트는 이 기기에만 저장되니 가끔 내보내 두세요.": {
+    "쓴 글을 텍스트로 복사하거나 마크다운 파일로 내보낼 수 있습니다. 노트는 이 기기에 저장되고 내 iCloud에도 백업됩니다.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "You can copy what you wrote as text or export it as a Markdown file. Notes are stored only on this device, so export them now and then."
+            "value": "You can copy what you wrote as text or export it as a Markdown file. Notes are saved on this device and backed up to your own iCloud."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "You can copy what you wrote as text or export it as a Markdown file. Notes are stored only on this device, so export them now and then."
+            "value": "You can copy what you wrote as text or export it as a Markdown file. Notes are saved on this device and backed up to your own iCloud."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "書いた内容はテキストとしてコピーしたり、Markdownファイルとして書き出したりできます。ノートはこのデバイスにだけ保存されるので、ときどき書き出しておいてください。"
+            "value": "書いた内容はテキストとしてコピーしたり、Markdownファイルとして書き出したりできます。ノートはこのデバイスに保存され、ご自身のiCloudにもバックアップされます。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "쓴 글을 텍스트로 복사하거나 마크다운 파일로 내보낼 수 있습니다. 노트는 이 기기에만 저장되니 가끔 내보내 두세요."
+            "value": "쓴 글을 텍스트로 복사하거나 마크다운 파일로 내보낼 수 있습니다. 노트는 이 기기에 저장되고 내 iCloud에도 백업됩니다."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "你写的文字可以复制为文本，也可以导出为 Markdown 文件。笔记只保存在这台设备上，请时常导出备份。"
+            "value": "你写的文字可以复制为文本，也可以导出为 Markdown 文件。笔记保存在这台设备上，也会备份到你自己的 iCloud。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "你寫的文字可以複製為文字，也可以匯出為 Markdown 檔案。筆記只儲存在這臺裝置上，請時常匯出備份。"
+            "value": "你寫的文字可以複製為文字，也可以匯出為 Markdown 檔案。筆記儲存在這臺裝置上，也會備份到你自己的 iCloud。"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Написанное можно скопировать как текст или экспортировать файлом Markdown. Заметки хранятся только на этом устройстве, поэтому время от времени экспортируйте их."
+            "value": "Написанное можно скопировать как текст или экспортировать файлом Markdown. Заметки хранятся на этом устройстве и копируются в ваш личный iCloud."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puedes copiar lo que escribiste como texto o exportarlo como archivo Markdown. Las notas se guardan solo en este dispositivo, así que expórtalas de vez en cuando."
+            "value": "Puedes copiar lo que escribiste como texto o exportarlo como archivo Markdown. Las notas se guardan en este dispositivo y se copian en tu propio iCloud."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du kannst das Geschriebene als Text kopieren oder als Markdown-Datei exportieren. Notizen werden nur auf diesem Gerät gespeichert, also exportiere sie ab und zu."
+            "value": "Du kannst das Geschriebene als Text kopieren oder als Markdown-Datei exportieren. Notizen werden auf diesem Gerät gespeichert und in deiner eigenen iCloud gesichert."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vous pouvez copier ce que vous avez écrit sous forme de texte ou l'exporter en fichier Markdown. Les notes sont stockées uniquement sur cet appareil, donc exportez-les de temps en temps."
+            "value": "Vous pouvez copier ce que vous avez écrit sous forme de texte ou l'exporter en fichier Markdown. Les notes sont enregistrées sur cet appareil et sauvegardées dans votre propre iCloud."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Puoi copiare quello che hai scritto come testo o esportarlo come file Markdown. Le note sono salvate solo su questo dispositivo, quindi esportale ogni tanto."
+            "value": "Puoi copiare quello che hai scritto come testo o esportarlo come file Markdown. Le note sono salvate su questo dispositivo e copiate nel tuo iCloud."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Você pode copiar o que escreveu como texto ou exportar como arquivo Markdown. As notas ficam guardadas só neste dispositivo, então exporte de vez em quando."
+            "value": "Você pode copiar o que escreveu como texto ou exportar como arquivo Markdown. As notas ficam guardadas neste dispositivo e com cópia no seu próprio iCloud."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "คัดลอกสิ่งที่เขียนเป็นข้อความ หรือส่งออกเป็นไฟล์ Markdown ได้ โน้ตเก็บไว้บนอุปกรณ์นี้เท่านั้น จึงควรส่งออกเป็นระยะ"
+            "value": "คัดลอกสิ่งที่เขียนเป็นข้อความ หรือส่งออกเป็นไฟล์ Markdown ได้ โน้ตเก็บไว้บนอุปกรณ์นี้ และสำรองไว้ใน iCloud ของคุณเองด้วย"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bạn có thể sao chép những gì đã viết dưới dạng văn bản hoặc xuất thành tệp Markdown. Ghi chú chỉ lưu trên thiết bị này, nên hãy xuất ra định kỳ."
+            "value": "Bạn có thể sao chép những gì đã viết dưới dạng văn bản hoặc xuất thành tệp Markdown. Ghi chú được lưu trên thiết bị này và sao lưu vào iCloud của riêng bạn."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "To, co jste napsali, můžete zkopírovat jako text nebo exportovat jako soubor Markdown. Poznámky jsou uloženy jen na tomto zařízení, takže je tu a tam exportujte."
+            "value": "To, co jste napsali, můžete zkopírovat jako text nebo exportovat jako soubor Markdown. Poznámky jsou uloženy na tomto zařízení a zálohují se do vašeho vlastního iCloudu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du kan kopiere det, du skrev, som tekst eller eksportere det som en Markdown-fil. Noter gemmes kun på denne enhed, så eksportér dem nu og da."
+            "value": "Du kan kopiere det, du skrev, som tekst eller eksportere det som en Markdown-fil. Noter gemmes på denne enhed og sikkerhedskopieres til din egen iCloud."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Μπορείς να αντιγράψεις ό,τι έγραψες ως κείμενο ή να το εξαγάγεις ως αρχείο Markdown. Οι σημειώσεις αποθηκεύονται μόνο σε αυτή τη συσκευή, οπότε εξάγαγέ τες κάθε τόσο."
+            "value": "Μπορείς να αντιγράψεις ό,τι έγραψες ως κείμενο ή να το εξαγάγεις ως αρχείο Markdown. Οι σημειώσεις αποθηκεύονται σε αυτή τη συσκευή και αντιγράφονται στο δικό σου iCloud."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Voit kopioida kirjoittamasi tekstinä tai viedä sen Markdown-tiedostona. Muistiinpanot tallennetaan vain tälle laitteelle, joten vie ne silloin tällöin."
+            "value": "Voit kopioida kirjoittamasi tekstinä tai viedä sen Markdown-tiedostona. Muistiinpanot tallennetaan tälle laitteelle ja varmuuskopioidaan omaan iCloudiisi."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kamu bisa menyalin yang kamu tulis sebagai teks atau mengekspornya sebagai file Markdown. Catatan hanya disimpan di perangkat ini, jadi ekspor sesekali."
+            "value": "Kamu bisa menyalin yang kamu tulis sebagai teks atau mengekspornya sebagai file Markdown. Catatan disimpan di perangkat ini dan juga dicadangkan ke iCloud milikmu sendiri."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du kan kopiere det du skrev som tekst eller eksportere det som en Markdown-fil. Notater lagres bare på denne enheten, så eksporter dem av og til."
+            "value": "Du kan kopiere det du skrev som tekst eller eksportere det som en Markdown-fil. Notater lagres på denne enheten og sikkerhetskopieres til din egen iCloud."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Je kunt wat je schreef als tekst kopiëren of exporteren als Markdown-bestand. Notities staan alleen op dit apparaat, dus exporteer ze af en toe."
+            "value": "Je kunt wat je schreef als tekst kopiëren of exporteren als Markdown-bestand. Notities worden op dit apparaat bewaard en geback-upt in je eigen iCloud."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Możesz skopiować to, co napisałeś, jako tekst lub wyeksportować jako plik Markdown. Notatki są przechowywane tylko na tym urządzeniu, więc eksportuj je od czasu do czasu."
+            "value": "Możesz skopiować to, co napisałeś, jako tekst lub wyeksportować jako plik Markdown. Notatki są zapisywane na tym urządzeniu i kopiowane do twojego własnego iCloud."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Du kan kopiera det du skrev som text eller exportera det som en Markdown-fil. Anteckningar lagras bara på den här enheten, så exportera dem då och då."
+            "value": "Du kan kopiera det du skrev som text eller exportera det som en Markdown-fil. Anteckningar sparas på den här enheten och säkerhetskopieras till din egen iCloud."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Yazdıklarını metin olarak kopyalayabilir ya da Markdown dosyası olarak dışa aktarabilirsin. Notlar yalnızca bu cihazda saklanır, bu yüzden arada bir dışa aktar."
+            "value": "Yazdıklarını metin olarak kopyalayabilir ya da Markdown dosyası olarak dışa aktarabilirsin. Notlar bu cihazda saklanır ve kendi iCloud'una da yedeklenir."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "يمكنك نسخ ما كتبته كنص أو تصديره كملف Markdown. الملاحظات محفوظة على هذا الجهاز فقط، فصدّرها بين حين وآخر."
+            "value": "يمكنك نسخ ما كتبته كنص أو تصديره كملف Markdown. الملاحظات محفوظة على هذا الجهاز، وتُنسخ احتياطيًا أيضًا إلى حساب iCloud الخاص بك."
           }
         }
       }
@@ -286562,150 +286562,150 @@
         }
       }
     },
-    "계정이 없고, 쓴 글은 기기 안에만 남습니다.": {
+    "계정이 없고, 쓴 글은 이 기기와 내 iCloud에만 남습니다.": {
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No account. What you write stays on your device."
+            "value": "No account. What you write stays on your device and in your own iCloud."
           }
         },
         "en-GB": {
           "stringUnit": {
             "state": "translated",
-            "value": "No account. What you write stays on your device."
+            "value": "No account. What you write stays on your device and in your own iCloud."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "アカウントは不要で、書いた内容は端末の中だけに残ります。"
+            "value": "アカウントは不要で、書いた内容はこの端末とご自身のiCloudにだけ残ります。"
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "没有账户，你写的内容只保存在设备里。"
+            "value": "没有账户，你写的内容只保存在设备和你自己的 iCloud 中。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "沒有帳號，你寫的內容只儲存在裝置裡。"
+            "value": "沒有帳號，你寫的內容只儲存在裝置和你自己的 iCloud 中。"
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Без аккаунта. Написанное остаётся на вашем устройстве."
+            "value": "Без аккаунта. Написанное остаётся на устройстве и в вашем iCloud."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sin cuenta. Lo que escribes se queda en tu dispositivo."
+            "value": "Sin cuenta. Lo que escribes se queda en tu dispositivo y en tu iCloud."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Kein Konto. Was du schreibst, bleibt auf deinem Gerät."
+            "value": "Kein Konto. Was du schreibst, bleibt auf deinem Gerät und in deiner iCloud."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Aucun compte. Ce que vous écrivez reste sur votre appareil."
+            "value": "Aucun compte. Ce que vous écrivez reste sur votre appareil et dans votre iCloud."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nessun account. Quello che scrivi resta sul tuo dispositivo."
+            "value": "Nessun account. Quello che scrivi resta sul tuo dispositivo e nel tuo iCloud."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sem conta. O que você escreve fica no seu dispositivo."
+            "value": "Sem conta. O que você escreve fica no seu dispositivo e no seu iCloud."
           }
         },
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ไม่ต้องมีบัญชี สิ่งที่คุณเขียนอยู่บนอุปกรณ์ของคุณ"
+            "value": "ไม่ต้องมีบัญชี สิ่งที่คุณเขียนอยู่บนอุปกรณ์และใน iCloud ของคุณเอง"
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Không cần tài khoản. Những gì bạn viết ở lại trên thiết bị của bạn."
+            "value": "Không cần tài khoản. Những gì bạn viết ở lại trên thiết bị và trong iCloud của riêng bạn."
           }
         },
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Žádný účet. To, co napíšete, zůstává na vašem zařízení."
+            "value": "Žádný účet. To, co napíšete, zůstává ve vašem zařízení a iCloudu."
           }
         },
         "da": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingen konto. Det, du skriver, bliver på din enhed."
+            "value": "Ingen konto. Det, du skriver, bliver på din enhed og i din iCloud."
           }
         },
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Χωρίς λογαριασμό. Ό,τι γράφεις μένει στη συσκευή σου."
+            "value": "Χωρίς λογαριασμό. Ό,τι γράφεις μένει στη συσκευή και στο iCloud σου."
           }
         },
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ei tiliä. Kirjoittamasi pysyy laitteellasi."
+            "value": "Ei tiliä. Kirjoittamasi pysyy laitteellasi ja iCloudissasi."
           }
         },
         "id": {
           "stringUnit": {
             "state": "translated",
-            "value": "Tanpa akun. Yang kamu tulis tetap di perangkatmu."
+            "value": "Tanpa akun. Yang kamu tulis tetap di perangkatmu dan di iCloud milikmu."
           }
         },
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ingen konto. Det du skriver forblir på enheten din."
+            "value": "Ingen konto. Det du skriver blir på enheten din og i din iCloud."
           }
         },
         "nl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Geen account. Wat je schrijft blijft op je apparaat."
+            "value": "Geen account. Wat je schrijft blijft op je apparaat en in je iCloud."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Bez konta. To, co piszesz, zostaje na twoim urządzeniu."
+            "value": "Bez konta. To, co piszesz, zostaje na urządzeniu i w twoim iCloud."
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Inget konto. Det du skriver stannar på din enhet."
+            "value": "Inget konto. Det du skriver stannar på din enhet och i din iCloud."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hesap yok. Yazdıkların cihazında kalır."
+            "value": "Hesap yok. Yazdıkların cihazında ve kendi iCloud'unda kalır."
           }
         },
         "ar": {
           "stringUnit": {
             "state": "translated",
-            "value": "لا حساب. ما تكتبه يبقى على جهازك فقط."
+            "value": "لا حساب. ما تكتبه يبقى على جهازك وفي حساب iCloud الخاص بك فقط."
           }
         }
       }
