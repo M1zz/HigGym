@@ -1,0 +1,95 @@
+{
+  "color-space-for-untagged-svg-colors": "display-p3",
+  "fill-specializations": [
+    {
+      "value": {
+        "linear-gradient": [
+          "display-p3:0.23137,0.50980,0.96471,1.00000",
+          "display-p3:0.54510,0.36078,0.96471,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.1,
+            "y": 0
+          },
+          "stop": {
+            "x": 0.9,
+            "y": 1
+          }
+        }
+      }
+    },
+    {
+      "appearance": "dark",
+      "value": {
+        "linear-gradient": [
+          "display-p3:0.10588,0.16471,0.38824,1.00000",
+          "display-p3:0.16863,0.09020,0.34118,1.00000"
+        ],
+        "orientation": {
+          "start": {
+            "x": 0.1,
+            "y": 0
+          },
+          "stop": {
+            "x": 0.9,
+            "y": 1
+          }
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "content.svg"
+            }
+          ],
+          "name": "content"
+        }
+      ],
+      "lighting": "individual",
+      "name": "content",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": false,
+        "value": 0.1
+      }
+    },
+    {
+      "layers": [
+        {
+          "glass": true,
+          "image-name-specializations": [
+            {
+              "value": "card.svg"
+            }
+          ],
+          "name": "card"
+        }
+      ],
+      "lighting": "individual",
+      "name": "card",
+      "shadow": {
+        "kind": "neutral",
+        "opacity": 0.5
+      },
+      "specular": true,
+      "translucency": {
+        "enabled": true,
+        "value": 0.25
+      }
+    }
+  ],
+  "supported-platforms": {
+    "squares": "shared"
+  }
+}
