@@ -15,17 +15,7 @@ struct SettingsView: View {
 
     var body: some View {
         List {
-            proSection
-            // Pro 선물 보내기 · 받은 코드 넣기
-            if let gift = pro.gift, let last = pro.gifts.last {
-                GiftRows(gift: gift, last: last, gifts: pro.gifts, isPro: pro.hasPro)
-            }
-            // 개발자 응원하기 - 팁 상품이 App Store 에서 와야 줄이 선다.
-            if let tipJar = pro.tipJar {
-                Section {
-                    LeeoTipJarLink<HigGymSpec>(tipJar: tipJar)
-                }
-            }
+            planSection
 
             Section {
                 Button {
@@ -75,70 +65,88 @@ struct SettingsView: View {
         .manageSubscriptionsSheet(isPresented: $managesSubscription)
     }
 
-    /// Pro 상태 한 줄과 구매 복원. 복원은 결제 화면 밖에서도 찾을 수 있어야 한다 (심사 요건).
-    private var proSection: some View {
+    /// 요금제 · 응원 · 선물을 맨 위 한 칸에. 복원은 칸 끝에 (결제 화면 밖에서도 찾을 수 있어야 한다, 심사 요건).
+    private var planSection: some View {
         Section {
-            if pro.hasPro {
+            proRows
+            // 개발자 응원하기 - 팁 상품이 App Store 에서 와야 줄이 선다.
+            if let tipJar = pro.tipJar {
+                LeeoTipJarLink<HigGymSpec>(tipJar: tipJar)
+            }
+            // Pro 선물 보내기 · 받은 코드 넣기
+            if let gift = pro.gift, let last = pro.gifts.last {
+                GiftRows(gift: gift, last: last, gifts: pro.gifts, isPro: pro.hasPro)
+            }
+            if !pro.hasPro { restoreRow }
+        } header: {
+            Text(LeeoTipText.planSection)
+        }
+    }
+
+    /// Pro 상태 한 줄(쓰는 중이면 구독 관리, 아니면 결제 화면으로 가는 줄).
+    @ViewBuilder
+    private var proRows: some View {
+        if pro.hasPro {
+            Label {
+                VStack(alignment: .leading, spacing: 2) {
+                    Text("Pro 사용 중")
+                        .foregroundStyle(.hgText)
+                    Text(pro.isGrandfathered
+                         ? "처음부터 함께해 주셔서 모든 기능을 평생 그대로 씁니다."
+                         : pro.isSubscriber
+                            ? "구독으로 모든 레슨과 자료가 열려 있습니다."
+                            : "모든 레슨과 자료가 열려 있습니다.")
+                        .font(.footnote)
+                        .foregroundStyle(.hgMuted)
+                }
+            } icon: {
+                Image(systemName: "checkmark.seal.fill").foregroundStyle(.hgGreen)
+            }
+            if pro.isSubscriber {
+                Button {
+                    managesSubscription = true
+                } label: {
+                    Label("구독 관리", systemImage: "creditcard")
+                }
+            }
+        } else {
+            Button {
+                showsPaywall = true
+            } label: {
                 Label {
                     VStack(alignment: .leading, spacing: 2) {
-                        Text("Pro 사용 중")
+                        Text("Pro로 모두 열기")
                             .foregroundStyle(.hgText)
-                        Text(pro.isGrandfathered
-                             ? "처음부터 함께해 주셔서 모든 기능을 평생 그대로 씁니다."
-                             : pro.isSubscriber
-                                ? "구독으로 모든 레슨과 자료가 열려 있습니다."
-                                : "모든 레슨과 자료가 열려 있습니다.")
+                        Text("레슨 \(Lesson.all.count)편, 실수 \(MistakeStore.shared.mistakes.count)편, 실습실, 퀴즈 전부. 주간 · 월간 구독 또는 평생 이용권.")
                             .font(.footnote)
                             .foregroundStyle(.hgMuted)
                     }
                 } icon: {
-                    Image(systemName: "checkmark.seal.fill").foregroundStyle(.hgGreen)
+                    Image(systemName: "lock.open.fill").foregroundStyle(.hgAccent2)
                 }
-                if pro.isSubscriber {
-                    Button {
-                        managesSubscription = true
-                    } label: {
-                        Label("구독 관리", systemImage: "creditcard")
-                    }
-                }
-            } else {
-                Button {
-                    showsPaywall = true
-                } label: {
-                    Label {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text("Pro로 모두 열기")
-                                .foregroundStyle(.hgText)
-                            Text("레슨 \(Lesson.all.count)편, 실수 \(MistakeStore.shared.mistakes.count)편, 실습실, 퀴즈 전부. 주간 · 월간 구독 또는 평생 이용권.")
-                                .font(.footnote)
-                                .foregroundStyle(.hgMuted)
-                        }
-                    } icon: {
-                        Image(systemName: "lock.open.fill").foregroundStyle(.hgAccent2)
-                    }
-                }
-                Button {
-                    Task { await pro.store.restore() }
-                } label: {
-                    HStack {
-                        Label("구매 복원", systemImage: "arrow.clockwise")
-                        if pro.store.isRestoring {
-                            Spacer()
-                            ProgressView()
-                        }
-                    }
-                }
-                .disabled(pro.store.isRestoring)
             }
-        } header: {
-            Text("Pro")
         }
+    }
+
+    private var restoreRow: some View {
+        Button {
+            Task { await pro.store.restore() }
+        } label: {
+            HStack {
+                Label("구매 복원", systemImage: "arrow.clockwise")
+                if pro.store.isRestoring {
+                    Spacer()
+                    ProgressView()
+                }
+            }
+        }
+        .disabled(pro.store.isRestoring)
     }
 }
 
 // MARK: - 선물
 
-/// Pro 칸 바로 아래의 **선물** 줄. Pro 를 다른 사람에게 보내고(보내는 사람은 소모성 선물 상품을 산다),
+/// 요금제 칸 안의 **선물** 줄(응원 아래). Pro 를 다른 사람에게 보내고(보내는 사람은 소모성 선물 상품을 산다),
 /// 받은 코드는 여기서 넣는다. 받는 사람은 평생 이용권을 산 것과 같아진다(`HigGymSpec.monetization`).
 ///
 /// ⚠️ 상품이 App Store 에서 와야 줄이 선다(`isAvailable`). 상품을 만들기 전에 이 빌드가 나가도
@@ -163,33 +171,35 @@ private struct GiftRows: View {
 
     var body: some View {
         let senders = self.senders
-        if !senders.isEmpty || gift.redeemed != nil {
-            Section {
-                if !senders.isEmpty {
-                    NavigationLink {
-                        // 선물이 안 되면 결제 번호·코드를 붙여 문의하게 한다 - 막힌 사람을 놓치지 않게.
-                        LeeoGiftPickerView<HigGymSpec>(gifts: senders, showsRedeemLink: false,
-                                                       onContactSupport: { showsSupport = true })
-                    } label: {
-                        Label(LeeoGiftText.sendEntry, systemImage: "gift.fill")
-                    }
-                }
-                // 이미 Pro 인 사람은 받을 것이 없다 - 받은 적이 있으면 그 기록을 볼 수 있게만 남긴다.
-                if !isPro || gift.redeemed != nil {
-                    NavigationLink {
-                        LeeoGiftRedeemView<HigGymSpec>(gift: gift,
-                                                       onContactSupport: { showsSupport = true })
-                    } label: {
-                        Label(LeeoGiftText.redeemEntry, systemImage: "giftcard")
-                    }
-                }
+        if !senders.isEmpty {
+            NavigationLink {
+                // 선물이 안 되면 결제 번호·코드를 붙여 문의하게 한다 - 막힌 사람을 놓치지 않게.
+                LeeoGiftPickerView<HigGymSpec>(gifts: senders, showsRedeemLink: false,
+                                               onContactSupport: { showsSupport = true })
+                    .sheet(isPresented: $showsSupport) { supportSheet }
+            } label: {
+                Label(LeeoGiftText.sendEntry, systemImage: "gift.fill")
             }
-            .sheet(isPresented: $showsSupport) { Group {
-                NavigationStack {
-                    LeeoFeedbackView<HigGymSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
-                                                 initialCategory: .purchase)
-                }
-            }.arabicLayout() }
         }
+        // 받기는 선물 줄이 설 때만. 이미 Pro 인 사람은 받을 것이 없다 - 받은 적이 있으면 그 기록을 볼 수 있게만 남긴다.
+        if (!senders.isEmpty || gift.redeemed != nil) && (!isPro || gift.redeemed != nil) {
+            NavigationLink {
+                LeeoGiftRedeemView<HigGymSpec>(gift: gift,
+                                               onContactSupport: { showsSupport = true })
+                    .sheet(isPresented: $showsSupport) { supportSheet }
+            } label: {
+                Label(LeeoGiftText.redeemEntry, systemImage: "giftcard")
+            }
+        }
+    }
+
+    /// 선물 문의. 요금제 칸 안의 줄들이라 시트는 들어간 화면(보내기 · 받기)에 단다.
+    private var supportSheet: some View {
+        Group {
+            NavigationStack {
+                LeeoFeedbackView<HigGymSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
+                                             initialCategory: .purchase)
+            }
+        }.arabicLayout()
     }
 }
