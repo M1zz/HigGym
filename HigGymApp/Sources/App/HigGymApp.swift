@@ -1,6 +1,7 @@
 import SwiftUI
 import TipKit
 import LeeoKit
+import UserNotifications
 
 @main
 struct HigGymApp: App {
@@ -39,6 +40,8 @@ struct HigGymApp: App {
             try? Tips.configure()
         }
         HigGymFunnel.reach(.firstOpen)
+        // 정한 요일의 레슨 알림을 누르면 그 레슨을 연다 (→ ComebackReminder.swift).
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     #if DEBUG
@@ -87,6 +90,8 @@ struct HigGymApp: App {
             if phase == .active || phase == .background {
                 Task { await NoteQuery.reindex() }
             }
+            // 레슨 알림의 본문을 지금 다음 레슨으로 다시 쓴다.
+            if phase == .background { ComebackReminder.refresh() }
         }
     }
 }

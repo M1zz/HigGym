@@ -52,6 +52,7 @@
 		72AB520325A8DD8FACF63804 /* QuizResultView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEFBE5660F8B685ED2FC9E48 /* QuizResultView.swift */; };
 		733761C715508FAEAD37EDF7 /* LiveQuizPlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF2581EC1428A2ECF4414DA3 /* LiveQuizPlayView.swift */; };
 		76464EAACDAACFB889EB0FBB /* NotebookStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AB25396851574148AF351BD /* NotebookStoreTests.swift */; };
+		4E1D6984F4A4CEF57A8BB32A /* ComebackReminderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 16E2D1C1EA52D9B54F1DF485 /* ComebackReminderTests.swift */; };
 		7AC354C61BE77FB05771F03F /* Progress.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C507EA91FFA9B03ADE55CC1 /* Progress.swift */; };
 		83D6B284AAC243E887A8C900 /* ScrollEdgeDemos.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D70CDC01FB6A4016EB27A1C /* ScrollEdgeDemos.swift */; };
 		85DF092B668F0323BDE89694 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B58F92DDD78DAED2242801AC /* Theme.swift */; };
@@ -83,6 +84,7 @@
 		C6735F1C9B8C87420337AC99 /* ContentLocalization.swift in Sources */ = {isa = PBXBuildFile; fileRef = 94F0F9A2B2736C83E7107CE7 /* ContentLocalization.swift */; };
 		C6D0992FCB7B9158ED42BC8F /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB5F42EF76A0CBEF29804229 /* EntryDetailView.swift */; };
 		CE2810B4F516FF8FEB2295F2 /* HigGymApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 104D8E0D7E792472743AEE95 /* HigGymApp.swift */; };
+		1E5453E38CF9B1E70D3C735B /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 265DB7424E3F342FF04CA88F /* ComebackReminder.swift */; };
 		CFBB111BD63B6047FFFB0D5C /* HigGymIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7445DCB14F4AFE31E64CB1FB /* HigGymIntents.swift */; };
 		D4AFE030086CD2AC9B01A453 /* MistakeComparison.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1520C47ED17B1E9D600656F2 /* MistakeComparison.swift */; };
 		D4B24C40601B3B6F17070151 /* ABCompareView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3173FC0A7B93C21DB0D927A /* ABCompareView.swift */; };
@@ -125,6 +127,7 @@
 		0C6B4181C96520B1529789FB /* ProgressStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStoreTests.swift; sourceTree = "<group>"; };
 		0D59FA9D744DAEFA7F124BA3 /* LessonPairs.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonPairs.swift; sourceTree = "<group>"; };
 		104D8E0D7E792472743AEE95 /* HigGymApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HigGymApp.swift; sourceTree = "<group>"; };
+		265DB7424E3F342FF04CA88F /* ComebackReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		151CB94A8DB7324F6513DE6F /* SafeAreaDemos.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafeAreaDemos.swift; sourceTree = "<group>"; };
 		1520C47ED17B1E9D600656F2 /* MistakeComparison.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeComparison.swift; sourceTree = "<group>"; };
 		1682C5B51A4B5EA9AD840FB9 /* QuizHomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizHomeView.swift; sourceTree = "<group>"; };
@@ -148,6 +151,7 @@
 		491E48E27C72F9345868BEE1 /* Mistakes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Mistakes.swift; sourceTree = "<group>"; };
 		49E9B1FDA58D2D3C3C9E6A6F /* LiveMockup.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveMockup.swift; sourceTree = "<group>"; };
 		4AB25396851574148AF351BD /* NotebookStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotebookStoreTests.swift; sourceTree = "<group>"; };
+		16E2D1C1EA52D9B54F1DF485 /* ComebackReminderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminderTests.swift; sourceTree = "<group>"; };
 		4AC8686E7B1DDD87C96E02EE /* MockupPart.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockupPart.swift; sourceTree = "<group>"; };
 		4F7810DF27B474D45074593C /* MistakeStoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeStoryView.swift; sourceTree = "<group>"; };
 		502EE4C4F3484F834829284D /* HigGymFunnel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HigGymFunnel.swift; sourceTree = "<group>"; };
@@ -300,6 +304,7 @@
 			isa = PBXGroup;
 			children = (
 				104D8E0D7E792472743AEE95 /* HigGymApp.swift */,
+				265DB7424E3F342FF04CA88F /* ComebackReminder.swift */,
 				CCDE605C55EC154F83E4604B /* HigGymFlags.swift */,
 				502EE4C4F3484F834829284D /* HigGymFunnel.swift */,
 				7445DCB14F4AFE31E64CB1FB /* HigGymIntents.swift */,
@@ -363,6 +368,7 @@
 			isa = PBXGroup;
 			children = (
 				4AB25396851574148AF351BD /* NotebookStoreTests.swift */,
+				16E2D1C1EA52D9B54F1DF485 /* ComebackReminderTests.swift */,
 				7DE5A4999245CFE7C3F2E213 /* ProGateTests.swift */,
 				0C6B4181C96520B1529789FB /* ProgressStoreTests.swift */,
 				734B384B57C83737C41D2CCA /* QuizContentTests.swift */,
@@ -679,6 +685,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				76464EAACDAACFB889EB0FBB /* NotebookStoreTests.swift in Sources */,
+				4E1D6984F4A4CEF57A8BB32A /* ComebackReminderTests.swift in Sources */,
 				99069B73760BB5EB9F9A2208 /* ProGateTests.swift in Sources */,
 				E3A28AC8CA80D4666FAD5D95 /* ProgressStoreTests.swift in Sources */,
 				001FE7E0EB711FBA38F0476A /* QuizContentTests.swift in Sources */,
@@ -713,6 +720,7 @@
 				C6D0992FCB7B9158ED42BC8F /* EntryDetailView.swift in Sources */,
 				C1C8E12866DEECAA8E641381 /* FeatureTips.swift in Sources */,
 				CE2810B4F516FF8FEB2295F2 /* HigGymApp.swift in Sources */,
+				1E5453E38CF9B1E70D3C735B /* ComebackReminder.swift in Sources */,
 				56466FF29585D1BC7313ADBC /* HigGymFlags.swift in Sources */,
 				95040F6E3F53DB9934E310AC /* HigGymFunnel.swift in Sources */,
 				CFBB111BD63B6047FFFB0D5C /* HigGymIntents.swift in Sources */,

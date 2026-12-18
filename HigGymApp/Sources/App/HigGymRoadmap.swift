@@ -61,7 +61,7 @@ extension HigGymSpec {
         .init(id: "backup", status: .planned,
               title: NSLocalizedString("백업과 내보내기", bundle: bundle, comment: "Roadmap item: backup"),
               detail: NSLocalizedString("학습 기록과 노트를 파일로 저장하고 다시 불러올 수 있어요.", bundle: bundle, comment: "Roadmap item detail: backup")),
-        .init(id: "notifications", status: .planned,
+        .init(id: "notifications", status: .building,
               title: NSLocalizedString("공부 알림", bundle: bundle, comment: "Roadmap item: notifications"),
               detail: NSLocalizedString("잊지 않도록 정해 둔 때에 알림으로 알려 줘요.", bundle: bundle, comment: "Roadmap item detail: notifications")),
         .init(id: "fold", status: .planned,
