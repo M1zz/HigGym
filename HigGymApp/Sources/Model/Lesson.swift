@@ -499,6 +499,13 @@ final class NotebookStore {
         return Lesson.all.first { !note(for: $0).isCompleted } ?? Lesson.all.last
     }
 
+    /// 홈 화면 위젯에 넘길 한 장. 다 마쳤으면 레슨 제목이 없다.
+    var snapshot: LessonSnapshot {
+        let total = Lesson.all.count, done = completedCount
+        let lesson = done < total ? next : nil
+        return LessonSnapshot(title: lesson?.title, subtitle: lesson?.subtitle, number: lesson?.number ?? 0, done: done, total: total)
+    }
+
     /// 학습 노트를 통째로 복사할 수 있게 - 남긴 글은 앱 밖으로 나갈 수 있어야 한다.
     var plainText: String {
         var lines: [String] = ["# " + String(localized: "앱 디자인 실습 학습 노트"), ""]

@@ -82,6 +82,17 @@ struct NotebookStoreTests {
         #expect(store.next?.id == Lesson.all.last?.id)
     }
 
+    @Test func 위젯에는_다음_레슨이_가고_다_마치면_제목이_없다() {
+        let store = NotebookStore(defaults: storage.defaults)
+        store.complete(first)
+        #expect(store.snapshot.number == second.number)
+        #expect(store.snapshot.title == second.title)
+        #expect(store.snapshot.done == 1)
+        for lesson in Lesson.all { store.complete(lesson) }
+        #expect(store.snapshot.title == nil)
+        #expect(store.snapshot.done == store.snapshot.total)
+    }
+
     @Test func 내보내기에는_쓴_레슨만_들어간다() {
         let store = NotebookStore(defaults: storage.defaults)
         store.write(LessonNote(takeaway: "되돌릴 수 없는 액션은 멀리 둔다"), for: second)

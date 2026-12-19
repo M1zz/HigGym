@@ -63,6 +63,20 @@ final class HigGymUITests: XCTestCase {
         add(XCTAttachment(screenshot: last.screenshot()))
     }
 
+    /// 홈 화면 위젯의 주소로 열면 다음 레슨이 뜬다. 요금제 주소는 그대로 요금제를 연다.
+    func testWidgetLinkOpensNextLesson() {
+        let app = launch(arguments: ["-AppleLanguages", "(ko)"])
+        app.open(URL(string: "com.leeo.higgym://lesson")!)
+        XCTAssertTrue(app.buttons["lesson.next"].waitForExistence(timeout: 10), "다음 레슨이 열리지 않았다")
+
+        app.terminate()
+        app.launch()
+        app.open(URL(string: "com.leeo.higgym://paywall")!)
+        XCTAssertTrue(app.buttons["구매 복원"].waitForExistence(timeout: 10), "요금제가 열리지 않았다")
+        XCTAssertFalse(app.buttons["lesson.next"].exists)
+        add(XCTAttachment(screenshot: app.screenshot()))
+    }
+
     /// 학습 · 노트 · 자료 세 탭의 첫 화면에 접근성 문제가 없는지.
     func testAccessibilityAudit() throws {
         let app = launch(["HG_SEED_NOTES": "1"])
