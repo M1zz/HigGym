@@ -101,7 +101,10 @@ struct ABCompareView<Broken: View, Fixed: View>: View {
                     .foregroundStyle(.hgAccent2)
                     .padding(.top, 1)
                 MarkdownText(raw: diff, font: .footnote, color: .hgMuted)
+                    .fixedSize(horizontal: false, vertical: true)
             }
+            // 설명이 다 보이면서 비교할 화면도 남게, 아주 큰 글자는 어느 크기에서 멈춘다
+            .dynamicTypeSize(...DynamicTypeSize.accessibility2)
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(12)
             .background(Color.hgCard, in: .rect(cornerRadius: 12))

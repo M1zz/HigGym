@@ -9,8 +9,9 @@ final class HigGymUITests: XCTestCase {
         continueAfterFailure = false
     }
 
-    private func launch(_ environment: [String: String] = [:]) -> XCUIApplication {
+    private func launch(_ environment: [String: String] = [:], arguments: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
+        app.launchArguments = arguments
         app.launchEnvironment = ["HG_UITEST": "1"].merging(environment) { $1 }
         app.launch()
         return app
@@ -36,6 +37,30 @@ final class HigGymUITests: XCTestCase {
         let note = app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "felt awkward")).firstMatch
         if !note.waitForExistence(timeout: 5) { print(app.debugDescription) }
         XCTAssertTrue(note.exists, "쓴 글이 노트에 쌓이지 않았다")
+    }
+
+    /// 가장 큰 글자에서도 할 일이 잘리지 않고, 자판을 올린 채로도 쓰는 칸이 남는다.
+    func testLessonKeepsRoomAtLargestText() {
+        // 다른 시험이 처음부터 시작하는 첫 레슨은 건드리지 않는다
+        let largest = ["-AppleLanguages", "(en)", "-UIPreferredContentSizeCategoryName", "UICTContentSizeCategoryAccessibilityXXXL"]
+        let app = launch(["HG_LESSON": "L2"], arguments: largest)
+        XCTAssertTrue(app.buttons["lesson.next"].waitForExistence(timeout: 10))
+        let task = app.staticTexts["lesson.task"].firstMatch
+        XCTAssertTrue(task.exists)
+        XCTAssertGreaterThan(task.frame.height, 100, "할 일이 한 줄로 잘렸다")
+        add(XCTAttachment(screenshot: app.screenshot()))
+
+        app.terminate()
+        let last = launch(["HG_LESSON": "L2", "HG_STEP": "4"], arguments: largest)
+        let next = last.buttons["lesson.next"]
+        XCTAssertTrue(next.waitForExistence(timeout: 10))
+        let editor = last.textViews.firstMatch
+        for _ in 0..<4 where !editor.isHittable { last.swipeUp() }
+        editor.tap()
+        XCTAssertTrue(last.keyboards.firstMatch.waitForExistence(timeout: 5))
+        XCTAssertLessThanOrEqual(next.frame.maxY, last.keyboards.firstMatch.frame.minY + 1, "단추가 자판에 가렸다")
+        XCTAssertGreaterThan(last.scrollViews.firstMatch.frame.height, 100, "쓰는 칸이 남지 않았다")
+        add(XCTAttachment(screenshot: last.screenshot()))
     }
 
     /// 학습 · 노트 · 자료 세 탭의 첫 화면에 접근성 문제가 없는지.

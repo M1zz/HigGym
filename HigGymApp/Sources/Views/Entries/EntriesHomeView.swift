@@ -135,6 +135,12 @@ private struct ChapterHeader: View {
 /// 목록에서도 목업이 먼저 보인다 - 제목보다 그림이 항목을 구분해준다.
 private struct EntryThumbnail: View {
     let entry: Entry
+    @Environment(\.dynamicTypeSize) private var typeSize
+
+    /// 이름 칸. 큰 글씨에서는 그림보다 넓게 - 그림 폭에 맞추면 낱말이 끊기고 잘린다.
+    private var titleWidth: CGFloat {
+        typeSize.isAccessibilitySize ? 220 : MockupStyle.phoneSize.width * 0.62
+    }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -149,10 +155,10 @@ private struct EntryThumbnail: View {
                 Text(entry.title)
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(.hgText)
-                    .lineLimit(2)
+                    .lineLimit(typeSize.isAccessibilitySize ? nil : 2)
                     .multilineTextAlignment(.leading)
             }
-            .frame(width: MockupStyle.phoneSize.width * 0.62, alignment: .leading)
+            .frame(width: titleWidth, alignment: .leading)
         }
     }
 }

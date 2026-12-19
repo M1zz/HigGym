@@ -153,35 +153,43 @@ struct MistakesHomeView: View {
                 .padding(.vertical, 2)
             }
 
-            HStack(spacing: 8) {
-                if let category, let info = store.category(category) {
-                    Text(info.desc)
-                        .font(.caption)
-                        .foregroundStyle(.hgDim)
-                        .lineLimit(2)
+            if let category, let info = store.category(category) {
+                Text(info.desc)
+                    .font(.caption)
+                    .foregroundStyle(.hgDim)
+            }
+            // 한 줄에 안 들어가는 언어와 큰 글씨에서는 세로로 - 억지로 한 줄에 두면 글자가 끊기거나 화면 밖으로 나간다
+            ViewThatFits(in: .horizontal) {
+                HStack(spacing: 8) {
+                    Spacer(minLength: 0)
+                    toggles
                 }
-                Spacer(minLength: 0)
-                Button {
-                    withAnimation(.snappy) { onlyStories.toggle() }
-                } label: {
-                    Label("회고 있는 것만", systemImage: onlyStories ? "checkmark.square.fill" : "square")
-                        .font(.caption.weight(.semibold))
-                        .foregroundStyle(onlyStories ? .hgAmber : .hgDim)
-                }
-                .buttonStyle(.plain)
-
-                Button {
-                    withAnimation(.snappy) { onlyUnchecked.toggle() }
-                } label: {
-                    Label("안 본 것만", systemImage: onlyUnchecked ? "checkmark.square.fill" : "square")
-                        .font(.caption.weight(.semibold))
-                        .foregroundStyle(onlyUnchecked ? .hgAccent : .hgDim)
-                }
-                .buttonStyle(.plain)
+                VStack(alignment: .leading, spacing: 6) { toggles }
             }
         }
         .padding(.vertical, 6)
         .background(Color.hgBackground)
+    }
+
+    @ViewBuilder
+    private var toggles: some View {
+        Button {
+            withAnimation(.snappy) { onlyStories.toggle() }
+        } label: {
+            Label("회고 있는 것만", systemImage: onlyStories ? "checkmark.square.fill" : "square")
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(onlyStories ? .hgAmber : .hgDim)
+        }
+        .buttonStyle(.plain)
+
+        Button {
+            withAnimation(.snappy) { onlyUnchecked.toggle() }
+        } label: {
+            Label("안 본 것만", systemImage: onlyUnchecked ? "checkmark.square.fill" : "square")
+                .font(.caption.weight(.semibold))
+                .foregroundStyle(onlyUnchecked ? .hgAccent : .hgDim)
+        }
+        .buttonStyle(.plain)
     }
 
     private func chip(title: String, count: Int, color: Color, active: Bool, action: @escaping () -> Void) -> some View {
@@ -210,13 +218,30 @@ private struct MistakeRow: View {
     let mistake: Mistake
     let checked: Bool
     var locked = false
-    @Environment(\.dynamicTypeSize) private var typeSize
 
-    /// 큰 글씨에서는 표식들을 한 줄에 몰지 않고 세로로 쌓는다 - 한 줄이면 서로를 짓눌러 잘린다.
-    private var metaLayout: AnyLayout {
-        typeSize.isAccessibilitySize
-            ? AnyLayout(VStackLayout(alignment: .leading, spacing: 4))
-            : AnyLayout(HStackLayout(spacing: 6))
+    /// 무거움 · 회고 · 전용 예제 표식
+    @ViewBuilder
+    private var tags: some View {
+        Label(mistake.severityLabel, systemImage: mistake.level.symbol)
+            .font(.caption.weight(.semibold))
+            .foregroundStyle(mistake.level.color)
+        if mistake.hasStory {
+            Label("회고", systemImage: "text.book.closed.fill")
+                .font(.caption.weight(.bold))
+                .foregroundStyle(.hgAmber)
+        }
+        if MistakeDemos.demo(for: mistake) != nil {
+            Label("전용 예제", systemImage: "rectangle.split.2x1.fill")
+                .font(.caption.weight(.bold))
+                .foregroundStyle(.hgGreen)
+        }
+    }
+
+    private var sources: some View {
+        Text(mistake.sources.map(\.index).joined(separator: " · "))
+            .font(.system(.caption, design: .hgMono))
+            .foregroundStyle(.hgDim)
+            .lineLimit(1)
     }
 
     var body: some View {
@@ -234,24 +259,15 @@ private struct MistakeRow: View {
                     .multilineTextAlignment(.leading)
                     .strikethrough(checked, color: .hgDim)
 
-                metaLayout {
-                    Label(mistake.severityLabel, systemImage: mistake.level.symbol)
-                        .font(.caption.weight(.semibold))
-                        .foregroundStyle(mistake.level.color)
-                    if mistake.hasStory {
-                        Label("회고", systemImage: "text.book.closed.fill")
-                            .font(.caption.weight(.bold))
-                            .foregroundStyle(.hgAmber)
+                // 한 줄에 다 들어가면 한 줄, 아니면 근거 번호를 아래로, 그래도 모자라면 모두 세로로.
+                // 억지로 한 줄에 두면 표식 글자가 끊겨 세로로 쌓인다 - 긴 언어와 큰 글씨에서.
+                ViewThatFits(in: .horizontal) {
+                    HStack(spacing: 6) { tags; sources }
+                    VStack(alignment: .leading, spacing: 4) {
+                        HStack(spacing: 6) { tags }
+                        sources
                     }
-                    if MistakeDemos.demo(for: mistake) != nil {
-                        Label("전용 예제", systemImage: "rectangle.split.2x1.fill")
-                            .font(.caption.weight(.bold))
-                            .foregroundStyle(.hgGreen)
-                    }
-                    Text(mistake.sources.map(\.index).joined(separator: " · "))
-                        .font(.system(.caption, design: .hgMono))
-                        .foregroundStyle(.hgDim)
-                        .lineLimit(1)
+                    VStack(alignment: .leading, spacing: 4) { tags; sources }
                 }
             }
 

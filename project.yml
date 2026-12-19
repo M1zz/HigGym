@@ -5,6 +5,13 @@ options:
     iOS: "26.0"
   createIntermediateGroups: true
   generateEmptyDirectories: false
+  # Icon Composer 아이콘은 폴더지만 파일 하나로 넣는다 (안 그러면 안의 svg 가 낱개로 들어가 아이콘이 깨진다)
+  fileTypes:
+    icon:
+      file: true
+      buildPhase: resources
+  # XcodeGen 이 .icon 의 종류를 몰라 비워 두는 칸을 채운다
+  postGenCommand: "sed -i '' 's/isa = PBXFileReference; path = AppIcon.icon;/isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon;/' HigGym.xcodeproj/project.pbxproj"
 
 settings:
   base:
@@ -17,7 +24,7 @@ settings:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    majorVersion: 3.91.0
+    majorVersion: 3.92.1
 
 configFiles:
   Debug: Version.xcconfig

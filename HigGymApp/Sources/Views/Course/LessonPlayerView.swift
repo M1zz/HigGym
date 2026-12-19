@@ -50,7 +50,10 @@ struct LessonPlayerView: View {
 
     var body: some View {
         VStack(spacing: 0) {
+            // 머리 · 발은 시스템 막대처럼 어느 크기에서 멈춘다. 끝까지 키우면 둘이 화면을 다 차지해
+            // 정작 실습 화면과 쓰는 칸이 남지 않는다.
             header
+                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
 
             Group {
                 switch step {
@@ -64,6 +67,7 @@ struct LessonPlayerView: View {
             .frame(maxWidth: .infinity, maxHeight: .infinity)
 
             footer
+                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         }
         .background(Color.hgBackground)
         .onAppear {
@@ -229,9 +233,13 @@ struct LessonPlayerView: View {
                 Text("해볼 것")
                     .font(.caption.weight(.bold))
                     .foregroundStyle(.hgAmber)
+                // 할 일은 잘리지 않는다 - 모자라는 자리는 아래 실습 화면이 내준다
                 MarkdownText(raw: lesson.task, font: .subheadline, color: .hgText)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .accessibilityIdentifier("lesson.task")
             }
         }
+        .dynamicTypeSize(...DynamicTypeSize.accessibility2)
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(12)
         .background(Color.hgAmber.opacity(0.1), in: .rect(cornerRadius: 12))

@@ -58,7 +58,7 @@ extension HigGymSpec {
         .init(id: "sync.icloud", status: .planned,
               title: NSLocalizedString("기기 간 동기화", bundle: bundle, comment: "Roadmap item: sync.icloud"),
               detail: NSLocalizedString("기기를 바꿔도 학습 기록과 노트가 그대로 이어져요.", bundle: bundle, comment: "Roadmap item detail: sync.icloud")),
-        .init(id: "backup", status: .planned,
+        .init(id: "backup", status: .shipped("1.0.7"),
               title: NSLocalizedString("백업과 내보내기", bundle: bundle, comment: "Roadmap item: backup"),
               detail: NSLocalizedString("학습 기록과 노트를 파일로 저장하고 다시 불러올 수 있어요.", bundle: bundle, comment: "Roadmap item detail: backup")),
         .init(id: "notifications", status: .building,

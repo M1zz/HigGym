@@ -110,8 +110,9 @@ struct CourseHomeView: View {
                     HStack(spacing: 10) {
                         Image(systemName: pro.allows(.lesson(id: next.id)) ? "play.fill" : "lock.fill")
                             .font(.subheadline.weight(.bold))
+                            .dynamicTypeSize(...DynamicTypeSize.accessibility1)
                             .foregroundStyle(.white)
-                            .frame(width: 32, height: 32)
+                            .frame(minWidth: 32, minHeight: 32)
                             .background(.hgBrand, in: .rect(cornerRadius: 9))
                         VStack(alignment: .leading, spacing: 1) {
                             Text(resumeTitle(done: done, next: next))
@@ -120,7 +121,7 @@ struct CourseHomeView: View {
                             Text("\(next.number). \(next.title)")
                                 .font(.footnote)
                                 .foregroundStyle(.hgDim)
-                                .lineLimit(2)
+                                .fixedSize(horizontal: false, vertical: true)
                         }
                         Spacer(minLength: 4)
                         Image(systemName: "chevron.forward")
