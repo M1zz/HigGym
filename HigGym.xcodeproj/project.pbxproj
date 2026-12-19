@@ -247,7 +247,7 @@
 		ECA0DD59B8276E7AB7D670A2 /* DemoKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoKit.swift; sourceTree = "<group>"; };
 		F79AF87F982F35EDCD75CC80 /* MockupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockupView.swift; sourceTree = "<group>"; };
 		FEFBE5660F8B685ED2FC9E48 /* QuizResultView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuizResultView.swift; sourceTree = "<group>"; };
-		"TEMP_075A1F09-A491-4066-8081-765D3EEB5DC8" /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		"TEMP_4E3503BA-C1BC-40CC-B41C-B71D86C9D8D9" /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -571,10 +571,10 @@
 			path = Principles;
 			sourceTree = "<group>";
 		};
-		"TEMP_026DB8E3-A4D8-4759-953C-4DE6CEEBA35E" /* 디자인실습 */ = {
+		"TEMP_2B3BE447-0598-41D6-88F2-3258F9CEDE64" /* 디자인실습 */ = {
 			isa = PBXGroup;
 			children = (
-				"TEMP_075A1F09-A491-4066-8081-765D3EEB5DC8" /* Version.xcconfig */,
+				"TEMP_4E3503BA-C1BC-40CC-B41C-B71D86C9D8D9" /* Version.xcconfig */,
 			);
 			path = "디자인실습";
 			sourceTree = "<group>";
@@ -885,7 +885,7 @@
 		};
 		5711437EF425E4184734E060 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = "TEMP_075A1F09-A491-4066-8081-765D3EEB5DC8" /* Version.xcconfig */;
+			baseConfigurationReference = "TEMP_4E3503BA-C1BC-40CC-B41C-B71D86C9D8D9" /* Version.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -963,7 +963,7 @@
 		};
 		8FE6E8404CE52551C781809B /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = "TEMP_075A1F09-A491-4066-8081-765D3EEB5DC8" /* Version.xcconfig */;
+			baseConfigurationReference = "TEMP_4E3503BA-C1BC-40CC-B41C-B71D86C9D8D9" /* Version.xcconfig */;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				CLANG_ANALYZER_NONNULL = YES;
@@ -1154,7 +1154,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.92.1;
+				minimumVersion = 3.92.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
