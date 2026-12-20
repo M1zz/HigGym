@@ -38,31 +38,31 @@ Tell a friend about the app from Settings
 在你選的日子和時間提醒上課
 可以在設定裡把 App 推薦給朋友
 
-### App Store (ru)
+### App Store (Russian)
 
 Следующий урок виден в виджете и сразу открывается
 Напоминания об уроках в выбранные дни и часы
 Расскажите другу о приложении в настройках
 
-### App Store (es)
+### App Store (Spanish)
 
 Mira tu próxima lección en un widget y ábrela
 Recordatorios los días y horas que elijas
 Recomienda la app a un amigo desde Ajustes
 
-### App Store (de)
+### App Store (German)
 
 Nächste Lektion im Widget sehen und direkt öffnen
 Erinnerungen an den Tagen und Zeiten deiner Wahl
 Empfiehl die App in den Einstellungen weiter
 
-### App Store (fr)
+### App Store (French)
 
 Votre prochaine leçon dans un widget, en un geste
 Rappels aux jours et heures de votre choix
 Recommandez l'app à un ami depuis les réglages
 
-### App Store (it)
+### App Store (Italian)
 
 La prossima lezione in un widget, subito pronta
 Promemoria nei giorni e orari che scegli
@@ -74,79 +74,79 @@ Veja a próxima lição no widget e abra na hora
 Lembretes nos dias e horários que você escolher
 Indique o app a um amigo nos Ajustes
 
-### App Store (th)
+### App Store (Thai)
 
 ดูบทเรียนถัดไปในวิดเจ็ตแล้วเปิดได้ทันที
 เตือนบทเรียนตามวันและเวลาที่เลือก
 แนะนำแอปให้เพื่อนได้จากการตั้งค่า
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Xem bài học tiếp theo trên tiện ích và mở ngay
 Nhắc học vào ngày giờ bạn chọn
 Giới thiệu ứng dụng cho bạn bè trong Cài đặt
 
-### App Store (cs)
+### App Store (Czech)
 
 Další lekci vidíte ve widgetu a hned ji otevřete
 Připomínky ve dnech a časech podle vás
 Doporučte aplikaci příteli v nastavení
 
-### App Store (da)
+### App Store (Danish)
 
 Se næste lektion i en widget og åbn den med det samme
 Påmindelser på de dage og tider du vælger
 Anbefal appen til en ven i indstillingerne
 
-### App Store (el)
+### App Store (Greek)
 
 Δείτε το επόμενο μάθημα σε widget και ανοίξτε το
 Υπενθυμίσεις τις μέρες και ώρες που θέλετε
 Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
 
-### App Store (fi)
+### App Store (Finnish)
 
 Näe seuraava oppitunti widgetissä ja avaa se heti
 Muistutukset valitsemiisi päiviin ja aikoihin
 Suosittele sovellusta ystävälle asetuksista
 
-### App Store (id)
+### App Store (Indonesian)
 
 Lihat pelajaran berikutnya di widget dan langsung buka
 Pengingat di hari dan jam pilihan Anda
 Kenalkan aplikasi ke teman lewat Pengaturan
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Se neste leksjon i en widget og åpne den direkte
 Påminnelser på dagene og tidene du velger
 Tips en venn om appen i innstillingene
 
-### App Store (nl)
+### App Store (Dutch)
 
 Zie je volgende les in een widget en open hem direct
 Herinneringen op de dagen en tijden die jij kiest
 Raad de app aan bij een vriend via Instellingen
 
-### App Store (pl)
+### App Store (Polish)
 
 Następna lekcja w widżecie, gotowa do otwarcia
 Przypomnienia w wybrane dni i godziny
 Poleć aplikację znajomemu w ustawieniach
 
-### App Store (sv)
+### App Store (Swedish)
 
 Se nästa lektion i en widget och öppna den direkt
 Påminnelser de dagar och tider du väljer
 Tipsa en vän om appen i inställningarna
 
-### App Store (tr)
+### App Store (Turkish)
 
 Sıradaki dersi widget'ta görün ve hemen açın
 Seçtiğiniz gün ve saatlerde ders hatırlatması
 Ayarlardan uygulamayı bir arkadaşınıza önerin
 
-### App Store (ar)
+### App Store (Arabic)
 
 شاهد درسك التالي في الأداة وافتحه فورًا
 تذكيرات في الأيام والأوقات التي تختارها
