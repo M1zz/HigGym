@@ -17,7 +17,7 @@ struct SettingsView: View {
         List {
             planSection
 
-            // 정한 요일 · 시각에 다음 레슨 알림 — 무료 (→ ComebackReminder.swift)
+            // 정한 요일 · 시각에 다음 레슨 알림, 무료 (→ ComebackReminder.swift)
             Section {
                 ComebackReminderRows(title: "레슨 알림")
             }
