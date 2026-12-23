@@ -75,8 +75,6 @@ struct SettingsView: View {
     private var planSection: some View {
         Section {
             proRows
-            // 내 회원 카드, 등급(요금제 · 응원)이 있을 때만 선다
-            LeeoMemberCardRow<HigGymSpec>()
             // 개발자 응원하기 - 팁 상품이 App Store 에서 와야 줄이 선다.
             if let tipJar = pro.tipJar {
                 LeeoTipJarLink<HigGymSpec>(tipJar: tipJar)
@@ -95,20 +93,23 @@ struct SettingsView: View {
     @ViewBuilder
     private var proRows: some View {
         if pro.hasPro {
-            Label {
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("Pro 사용 중")
-                        .foregroundStyle(.hgText)
-                    Text(pro.isGrandfathered
-                         ? "처음부터 함께해 주셔서 모든 기능을 평생 그대로 씁니다."
-                         : pro.isSubscriber
-                            ? "구독으로 모든 레슨과 자료가 열려 있습니다."
-                            : "모든 레슨과 자료가 열려 있습니다.")
-                        .font(.footnote)
-                        .foregroundStyle(.hgMuted)
+            // 산 사람은 눌러서 내 회원 카드로 들어간다
+            LeeoPlanLink<HigGymSpec> {
+                Label {
+                    VStack(alignment: .leading, spacing: 2) {
+                        Text("Pro 사용 중")
+                            .foregroundStyle(.hgText)
+                        Text(pro.isGrandfathered
+                             ? "처음부터 함께해 주셔서 모든 기능을 평생 그대로 씁니다."
+                             : pro.isSubscriber
+                                ? "구독으로 모든 레슨과 자료가 열려 있습니다."
+                                : "모든 레슨과 자료가 열려 있습니다.")
+                            .font(.footnote)
+                            .foregroundStyle(.hgMuted)
+                    }
+                } icon: {
+                    Image(systemName: "checkmark.seal.fill").foregroundStyle(.hgGreen)
                 }
-            } icon: {
-                Image(systemName: "checkmark.seal.fill").foregroundStyle(.hgGreen)
             }
             if pro.isSubscriber {
                 Button {
