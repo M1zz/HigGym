@@ -75,7 +75,7 @@ struct SettingsView: View {
     private var planSection: some View {
         Section {
             proRows
-            // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+            // 내 회원 카드, 등급(요금제 · 응원)이 있을 때만 선다
             LeeoMemberCardRow<HigGymSpec>()
             // 개발자 응원하기 - 팁 상품이 App Store 에서 와야 줄이 선다.
             if let tipJar = pro.tipJar {
