@@ -94,7 +94,7 @@ struct SettingsView: View {
     private var proRows: some View {
         if pro.hasPro {
             // 산 사람은 눌러서 내 회원 카드로 들어간다
-            LeeoPlanLink<HigGymSpec> {
+            LeeoPlanLink<HigGymSpec>(.higGymPro) {
                 Label {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("Pro 사용 중")
@@ -110,6 +110,8 @@ struct SettingsView: View {
                 } icon: {
                     Image(systemName: "checkmark.seal.fill").foregroundStyle(.hgGreen)
                 }
+            } plans: {
+                HigGymPaywallView()
             }
             if pro.isSubscriber {
                 Button {

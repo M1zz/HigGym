@@ -120,26 +120,13 @@ struct HigGymPaywallView: View {
     // MARK: 무엇이 열리는가: 숫자로
 
     private var benefits: some View {
-        VStack(spacing: 0) {
-            benefit("graduationcap.fill", .hgAccent,
-                    String(localized: "레슨 \(Lesson.all.count)편 전부", locale: HGLanguage.locale),
-                    String(localized: "써 보고, 적고, 이유를 보고, 고친 화면과 비교합니다"))
-            Divider().overlay(Color.hgLine).padding(.leading, 56)
-            benefit("exclamationmark.triangle.fill", .hgAmber,
-                    String(localized: "실수 \(MistakeStore.shared.mistakes.count)편과 회고", locale: HGLanguage.locale),
-                    String(localized: "그때는 왜 맞아 보였는지까지 읽습니다"))
-            Divider().overlay(Color.hgLine).padding(.leading, 56)
-            benefit("hammer.fill", .hgGreen,
-                    String(localized: "실습실 \(LabID.allCases.count)종", locale: HGLanguage.locale),
-                    String(localized: "툴바, 가장자리 효과, 글자 잘림, 탭바, 시트"))
-            Divider().overlay(Color.hgLine).padding(.leading, 56)
-            benefit("checkmark.circle.fill", .hgRed,
-                    String(localized: "퀴즈 \(QuizBank.shared.questions.count)문항과 실전 문제", locale: HGLanguage.locale),
-                    String(localized: "모든 장, 모든 훈련 모드, 화면으로 판단하기"))
-            Divider().overlay(Color.hgLine).padding(.leading, 56)
-            benefit("sparkles", .hgAccent2,
-                    String(localized: "앞으로 더해질 레슨까지"),
-                    String(localized: "새로 나오는 편도 추가 결제 없이 엽니다"))
+        let tints: [Color] = [.hgAccent, .hgAmber, .hgGreen, .hgRed, .hgAccent2]
+        let features = LeeoPlan.higGymPro.features
+        return VStack(spacing: 0) {
+            ForEach(features.indices, id: \.self) { index in
+                if index > 0 { Divider().overlay(Color.hgLine).padding(.leading, 56) }
+                benefit(features[index].icon, tints[index % tints.count], features[index].title, features[index].detail ?? "")
+            }
         }
         .background(Color.hgCard, in: .rect(cornerRadius: 16))
         .overlay(RoundedRectangle(cornerRadius: 16).strokeBorder(Color.hgLine, lineWidth: 1))
@@ -493,5 +480,29 @@ extension View {
         sheet(item: feature) { feature in
             HigGymPaywallView(feature: feature)
         }
+    }
+}
+
+// MARK: - Pro 가 여는 것 (페이월과 회원 카드 화면이 함께 읽는다 → LeeoPlanLink)
+
+extension LeeoPlan {
+    @MainActor static var higGymPro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "Pro", features: [
+            .init(icon: "graduationcap.fill",
+                  title: String(localized: "레슨 \(Lesson.all.count)편 전부", locale: HGLanguage.locale),
+                  detail: String(localized: "써 보고, 적고, 이유를 보고, 고친 화면과 비교합니다")),
+            .init(icon: "exclamationmark.triangle.fill",
+                  title: String(localized: "실수 \(MistakeStore.shared.mistakes.count)편과 회고", locale: HGLanguage.locale),
+                  detail: String(localized: "그때는 왜 맞아 보였는지까지 읽습니다")),
+            .init(icon: "hammer.fill",
+                  title: String(localized: "실습실 \(LabID.allCases.count)종", locale: HGLanguage.locale),
+                  detail: String(localized: "툴바, 가장자리 효과, 글자 잘림, 탭바, 시트")),
+            .init(icon: "checkmark.circle.fill",
+                  title: String(localized: "퀴즈 \(QuizBank.shared.questions.count)문항과 실전 문제", locale: HGLanguage.locale),
+                  detail: String(localized: "모든 장, 모든 훈련 모드, 화면으로 판단하기")),
+            .init(icon: "sparkles",
+                  title: String(localized: "앞으로 더해질 레슨까지"),
+                  detail: String(localized: "새로 나오는 편도 추가 결제 없이 엽니다")),
+        ])
     }
 }
