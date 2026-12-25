@@ -929,7 +929,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapiš, co jsem se naučil, do ${applicationName}"
+            "value": "Zapiš moje poznatky do ${applicationName}"
           }
         },
         "da": {
@@ -1077,7 +1077,7 @@
         "cs": {
           "stringUnit": {
             "state": "translated",
-            "value": "Zapiš do ${applicationName}, co jsem se naučil v ${lesson}"
+            "value": "Zapiš do ${applicationName} moje poznatky z ${lesson}"
           }
         },
         "da": {
