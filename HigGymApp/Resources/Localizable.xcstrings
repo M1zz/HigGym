@@ -296324,82 +296324,10 @@
     "움직임 줄이기" : {
       "comment" : "Roadmap item: a11y.motion",
       "localizations" : {
-        "en" : {
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reduce Motion"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reduce Motion"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "視差効果を減らす"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "减弱动态效果"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "減少動態效果"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Уменьшение движения"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reducir movimiento"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bewegung reduzieren"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Réduire les animations"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Riduci movimento"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Reduzir Movimento"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ลดการเคลื่อนไหว"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Giảm chuyển động"
+            "value" : "تقليل الحركة"
           }
         },
         "cs" : {
@@ -296414,10 +296342,34 @@
             "value" : "Reducer bevægelse"
           }
         },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bewegung reduzieren"
+          }
+        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Μείωση κίνησης"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduce Motion"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduce Motion"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reducir movimiento"
           }
         },
         "fi" : {
@@ -296426,10 +296378,34 @@
             "value" : "Vähennä liikettä"
           }
         },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Réduire les animations"
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kurangi Gerakan"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Riduci movimento"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視差効果を減らす"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "동작 줄이기"
           }
         },
         "nb" : {
@@ -296450,10 +296426,28 @@
             "value" : "Redukuj ruch"
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reduzir Movimento"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уменьшение движения"
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Minska rörelse"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ลดการเคลื่อนไหว"
           }
         },
         "tr" : {
@@ -296462,10 +296456,22 @@
             "value" : "Hareketi Azalt"
           }
         },
-        "ar" : {
+        "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تقليل الحركة"
+            "value" : "Giảm chuyển động"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "减弱动态效果"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "減少動態效果"
           }
         }
       }
@@ -296473,82 +296479,10 @@
     "움직임 줄이기를 켜면 화면 효과가 차분해져요." : {
       "comment" : "Roadmap item detail: a11y.motion",
       "localizations" : {
-        "en" : {
+        "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Turn on Reduce Motion and screen effects calm down."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Turn on Reduce Motion and screen effects calm down."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "視差効果を減らすをオンにすると、画面の動きが控えめになります。"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "打开减弱动态效果后，界面效果会更平静。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "開啟減少動態效果後，畫面效果會更沉穩。"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Включите «Уменьшение движения», и эффекты на экране станут спокойнее."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activa Reducir movimiento y los efectos de pantalla se calman."
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mit „Bewegung reduzieren“ werden Bildschirmeffekte ruhiger."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Activez Réduire les animations et les effets à l'écran se calment."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Attiva Riduci movimento e gli effetti sullo schermo diventano più calmi."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ative Reduzir Movimento e os efeitos da tela ficam mais calmos."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เปิดลดการเคลื่อนไหวแล้วเอฟเฟกต์บนหน้าจอจะนุ่มนวลขึ้น"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bật Giảm chuyển động để hiệu ứng trên màn hình nhẹ nhàng hơn."
+            "value" : "عند تشغيل تقليل الحركة تصبح تأثيرات الشاشة أهدأ."
           }
         },
         "cs" : {
@@ -296563,10 +296497,34 @@
             "value" : "Slå Reducer bevægelse til, så bliver effekterne på skærmen roligere."
           }
         },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mit „Bewegung reduzieren“ werden Bildschirmeffekte ruhiger."
+          }
+        },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ενεργοποίησε τη Μείωση κίνησης και τα εφέ στην οθόνη γίνονται πιο ήρεμα."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on Reduce Motion and screen effects calm down."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turn on Reduce Motion and screen effects calm down."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activa Reducir movimiento y los efectos de pantalla se calman."
           }
         },
         "fi" : {
@@ -296575,10 +296533,34 @@
             "value" : "Kun Vähennä liikettä on päällä, näytön tehosteet rauhoittuvat."
           }
         },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Activez Réduire les animations et les effets à l'écran se calment."
+          }
+        },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Nyalakan Kurangi Gerakan agar efek layar lebih tenang."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Attiva Riduci movimento e gli effetti sullo schermo diventano più calmi."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "視差効果を減らすをオンにすると、画面の動きが控えめになります。"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "동작 줄이기를 켜면 화면 효과가 차분해져요."
           }
         },
         "nb" : {
@@ -296599,10 +296581,28 @@
             "value" : "Włącz Redukuj ruch, a efekty na ekranie się uspokoją."
           }
         },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ative Reduzir Movimento e os efeitos da tela ficam mais calmos."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включите «Уменьшение движения», и эффекты на экране станут спокойнее."
+          }
+        },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Slå på Minska rörelse så blir effekterna på skärmen lugnare."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "เปิดลดการเคลื่อนไหวแล้วเอฟเฟกต์บนหน้าจอจะนุ่มนวลขึ้น"
           }
         },
         "tr" : {
@@ -296611,10 +296611,22 @@
             "value" : "Hareketi Azalt açıkken ekran efektleri sakinleşir."
           }
         },
-        "ar" : {
+        "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "عند تشغيل تقليل الحركة تصبح تأثيرات الشاشة أهدأ."
+            "value" : "Bật Giảm chuyển động để hiệu ứng trên màn hình nhẹ nhàng hơn."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "打开减弱动态效果后，界面效果会更平静。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "開啟減少動態效果後，畫面效果會更沉穩。"
           }
         }
       }
