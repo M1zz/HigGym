@@ -297949,7 +297949,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżety na ekranie początkowym"
+            "value" : "Widżety na ekranie głównym"
           }
         },
         "sv" : {
@@ -298098,7 +298098,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zobacz dzisiejszą naukę na ekranie początkowym bez otwierania aplikacji."
+            "value" : "Zobacz dzisiejszą naukę na ekranie głównym bez otwierania aplikacji."
           }
         },
         "sv" : {

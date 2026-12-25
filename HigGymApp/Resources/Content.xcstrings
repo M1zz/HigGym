@@ -201128,7 +201128,7 @@
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ekran odtwarzania ma na dole własny pasek sterowania. Pasek sięga aż do dolnej krawędzi ekranu, a przycisk Następny utwór siedzi tuż nad wskaźnikiem Home. Jeśli kciuk sięgający po przycisk choć trochę przesunie się w górę, trafia do ekranu początkowego lub otwiera przełącznik aplikacji. Odwrotnie, przesuń w górę, by opuścić aplikację, a przycisk zostaje wciśnięty."
+            "value": "Ekran odtwarzania ma na dole własny pasek sterowania. Pasek sięga aż do dolnej krawędzi ekranu, a przycisk Następny utwór siedzi tuż nad wskaźnikiem Home. Jeśli kciuk sięgający po przycisk choć trochę przesunie się w górę, trafia do ekranu głównego lub otwiera przełącznik aplikacji. Odwrotnie, przesuń w górę, by opuścić aplikację, a przycisk zostaje wciśnięty."
           }
         },
         "sv": {
