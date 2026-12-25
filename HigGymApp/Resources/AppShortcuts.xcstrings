@@ -265,7 +265,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jatka sovellusta ${applicationName}"
+            "value": "Jatka sovelluksessa ${applicationName}"
           }
         },
         "id": {
@@ -420,7 +420,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Avaa ${applicationName}-muistiinpanot"
+            "value": "Avaa sovelluksen ${applicationName} muistiinpanot"
           }
         },
         "id": {
@@ -883,7 +883,7 @@
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Berätta nästa lektion i ${applicationName}"
+            "value": "Berätta vilken nästa lektion är i ${applicationName}"
           }
         },
         "th": {
@@ -1025,13 +1025,13 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запиши, что я усвоил, в ${applicationName}"
+            "value": "Запиши усвоенное в ${applicationName}"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spara vad jag lärde mig i ${applicationName}"
+            "value": "Spara vad jag har lärt mig i ${applicationName}"
           }
         },
         "th": {
@@ -1173,13 +1173,13 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Запиши в ${applicationName}, что я усвоил из ${lesson}"
+            "value": "Запиши в ${applicationName} усвоенное из ${lesson}"
           }
         },
         "sv": {
           "stringUnit": {
             "state": "translated",
-            "value": "Spara vad jag lärde mig av ${lesson} i ${applicationName}"
+            "value": "Spara vad jag har lärt mig av ${lesson} i ${applicationName}"
           }
         },
         "th": {
