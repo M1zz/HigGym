@@ -52,7 +52,7 @@ extension HigGymSpec {
         .init(id: "siri-ai", status: .planned,
               title: NSLocalizedString("앱 이름 없이 Siri에게 말하기", bundle: bundle, comment: "Roadmap item: siri-ai"),
               detail: NSLocalizedString("앱 이름을 말하지 않아도 Siri가 내 노트를 찾고 하던 레슨을 바로 열어 줘요.", bundle: bundle, comment: "Roadmap item detail: siri-ai")),
-        .init(id: "widgets", status: .planned,
+        .init(id: "widgets", status: .shipped("2026.50.1"),
               title: NSLocalizedString("홈 화면 위젯", bundle: bundle, comment: "Roadmap item: widgets"),
               detail: NSLocalizedString("앱을 열지 않고 홈 화면에서 오늘 할 공부를 확인해요.", bundle: bundle, comment: "Roadmap item detail: widgets")),
         .init(id: "sync.icloud", status: .planned,
