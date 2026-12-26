@@ -267,6 +267,7 @@ struct HigGymShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: ResumeLessonIntent(),
             phrases: [
+                "\(.applicationName)에서 하던 레슨 이어서 할래",
                 "\(.applicationName)에서 이어서 학습하기",
                 "\(.applicationName) 이어서 하기",
             ],
@@ -276,6 +277,7 @@ struct HigGymShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenNotebookIntent(),
             phrases: [
+                "\(.applicationName)에서 학습 노트 열어 줘",
                 "\(.applicationName) 노트 열기",
                 "\(.applicationName)에서 학습 노트 보기",
             ],
@@ -285,6 +287,7 @@ struct HigGymShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: NextLessonIntent(),
             phrases: [
+                "\(.applicationName) 다음 레슨 알려 줘",
                 "\(.applicationName) 다음 레슨 뭐야",
                 "\(.applicationName)에서 다음 레슨 알려줘",
             ],
@@ -294,6 +297,7 @@ struct HigGymShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: SaveTakeawayIntent(),
             phrases: [
+                "\(.applicationName)에 배운 점 적어 줘",
                 "\(.applicationName)에 배운 점 남겨줘",
                 "\(.applicationName)에 \(\.$lesson) 배운 점 남겨줘",
             ],
