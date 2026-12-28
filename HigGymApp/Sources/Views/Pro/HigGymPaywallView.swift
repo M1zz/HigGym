@@ -25,6 +25,8 @@ struct HigGymPaywallView: View {
 
     /// 처음 고른 상태는 월간이다. 주간은 맛보기, 평생은 결심이 선 사람의 몫이다.
     @State private var selectedID = HigGymPro.monthlyID
+    /// 월간 구독 첫 달 할인을 받을 수 있는가. 이미 한 번 받은 사람에게 할인가를 말하면 거짓말이다.
+    @State private var introEligible = false
 
     private var store: LeeoStore { pro.store }
 
@@ -60,6 +62,10 @@ struct HigGymPaywallView: View {
         .task {
             LeeoAnalyticsCenter.track(.paywallShown(reason: feature.id))
             if store.products.isEmpty { await store.loadProducts() }
+            await loadIntroEligibility()
+        }
+        .onChange(of: store.products.map(\.id)) { _, _ in
+            Task { await loadIntroEligibility() }
         }
     }
 
@@ -200,6 +206,25 @@ struct HigGymPaywallView: View {
         }
     }
 
+    private func loadIntroEligibility() async {
+        guard let subscription = store.products.first(where: { $0.id == HigGymPro.monthlyID })?.subscription else {
+            introEligible = false
+            return
+        }
+        introEligible = await subscription.isEligibleForIntroOffer
+    }
+
+    /// 이 요금제에 지금 보여 줄 첫 달 할인. 스토어에 할인이 걸려 있지 않거나 자격이 없으면 nil 이라 아무것도 보이지 않는다.
+    /// 값은 StoreKit 이 준 것을 그대로 쓴다. 한 달짜리 할인만 "첫 달" 로 말한다 (무료 체험이나 다른 기간이면 말하지 않는다).
+    private func introOffer(_ plan: Plan) -> Product.SubscriptionOffer? {
+        guard introEligible, plan.kind == .monthly,
+              let offer = plan.product?.subscription?.introductoryOffer,
+              offer.paymentMode == .payUpFront || offer.paymentMode == .payAsYouGo,
+              offer.period.unit == .month, offer.period.value == 1, offer.periodCount == 1
+        else { return nil }
+        return offer
+    }
+
     private var selectedPlan: Plan? {
         plans.first { $0.id == selectedID } ?? plans.first
     }
@@ -235,6 +260,12 @@ struct HigGymPaywallView: View {
                             .font(.footnote)
                             .foregroundStyle(.hgMuted)
                             .fixedSize(horizontal: false, vertical: true)
+                        if let offer = introOffer(plan) {
+                            Text(String(localized: "처음이면 첫 달 \(offer.displayPrice)", locale: HGLanguage.locale))
+                                .font(.body.weight(.semibold))
+                                .foregroundStyle(.hgAccent)
+                                .fixedSize(horizontal: false, vertical: true)
+                        }
                     }
                 }
                 if !typeSize.isAccessibilitySize { Spacer(minLength: 8) }
@@ -341,6 +372,14 @@ struct HigGymPaywallView: View {
     private var terms: some View {
         VStack(spacing: 10) {
             if !pro.hasPro, let plan = selectedPlan {
+                // 첫 달 할인이 보이는 동안에는 그 뒤의 값도 결제 단추 가까이에서 말한다.
+                if let offer = introOffer(plan) {
+                    Text(String(localized: "첫 달은 \(offer.displayPrice), 그 뒤로는 \(priceLabel(plan))입니다.", locale: HGLanguage.locale))
+                        .font(.body)
+                        .foregroundStyle(.hgDim)
+                        .multilineTextAlignment(.center)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
                 Text(plan.kind == .lifetime
                      ? String(localized: "결제는 App Store 계정으로 한 번만 청구됩니다.")
                      : String(localized: "구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되고, App Store 계정으로 청구됩니다. 설정 › Apple 계정 › 구독에서 언제든 해지할 수 있습니다."))
