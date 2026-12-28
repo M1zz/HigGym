@@ -45,6 +45,7 @@
 무료로 레슨 3편, 실수 10편, 툴바 실습실, 퀴즈 첫 장을 해 볼 수 있고, 항목 68개와 원칙 7개, 노트는 늘 무료입니다.
 주간 구독, 월간 구독, 평생 이용권 중 하나로 모든 레슨과 자료가 열립니다. 평생 이용권은 한 번만 결제합니다.
 구독은 기간이 끝나기 24시간 전까지 해지하지 않으면 같은 가격으로 자동 갱신되며, App Store 계정 설정에서 언제든 해지할 수 있습니다.
+처음 구독하는 분은 월간 구독 첫 달을 할인된 가격으로 시작합니다.
 이용약관: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 계정이 없고, 학습 기록과 노트는 이 기기와 내 iCloud에만 저장되어 개발자도 볼 수 없습니다.
 
@@ -105,6 +106,7 @@ Teams who need to explain the why in design reviews
 Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free. The 68 topics, 7 principles, and your notes are always free.
 A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 Subscriptions renew automatically at the same price unless canceled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
+New subscribers get their first month of the monthly plan at a reduced price.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in 25 languages.
 
@@ -165,6 +167,7 @@ Teams who need to explain the why in design reviews
 Try 3 lessons, 10 mistakes, the toolbar lab, and the first quiz chapter for free. The 68 topics, 7 principles, and your notes are always free.
 A weekly subscription, a monthly subscription, or a one-time lifetime purchase unlocks every lesson and resource.
 Subscriptions renew automatically at the same price unless cancelled at least 24 hours before the period ends. Manage or cancel anytime in your App Store account settings.
+New subscribers get their first month of the monthly plan at a reduced price.
 Terms of Use: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 There is no account. Your progress and notes are saved on your device and backed up to your own iCloud, where no one else, not even the developer, can see them. The whole app is available in 25 languages, including British English.
 
@@ -225,6 +228,7 @@ https://m1zz.github.io/HigGym/en/app/
 レッスン3本、ミス10本、ツールバーの実習室、クイズの最初の章を無料で試せます。68のトピック、7つの原則、ノートはいつでも無料です。
 週間プラン、月額プラン、買い切りのいずれかで、すべてのレッスンと資料が開きます。買い切りは一度だけのお支払いです。
 プランは期間終了の24時間前までに解約しない限り、同じ価格で自動更新されます。App Storeのアカウント設定でいつでも管理・解約できます。
+はじめて登録する方は、月間プランの最初の1か月を割引価格で始められます。
 利用規約：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 アカウントは不要で、学習の記録とノートはこの端末とご自身のiCloudにだけ保存され、開発者も見ることはできません。アプリ全体を日本語を含む25の言語で利用できます。
 
@@ -285,6 +289,7 @@ App 设计实践：UI/UX 练习
 可以免费体验 3 节课程、10 篇失误、工具栏练习室和测验第一章；68 个条目、7 条原则和笔记始终免费。
 每周订阅、每月订阅或终身使用权可解锁所有课程和资料。终身使用权只需付费一次。
 除非在当前订阅期结束前至少 24 小时取消，否则订阅会以相同价格自动续订。你可以随时在 App Store 账户设置中管理或取消。
+首次订阅的用户，月度订阅第一个月享受优惠价。
 使用条款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 没有账户，学习进度和笔记只保存在你的设备和你自己的 iCloud 中，连开发者也看不到。整个应用支持简体中文在内的 25 种语言。
 
@@ -345,6 +350,7 @@ App 設計實踐：UI/UX 練習
 可以免費體驗 3 節課程、10 篇失誤、工具列練習室和測驗第一章；68 個條目、7 條原則和筆記始終免費。
 每週訂閱、每月訂閱或終身使用權可解鎖所有課程和資料。終身使用權只需付費一次。
 除非在當前訂閱期結束前至少 24 小時取消，否則訂閱會以相同價格自動續訂。你可以隨時在 App Store 帳號設定中管理或取消。
+首次訂閱的使用者，月訂閱第一個月享有優惠價。
 使用條款：https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 沒有帳號，學習進度和筆記只儲存在你的裝置和你自己的 iCloud 中，連開發者也看不到。整個應用程式支援繁體中文在內的 25 種語言。
 
@@ -405,6 +411,7 @@ https://m1zz.github.io/HigGym/zh-hant/app/
 Бесплатно доступны 3 урока, 10 ошибок, лаборатория панели инструментов и первая глава теста. 68 тем, 7 принципов и ваши заметки бесплатны всегда.
 Недельная подписка, месячная подписка или разовая покупка навсегда открывает все уроки и материалы.
 Подписки продлеваются автоматически по той же цене, если не отменить их минимум за 24 часа до конца периода. Управлять подпиской и отменять её можно в любой момент в настройках учётной записи App Store.
+Новые подписчики получают первый месяц месячной подписки по сниженной цене.
 Условия использования: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Учётной записи нет. Прогресс и заметки хранятся на вашем устройстве и копируются в ваш личный iCloud, где их не видит никто другой, даже разработчик. Всё приложение доступно на русском, английском, японском, корейском и других языках.
 
@@ -465,6 +472,7 @@ Equipos que necesitan explicar el porqué en las revisiones de diseño
 Prueba gratis 3 lecciones, 10 errores, el laboratorio de barra de herramientas y el primer capítulo del cuestionario. Los 68 temas, los 7 principios y tus notas son siempre gratis.
 Una suscripción semanal, una mensual o una compra única de por vida desbloquea todas las lecciones y recursos.
 Las suscripciones se renuevan automáticamente al mismo precio salvo que se cancelen al menos 24 horas antes del final del periodo. Gestiona o cancela cuando quieras en los ajustes de tu cuenta de App Store.
+Si te suscribes por primera vez, el primer mes del plan mensual tiene un precio reducido.
 Términos de uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 No hay cuenta, y tu progreso y tus notas se guardan en tu dispositivo y en tu propio iCloud, donde nadie más, ni siquiera el desarrollador, puede verlos. Toda la app está disponible en español, inglés, japonés, coreano y otros idiomas.
 
@@ -525,6 +533,7 @@ Teams, die in Design-Reviews das Warum erklären müssen
 Probiere 3 Lektionen, 10 Fehler, das Symbolleisten-Labor und das erste Quizkapitel kostenlos aus. Die 68 Themen, die 7 Prinzipien und deine Notizen sind immer kostenlos.
 Ein Wochen-Abo, ein Monats-Abo oder ein einmaliger Einmalkauf schaltet alle Lektionen und Inhalte frei.
 Abos verlängern sich automatisch zum selben Preis, sofern sie nicht mindestens 24 Stunden vor Ende des Zeitraums gekündigt werden. Verwalte oder kündige jederzeit in den Einstellungen deines App-Store-Accounts.
+Wer zum ersten Mal abonniert, erhält den ersten Monat des Monatsabos zum reduzierten Preis.
 Nutzungsbedingungen: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Es gibt kein Konto, und dein Fortschritt und deine Notizen liegen auf deinem Gerät und in deiner eigenen iCloud, wo niemand sonst sie sehen kann, nicht einmal der Entwickler. Die ganze App gibt es auf Deutsch, Englisch, Japanisch, Koreanisch und in weiteren Sprachen.
 
@@ -585,6 +594,7 @@ Les équipes qui doivent expliquer le pourquoi lors des revues de design
 Essayez gratuitement 3 leçons, 10 erreurs, le laboratoire de la barre d'outils et le premier chapitre du quiz. Les 68 sujets, les 7 principes et vos notes sont toujours gratuits.
 Un abonnement hebdomadaire, un abonnement mensuel ou un achat unique à vie débloque toutes les leçons et ressources.
 Les abonnements se renouvellent automatiquement au même prix, sauf résiliation au moins 24 heures avant la fin de la période. Gérez ou résiliez à tout moment dans les réglages de votre compte App Store.
+Les nouveaux abonnés bénéficient d'un prix réduit pour le premier mois de l'abonnement mensuel.
 Conditions d'utilisation : https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Il n'y a pas de compte, et votre progression et vos notes restent sur votre appareil et dans votre propre iCloud, où personne d'autre, pas même le développeur, ne peut les voir. Toute l'app est disponible en français, en anglais, en japonais, en coréen et dans d'autres langues.
 
@@ -645,6 +655,7 @@ Team che devono spiegare il perché nelle revisioni di design
 Prova gratis 3 lezioni, 10 errori, il laboratorio della barra degli strumenti e il primo capitolo del quiz. I 68 argomenti, i 7 principi e le tue note sono sempre gratuiti.
 Un abbonamento settimanale, un abbonamento mensile o un acquisto unico a vita sblocca ogni lezione e risorsa.
 Gli abbonamenti si rinnovano automaticamente allo stesso prezzo, a meno che non vengano annullati almeno 24 ore prima della fine del periodo. Gestisci o annulla in qualsiasi momento nelle impostazioni del tuo account App Store.
+Chi si abbona per la prima volta ha il primo mese del piano mensile a prezzo ridotto.
 Condizioni d'uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Non c'è alcun account, e i tuoi progressi e le tue note restano sul tuo dispositivo e nel tuo iCloud, dove nessun altro, nemmeno lo sviluppatore, può vederli. L'intera app è disponibile in italiano, inglese, giapponese, coreano e altre lingue.
 
@@ -705,6 +716,7 @@ Equipes que precisam explicar o porquê nas revisões de design
 Experimente de graça 3 lições, 10 erros, o laboratório da barra de ferramentas e o primeiro capítulo do quiz. Os 68 tópicos, os 7 princípios e as suas notas são sempre grátis.
 Uma assinatura semanal, uma assinatura mensal ou uma compra única vitalícia desbloqueia todas as lições e recursos.
 As assinaturas são renovadas automaticamente pelo mesmo preço, a menos que sejam canceladas pelo menos 24 horas antes do fim do período. Gerencie ou cancele a qualquer momento nos ajustes da sua conta da App Store.
+Quem assina pela primeira vez tem o primeiro mês do plano mensal com preço reduzido.
 Termos de Uso: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Não há conta, e seu progresso e suas notas ficam no seu dispositivo e no seu próprio iCloud, onde ninguém mais, nem o desenvolvedor, pode vê-los. O app inteiro está disponível em português, inglês, japonês, coreano e outros idiomas.
 
@@ -765,6 +777,7 @@ UI/UX ที่ดีคือการสะสมการตัดสิน�
 ลอง 3 บทเรียน 10 ข้อผิดพลาด แล็บแถบเครื่องมือ และบทแรกของแบบทดสอบได้ฟรี 68 หัวข้อ 7 หลักการ และโน้ตของคุณฟรีเสมอ
 การสมัครสมาชิกรายสัปดาห์ รายเดือน หรือการซื้อแบบตลอดชีพครั้งเดียว ปลดล็อกทุกบทเรียนและทรัพยากร
 การสมัครสมาชิกต่ออายุอัตโนมัติในราคาเดิม เว้นแต่ยกเลิกอย่างน้อย 24 ชั่วโมงก่อนสิ้นสุดรอบ จัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่าบัญชี App Store ของคุณ
+ผู้ที่สมัครครั้งแรกจะได้ราคาพิเศษสำหรับเดือนแรกของแพ็กเกจรายเดือน
 ข้อกำหนดการใช้งาน: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 ไม่มีบัญชี และความคืบหน้ากับโน้ตของคุณอยู่บนอุปกรณ์และใน iCloud ของคุณเองเท่านั้น แม้แต่นักพัฒนาก็มองไม่เห็น ทั้งแอปมีให้เลือกในภาษาไทย อังกฤษ ญี่ปุ่น เกาหลี และภาษาอื่น ๆ
 
@@ -825,6 +838,7 @@ Các nhóm cần giải thích lý do trong buổi duyệt thiết kế
 Dùng thử miễn phí 3 bài học, 10 lỗi, lab thanh công cụ và chương câu đố đầu tiên. 68 chủ đề, 7 nguyên tắc và ghi chú của bạn luôn miễn phí.
 Một gói đăng ký theo tuần, theo tháng, hoặc mua trọn đời một lần mở khóa mọi bài học và tài nguyên.
 Gói đăng ký tự động gia hạn với cùng mức giá trừ khi bị hủy ít nhất 24 giờ trước khi kỳ hạn kết thúc. Quản lý hoặc hủy bất cứ lúc nào trong cài đặt tài khoản App Store của bạn.
+Người đăng ký lần đầu được giá ưu đãi cho tháng đầu tiên của gói tháng.
 Điều khoản sử dụng: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Không có tài khoản, và tiến độ cùng ghi chú của bạn chỉ nằm trên thiết bị và trong iCloud của riêng bạn, ngay cả nhà phát triển cũng không xem được. Toàn bộ app có tiếng Việt, tiếng Anh, tiếng Nhật, tiếng Hàn và nhiều ngôn ngữ khác.
 
@@ -885,6 +899,7 @@ Týmy, které musejí v designových revizích vysvětlovat proč
 Vyzkoušejte zdarma 3 lekce, 10 chyb, lab panelu nástrojů a první kapitolu kvízu. 68 témat, 7 zásad a vaše poznámky jsou vždy zdarma.
 Týdenní předplatné, měsíční předplatné nebo jednorázový doživotní nákup odemkne každou lekci a zdroj.
 Předplatné se automaticky obnovuje za stejnou cenu, pokud není zrušeno alespoň 24 hodin před koncem období. Spravovat nebo zrušit ho můžete kdykoli v nastavení účtu App Store.
+Noví předplatitelé mají první měsíc měsíčního předplatného za sníženou cenu.
 Podmínky použití: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Není tu žádný účet. Váš postup a poznámky jsou uloženy ve vašem zařízení a zálohují se do vašeho vlastního iCloudu, kde je nikdo jiný, ani vývojář, nevidí. Celá aplikace je dostupná v češtině, angličtině, japonštině, korejštině a mnoha dalších jazycích.
 
@@ -945,6 +960,7 @@ Teams, der skal forklare hvorfor i designgennemgange
 Prøv 3 lektioner, 10 fejl, værktøjslinjelaben og det første quizkapitel gratis. De 68 emner, de 7 principper og dine noter er altid gratis.
 Et ugentligt abonnement, et månedligt abonnement eller et enkelt livstidskøb låser alle lektioner og ressourcer op.
 Abonnementer fornyes automatisk til samme pris, medmindre de opsiges mindst 24 timer før perioden udløber. Du kan til enhver tid administrere eller opsige dem i dine App Store-kontoindstillinger.
+Nye abonnenter får den første måned af månedsabonnementet til nedsat pris.
 Brugsvilkår: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Der er ingen konto, og dine fremskridt og noter bliver på din enhed og i din egen iCloud, hvor ingen andre, ikke engang udvikleren, kan se dem. Hele appen findes på dansk, engelsk, japansk, koreansk og mange andre sprog.
 
@@ -1005,6 +1021,7 @@ https://m1zz.github.io/HigGym/da/app/
 Δοκίμασε δωρεάν 3 μαθήματα, 10 λάθη, το εργαστήριο γραμμής εργαλείων και το πρώτο κεφάλαιο κουίζ. Τα 68 θέματα, οι 7 αρχές και οι σημειώσεις σου είναι πάντα δωρεάν.
 Μια εβδομαδιαία συνδρομή, μια μηνιαία συνδρομή ή μια εφάπαξ αγορά εφ' όρου ζωής ξεκλειδώνει όλα τα μαθήματα και τους πόρους.
 Οι συνδρομές ανανεώνονται αυτόματα στην ίδια τιμή, εκτός αν ακυρωθούν τουλάχιστον 24 ώρες πριν λήξει η περίοδος. Μπορείς να τις διαχειριστείς ή να τις ακυρώσεις οποτεδήποτε στις ρυθμίσεις του λογαριασμού σου στο App Store.
+Οι νέοι συνδρομητές έχουν τον πρώτο μήνα της μηνιαίας συνδρομής σε μειωμένη τιμή.
 Όροι χρήσης: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Δεν υπάρχει λογαριασμός. Η πρόοδος και οι σημειώσεις σου αποθηκεύονται στη συσκευή σου και αντιγράφονται στο δικό σου iCloud, όπου δεν τις βλέπει κανείς άλλος, ούτε ο προγραμματιστής. Ολόκληρη η εφαρμογή διατίθεται στα ελληνικά, αγγλικά, ιαπωνικά, κορεατικά και σε πολλές άλλες γλώσσες.
 
@@ -1065,6 +1082,7 @@ Tiimeille, joiden täytyy selittää miksi suunnittelukatselmuksissa
 Kokeile ilmaiseksi 3 oppituntia, 10 virhettä, työkalupalkin laboratoriota ja tietovisan ensimmäistä lukua. 68 aihetta, 7 periaatetta ja muistiinpanosi ovat aina ilmaisia.
 Viikkotilaus, kuukausitilaus tai kertaluonteinen elinikäinen osto avaa kaikki oppitunnit ja resurssit.
 Tilaukset uusiutuvat automaattisesti samalla hinnalla, ellei niitä peruuteta vähintään 24 tuntia ennen jakson päättymistä. Voit hallita tai peruuttaa ne milloin tahansa App Store -tilisi asetuksissa.
+Uudet tilaajat saavat kuukausitilauksen ensimmäisen kuukauden alennettuun hintaan.
 Käyttöehdot: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Tiliä ei ole, ja edistymisesi ja muistiinpanosi pysyvät laitteellasi ja omassa iCloudissasi, jossa kukaan muu, ei edes kehittäjä, näe niitä. Koko sovellus on saatavilla suomeksi, englanniksi, japaniksi, koreaksi ja monilla muilla kielillä.
 
@@ -1125,6 +1143,7 @@ Tim yang perlu menjelaskan mengapa dalam tinjauan desain
 Coba gratis 3 pelajaran, 10 kesalahan, laboratorium bilah alat, dan bab kuis pertama. 68 topik, 7 prinsip, dan catatanmu selalu gratis.
 Langganan mingguan, langganan bulanan, atau pembelian seumur hidup sekali bayar membuka semua pelajaran dan sumber daya.
 Langganan diperpanjang otomatis dengan harga yang sama kecuali dibatalkan setidaknya 24 jam sebelum periode berakhir. Kamu dapat mengelola atau membatalkannya kapan saja di pengaturan akun App Store-mu.
+Pelanggan baru mendapat harga khusus untuk bulan pertama paket bulanan.
 Ketentuan Penggunaan: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Tidak ada akun, dan kemajuan serta catatanmu hanya disimpan di perangkatmu dan di iCloud milikmu sendiri, bahkan pengembang pun tidak bisa melihatnya. Seluruh aplikasi tersedia dalam bahasa Indonesia, Inggris, Jepang, Korea, dan banyak bahasa lain.
 
@@ -1185,6 +1204,7 @@ Team som trenger å forklare hvorfor i designgjennomganger
 Prøv 3 leksjoner, 10 feil, verktøylinje-laboratoriet og første quizkapittel gratis. De 68 emnene, de 7 prinsippene og notatene dine er alltid gratis.
 Et ukentlig abonnement, et månedlig abonnement eller et engangs livstidskjøp låser opp alle leksjoner og ressurser.
 Abonnementer fornyes automatisk til samme pris med mindre de sies opp minst 24 timer før perioden utløper. Du kan administrere eller si dem opp når som helst i App Store-kontoinnstillingene dine.
+Nye abonnenter får den første måneden av månedsabonnementet til redusert pris.
 Vilkår for bruk: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Ingen konto, og fremgangen og notatene dine blir på enheten din og i din egen iCloud, der ingen andre, ikke engang utvikleren, kan se dem. Hele appen er tilgjengelig på norsk, engelsk, japansk, koreansk og mange andre språk.
 
@@ -1245,6 +1265,7 @@ Teams die in ontwerpreviews het waarom moeten uitleggen
 Probeer 3 lessen, 10 fouten, het werkbalklab en het eerste quizhoofdstuk gratis. De 68 onderwerpen, 7 principes en je notities zijn altijd gratis.
 Een wekelijks abonnement, een maandelijks abonnement of een eenmalige aankoop voor altijd ontgrendelt elke les en elke bron.
 Abonnementen worden automatisch verlengd tegen dezelfde prijs, tenzij ze minstens 24 uur voor het einde van de periode worden opgezegd. Je kunt ze op elk moment beheren of opzeggen in je App Store-accountinstellingen.
+Nieuwe abonnees krijgen de eerste maand van het maandabonnement tegen een gereduceerde prijs.
 Gebruiksvoorwaarden: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Geen account, en je voortgang en notities blijven op je apparaat en in je eigen iCloud, waar niemand anders, zelfs de ontwikkelaar niet, ze kan zien. De hele app is beschikbaar in het Nederlands, Engels, Japans, Koreaans en vele andere talen.
 
@@ -1305,6 +1326,7 @@ Zespoły, które na przeglądach designu muszą wyjaśniać dlaczego
 Wypróbuj bezpłatnie 3 lekcje, 10 błędów, laboratorium paska narzędzi i pierwszy rozdział quizu. 68 tematów, 7 zasad i twoje notatki są zawsze bezpłatne.
 Subskrypcja tygodniowa, subskrypcja miesięczna lub jednorazowy zakup na zawsze odblokowuje każdą lekcję i każdy zasób.
 Subskrypcje odnawiają się automatycznie w tej samej cenie, chyba że zostaną anulowane co najmniej 24 godziny przed końcem okresu. Możesz nimi zarządzać lub je anulować w dowolnej chwili w ustawieniach konta App Store.
+Nowi subskrybenci otrzymują pierwszy miesiąc subskrypcji miesięcznej w obniżonej cenie.
 Warunki użytkowania: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Bez konta. Twoje postępy i notatki są zapisywane na urządzeniu i kopiowane do twojego własnego iCloud, gdzie nikt inny, nawet deweloper, ich nie widzi. Cała aplikacja jest dostępna po polsku, angielsku, japońsku, koreańsku i w wielu innych językach.
 
@@ -1365,6 +1387,7 @@ Team som måste förklara varför på designgranskningar
 Prova 3 lektioner, 10 misstag, verktygsfältslabbet och första quizkapitlet gratis. De 68 ämnena, 7 principerna och dina anteckningar är alltid gratis.
 En veckoprenumeration, en månadsprenumeration eller ett engångsköp för livstid låser upp varje lektion och resurs.
 Prenumerationer förnyas automatiskt till samma pris om de inte avslutas minst 24 timmar innan perioden går ut. Du kan hantera eller avsluta dem när som helst i inställningarna för ditt App Store-konto.
+Nya prenumeranter får den första månaden av månadsprenumerationen till reducerat pris.
 Användarvillkor: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Inget konto, och dina framsteg och anteckningar stannar på din enhet och i din egen iCloud, där ingen annan, inte ens utvecklaren, kan se dem. Hela appen finns på svenska, engelska, japanska, koreanska och många andra språk.
 
@@ -1425,6 +1448,7 @@ Tasarım incelemelerinde nedenini açıklaması gereken ekipler
 3 ders, 10 hata, araç çubuğu laboratuvarı ve ilk sınav bölümünü ücretsiz dene. 68 konu, 7 ilke ve notların her zaman ücretsiz.
 Haftalık abonelik, aylık abonelik ya da tek seferlik ömür boyu satın alma her dersi ve kaynağı açar.
 Abonelikler, dönem bitmeden en az 24 saat önce iptal edilmezse aynı fiyattan otomatik olarak yenilenir. App Store hesap ayarlarından istediğin zaman yönetebilir ya da iptal edebilirsin.
+İlk kez abone olanlar, aylık planın ilk ayını indirimli fiyatla alır.
 Kullanım Koşulları: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 Hesap yok; ilerlemen ve notların cihazında saklanır ve kendi iCloud'una yedeklenir, orada senden başka kimse, geliştirici bile onları göremez. Uygulamanın tamamı Türkçe, İngilizce, Japonca, Korece ve daha pek çok dilde sunuluyor.
 
@@ -1485,6 +1509,7 @@ https://m1zz.github.io/HigGym/tr/app/
 جرّب مجانًا 3 دروس و10 أخطاء وتجربة شريط الأدوات والفصل الأول من الاختبار. البنود الـ 68 والمبادئ السبعة وملاحظاتك مجانية دائمًا.
 يفتح الاشتراك الأسبوعي أو الشهري أو الشراء مدى الحياة جميع الدروس والمراجع. الشراء مدى الحياة يُدفع مرة واحدة فقط.
 يتجدد الاشتراك تلقائيًا بالسعر نفسه ما لم يُلغَ قبل نهاية الفترة الحالية بـ 24 ساعة على الأقل، ويمكنك إدارته أو إلغاؤه في أي وقت من إعدادات حسابك في App Store.
+يحصل المشتركون الجدد على الشهر الأول من الاشتراك الشهري بسعر مخفّض.
 شروط الاستخدام: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
 لا يوجد حساب، ويُحفظ تقدمك وملاحظاتك على جهازك وفي حساب iCloud الخاص بك فقط، فلا يراها أحد غيرك ولا حتى المطوّر.
 
