@@ -56,6 +56,8 @@ struct SettingsView: View {
             }
 
         }
+        // 피사계 심도: 새로운 기능 · 요금제 시트가 뜬 동안 설정 목록이 뒤로 물러난다
+        .leeoDepth(showsWhatsNew || showsPaywall)
         .navigationTitle("설정")
         .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(isPresented: $showsOnboarding) { Group {

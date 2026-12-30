@@ -23,11 +23,12 @@ struct QuizHomeView: View {
     private var content: some View {
         ScrollView {
                 VStack(alignment: .leading, spacing: 18) {
-                    scoreCard
-                    liveSection
-                    modeSection
-                    chapterSection
-                    bankInfo
+                    // 컷의 호흡: 성적이 먼저, 훈련 목록이 뒤따라 들어온다
+                    scoreCard.leeoStagger(0)
+                    liveSection.leeoStagger(1)
+                    modeSection.leeoStagger(2)
+                    chapterSection.leeoStagger(3)
+                    bankInfo.leeoStagger(4)
                 }
                 .padding(18)
             }

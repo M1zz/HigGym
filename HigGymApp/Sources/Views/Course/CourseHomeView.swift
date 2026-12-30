@@ -33,6 +33,8 @@ struct CourseHomeView: View {
                 .padding(18)
             }
             .background(Color.hgBackground)
+            // 조명 변화: 여덟 편을 모두 마친 상태면 화면에 따뜻한 빛이 든다
+            .leeoWarmth(notebook.completedCount >= Lesson.all.count)
             .navigationTitle("학습")
             .toolbar {
                 ToolbarItem(placement: .topBarTrailing) {
