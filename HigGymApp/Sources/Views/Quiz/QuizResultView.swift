@@ -16,6 +16,7 @@ struct QuizResultView: View {
         ScrollView {
             VStack(alignment: .leading, spacing: 18) {
                 scoreCard
+                    .leeoStagger(0)   // 컷의 호흡: 점수 → 다시 볼 항목 → 마치기
                 // 한 판을 막 끝낸 자리. 이미 Pro 인 사람에게만 드물게 응원을 부탁한다(안 산 사람은 페이월이 맞는 길).
                 if pro.hasPro, let tipJar = pro.tipJar {
                     LeeoTipAskSlot<HigGymSpec>(tipJar: tipJar,
@@ -23,6 +24,7 @@ struct QuizResultView: View {
                 }
                 if !wrongResults.isEmpty {
                     weakSpots
+                        .leeoStagger(1)
                 }
                 Button {
                     onClose()
@@ -35,6 +37,7 @@ struct QuizResultView: View {
                         .foregroundStyle(.white)
                 }
                 .buttonStyle(.plain)
+                .leeoStagger(2)
             }
             .padding(18)
         }

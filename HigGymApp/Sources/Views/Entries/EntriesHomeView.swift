@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 68개 항목 브라우저 - 앱의 기본 화면.
 /// 각 항목은 문서와 똑같은 목업으로 먼저 보여주고, 설명은 그 그림에 붙는다.
@@ -98,10 +99,14 @@ struct EntriesHomeView: View {
                             EntryThumbnail(entry: entry)
                         }
                         .buttonStyle(.plain)
+                        .leeoPeekItem()
                     }
                 }
                 .padding(.vertical, 2)
+                .scrollTargetLayout()
             }
+            // 화면 밖 암시: 가장자리에 걸친 다음 목업이 옅게 보이고 카드마다 멈춘다 (여백은 그대로 0)
+            .leeoPeek(0)
         }
     }
 }
