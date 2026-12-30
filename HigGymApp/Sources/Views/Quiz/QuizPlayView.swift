@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct QuizPlayView: View {
     @Bindable var session: QuizSession
@@ -64,6 +65,7 @@ struct QuizPlayView: View {
                 Text("\(session.index + 1) / \(session.questions.count)")
                     .font(.system(.footnote, design: .hgMono))
                     .foregroundStyle(.hgDim)
+                    .leeoRolling(session.index)
             }
             .padding(.horizontal, 18)
 
@@ -141,6 +143,8 @@ struct QuizPlayView: View {
                     }
                     .buttonStyle(.plain)
                     .disabled(session.isAnswered)
+                    // 틀린 보기를 골랐을 때만 그 보기를 살짝 흔든다.
+                    .leeoShake(trigger: session.selection, when: session.selection == index && index != question.answerIndex)
                 }
             }
         }
@@ -164,6 +168,7 @@ struct QuizPlayView: View {
                 }
                 .buttonStyle(.plain)
                 .disabled(session.isAnswered)
+                .leeoShake(trigger: session.selection, when: session.selection == index && index != question.answerIndex)
             }
         }
     }

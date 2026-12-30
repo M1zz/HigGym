@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 화면을 보고 판단하는 퀴즈의 진행 화면.
 ///
@@ -96,6 +97,7 @@ struct LiveQuizPlayView: View {
                 Text(questions.isEmpty ? "" : "\(min(index + 1, questions.count)) / \(questions.count)")
                     .font(.system(.caption, design: .hgMono))
                     .foregroundStyle(.hgDim)
+                    .leeoRolling(index)
             }
 
             Spacer()
@@ -104,6 +106,7 @@ struct LiveQuizPlayView: View {
                 Text("\(results.filter { $0 }.count)")
                     .font(.system(.callout, design: .rounded, weight: .bold))
                     .foregroundStyle(.hgGreen)
+                    .leeoRolling(results.count)
                     .accessibilityLabel("맞았습니다")
                     .accessibilityValue("\(results.filter { $0 }.count)")
             }
