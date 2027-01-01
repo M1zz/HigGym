@@ -5,18 +5,21 @@
 ### 앱스토어 (한국어)
 
 Siri에게 더 편한 말로 부탁할 수 있어요
+알림을 눌렀을 때 앱이 꺼지던 문제를 고쳤어요
 구매한 분은 설정에서 회원 카드를 볼 수 있어요
 문구를 더 자연스럽게 다듬었어요
 
 ### App Store (en)
 
 Ask Siri in more natural ways
+Fixed a crash when tapping a notification
 Buyers can view a member card in Settings
 Wording reads more naturally throughout
 
 ### App Store (en-GB)
 
 Ask Siri in more natural ways
+Fixed a crash when tapping a notification
 Buyers can view a member card in Settings
 Wording reads more naturally throughout
 
