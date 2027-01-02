@@ -21359,7 +21359,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3–5 on tavallinen vaihteluväli"
+            "value" : "3-5 on tavallinen vaihteluväli"
           }
         },
         "id" : {
@@ -21513,7 +21513,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "3–5 on turvallinen vaihteluväli, jossa kosketuskohteen koko ja kognitiivinen kuorma kohtaavat."
+            "value" : "3-5 on turvallinen vaihteluväli, jossa kosketuskohteen koko ja kognitiivinen kuorma kohtaavat."
           }
         },
         "id" : {
@@ -21667,7 +21667,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Supista 3–5:een ja siirrä loput välilehtien sisällä oleviin näkymiin"
+            "value" : "Supista 3-5:een ja siirrä loput välilehtien sisällä oleviin näkymiin"
           }
         },
         "id" : {
@@ -29696,7 +29696,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "TabView { /* 6 välilehteä, rajatapaus vakiovälin (3–5) ulkopuolella */ }"
+            "value" : "TabView { /* 6 välilehteä, rajatapaus vakiovälin (3-5) ulkopuolella */ }"
           }
         },
         "id" : {
@@ -35859,7 +35859,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iPhonen leveydellä 6 välilehteä ahdistaa sekä kosketuskohteita että nimikkeitä. Supista 3–5:een ja siirrä **vähemmän tärkeät asiat välilehtien sisällä oleviin näkymiin**."
+            "value" : "iPhonen leveydellä 6 välilehteä ahdistaa sekä kosketuskohteita että nimikkeitä. Supista 3-5:een ja siirrä **vähemmän tärkeät asiat välilehtien sisällä oleviin näkymiin**."
           }
         },
         "id" : {
@@ -145642,7 +145642,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Feedback og planer – nu i Indstillinger"
+            "value" : "Feedback og planer, nu i Indstillinger"
           }
         },
         "el" : {
@@ -145666,7 +145666,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilbakemelding og planer – nå i Innstillinger"
+            "value" : "Tilbakemelding og planer, nå i Innstillinger"
           }
         },
         "nl" : {
@@ -145678,13 +145678,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opinie i plany – teraz w Ustawieniach"
+            "value" : "Opinie i plany, teraz w Ustawieniach"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Feedback och planer – nu i Inställningar"
+            "value" : "Feedback och planer, nu i Inställningar"
           }
         },
         "tr" : {
@@ -237892,7 +237892,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "**Aina päällä oleva kartta** siitä, missä olet ja minne voit mennä. 3–5 kohdetta on turvallinen määrä."
+            "value" : "**Aina päällä oleva kartta** siitä, missä olet ja minne voit mennä. 3-5 kohdetta on turvallinen määrä."
           }
         },
         "id" : {

@@ -31542,7 +31542,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": ".ultraThinMaterial – .thickMaterial: **vaihtelevan paksuiset läpikuultavat kerrokset**, jotka päästävät taustan näkyviin. Ne mukautuvat automaattisesti vaaleilla taustoilla, valokuvilla ja tummassa tilassa."
+            "value": ".ultraThinMaterial ... .thickMaterial: **vaihtelevan paksuiset läpikuultavat kerrokset**, jotka päästävät taustan näkyviin. Ne mukautuvat automaattisesti vaaleilla taustoilla, valokuvilla ja tummassa tilassa."
           }
         },
         "id": {
@@ -32287,7 +32287,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pidä se 2–4 merkissä. Ja **”UUSI”, joka ei koskaan katoa, ei ole enää uusi**, joten poista se varmasti ehdon päätyttyä."
+            "value": "Pidä se 2-4 merkissä. Ja **”UUSI”, joka ei koskaan katoa, ei ole enää uusi**, joten poista se varmasti ehdon päätyttyä."
           }
         },
         "id": {
@@ -135395,7 +135395,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Käyttäjät eivät tunne organisaatiokaavioasi. Välilehtipalkin pitäisi olla **kartta sovelluksesta käyttäjän tavoitteiden läpi nähtynä**, mutta kun kopioit organisaatiokaavion, rakentajan sisäiset olosuhteet muuttuvat kartaksi. Kun yksi käyttäjän tavoite ulottuu usean osaston yli, se pilkkoutuu usealle välilehdelle, ja käyttäjät löytävät haluamansa vasta opittuaan sovelluksen sisäisen rakenteen.\n\nVälilehtien määrä päätyy myös seuraamaan osastojen määrää tavoitteista riippumatta. Siksi se ylittää niin helposti 3–5 välilehden rajan."
+            "value": "Käyttäjät eivät tunne organisaatiokaavioasi. Välilehtipalkin pitäisi olla **kartta sovelluksesta käyttäjän tavoitteiden läpi nähtynä**, mutta kun kopioit organisaatiokaavion, rakentajan sisäiset olosuhteet muuttuvat kartaksi. Kun yksi käyttäjän tavoite ulottuu usean osaston yli, se pilkkoutuu usealle välilehdelle, ja käyttäjät löytävät haluamansa vasta opittuaan sovelluksen sisäisen rakenteen.\n\nVälilehtien määrä päätyy myös seuraamaan osastojen määrää tavoitteista riippumatta. Siksi se ylittää niin helposti 3-5 välilehden rajan."
           }
         },
         "id": {
@@ -176370,7 +176370,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Yhteystiedot-tyylinen vieritettävä hakemistopalkki (A–Ö)"
+            "value": "Yhteystiedot-tyylinen vieritettävä hakemistopalkki (A-Ö)"
           }
         },
         "id": {
@@ -222411,7 +222411,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "**Useimmat sovellukset**, joiden ylätason alueet tiivistyvät kolmeen–viiteen. Turvallinen väli, jota voit käyttää kahdesti miettimättä."
+            "value": "**Useimmat sovellukset**, joiden ylätason alueet tiivistyvät kolmesta viiteen. Turvallinen väli, jota voit käyttää kahdesti miettimättä."
           }
         },
         "id": {
@@ -239546,7 +239546,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Välilehtipalkin 3–5 paikkaa on tarkoitettu **tietoarkkitehtuurin tasavertaisille määränpäille**. ”Lisää” ei ole määränpää; se on odotushuone ominaisuuksille, jotka eivät koskaan saaneet omaa. Sen nimi ei kerro, mitä sisällä on, joten käyttäjien täytyy mennä sisään saadakseen selville, onko heidän etsimänsä siellä, ja sisällä heidän täytyy yhä kaivaa erilaisten kohteiden läpi.\n\nKuten lähdeaihe sanoo, jos neljännestä tai viidennestä välilehdestäsi on tulossa ”Muu”, se on **merkki siitä, että sinun täytyy piirtää tietoarkkitehtuurisi uudelleen.**"
+            "value": "Välilehtipalkin 3-5 paikkaa on tarkoitettu **tietoarkkitehtuurin tasavertaisille määränpäille**. ”Lisää” ei ole määränpää; se on odotushuone ominaisuuksille, jotka eivät koskaan saaneet omaa. Sen nimi ei kerro, mitä sisällä on, joten käyttäjien täytyy mennä sisään saadakseen selville, onko heidän etsimänsä siellä, ja sisällä heidän täytyy yhä kaivaa erilaisten kohteiden läpi.\n\nKuten lähdeaihe sanoo, jos neljännestä tai viidennestä välilehdestäsi on tulossa ”Muu”, se on **merkki siitä, että sinun täytyy piirtää tietoarkkitehtuurisi uudelleen.**"
           }
         },
         "id": {
@@ -239993,7 +239993,7 @@
         "fi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Välilehti on **määränpää**. Välilehtipalkki on kartta, joka sanoo ”tämä sovellus koostuu näistä maailmoista”, joten käyttäjät lukevat välilehtien nimet sovelluksen rakenteena. Mainoksen, joka ei ole määränpää, laittaminen yhteen noista paikoista on kuin piirtäisi kartalle paikan, jota ei ole. Heti kun käyttäjät huomaavat, he alkavat miettiä, ovatko muutkin välilehdet todellista rakennetta. Se, minkä menetät, ei ole yksi välilehti vaan **luottamus koko välilehtipalkkiin**.\n\nMenetät myös paikan. Käytä yksi 3–5 paikasta mainokseen, ja todellisilla määränpäillä on vähemmän tilaa."
+            "value": "Välilehti on **määränpää**. Välilehtipalkki on kartta, joka sanoo ”tämä sovellus koostuu näistä maailmoista”, joten käyttäjät lukevat välilehtien nimet sovelluksen rakenteena. Mainoksen, joka ei ole määränpää, laittaminen yhteen noista paikoista on kuin piirtäisi kartalle paikan, jota ei ole. Heti kun käyttäjät huomaavat, he alkavat miettiä, ovatko muutkin välilehdet todellista rakennetta. Se, minkä menetät, ei ole yksi välilehti vaan **luottamus koko välilehtipalkkiin**.\n\nMenetät myös paikan. Käytä yksi 3-5 paikasta mainokseen, ja todellisilla määränpäillä on vähemmän tilaa."
           }
         },
         "id": {
@@ -258183,7 +258183,7 @@
         "nb": {
           "stringUnit": {
             "state": "translated",
-            "value": "Rekkefølgen etternavn–fornavn på koreansk og fornavn–etternavn på engelsk, automatisk"
+            "value": "Rekkefølgen etternavn-fornavn på koreansk og fornavn-etternavn på engelsk, automatisk"
           }
         },
         "nl": {

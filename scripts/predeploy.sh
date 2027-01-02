@@ -22,10 +22,9 @@ fi
 echo "▶︎ 콘텐츠 번역 표 확인 (en · ja 빈칸 0)"
 python3 Tools/sync_content_strings.py --check
 
-echo "▶︎ 엠대시·엔대시 검사"
-DASH="$(printf '\342\200\224\|\342\200\223')"
-if git ls-files | xargs grep -l "$DASH" 2>/dev/null; then
-  echo "❌ 위 파일에 엠대시(U+2014) 또는 엔대시(U+2013)가 있습니다."
+echo "▶︎ 엠대시·엔대시 검사 (번역 표의 러시아어는 뺀다)"
+if ! python3 Tools/check_dashes.py; then
+  echo "❌ 위 자리에 엠대시(U+2014) 또는 엔대시(U+2013)가 있습니다."
   exit 1
 fi
 

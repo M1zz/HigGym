@@ -56,7 +56,7 @@ enum ComebackReminder {
 final class ComebackReminderDelegate: NSObject, UNUserNotificationCenterDelegate, @unchecked Sendable {
     static let shared = ComebackReminderDelegate()
 
-    /// 끝났다는 답(done)은 메인에서 부른다 — `async` 꼴은 메인 밖에서 답해 UIKit 이 앱을 멈춘다(알림을 누르면 꺼짐).
+    /// 끝났다는 답(done)은 메인에서 부른다. `async` 꼴은 메인 밖에서 답해 UIKit 이 앱을 멈춘다(알림을 누르면 꺼짐).
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse,
                                 withCompletionHandler done: @escaping @Sendable () -> Void) {
         let opensLesson = response.notification.request.content.userInfo["open"] as? String == "lesson"
